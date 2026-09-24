@@ -314,7 +314,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9aa57141-d0af-4964-a76a-e04aeedc65ae")
-		(property "Sheetname" "Untitled Sheet"
+		(property "Sheetname" "POWER"
 			(at 313.69 116.1284 0)
 			(show_name no)
 			(do_not_autoplace no)
