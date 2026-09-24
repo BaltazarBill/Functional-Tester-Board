@@ -254,7 +254,7 @@
 	)
 	(sheet
 		(at 313.69 116.84)
-		(size 12.7 3.81)
+		(size 26.67 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -280,7 +280,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 313.69 121.2346 0)
+			(at 313.69 137.7446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
