@@ -1146,6 +1146,16 @@
 		)
 		(uuid "0a851560-15fb-4b2c-9fca-d99d8490592e")
 	)
+	(label "V-UUT-SW"
+		(at 163.83 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b365f43-d366-4230-815a-079eb856060f")
+	)
 	(label "GND-UUT"
 		(at 125.73 58.42 0)
 		(effects
