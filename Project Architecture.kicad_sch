@@ -314,7 +314,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8978f9d0-c1e9-4e62-8035-0ae5df1ae284")
-		(property "Sheetname" "FAN_CONTROL"
+		(property "Sheetname" "Control Cooler"
 			(at 339.09 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
