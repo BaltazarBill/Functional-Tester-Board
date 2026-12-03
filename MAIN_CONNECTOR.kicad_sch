@@ -848,6 +848,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 53.34) (xy 163.83 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "527d7edd-9a83-4a91-8154-0b8e2259abac")
+	)
+	(wire
+		(pts
 			(xy 152.4 118.11) (xy 163.83 118.11)
 		)
 		(stroke
@@ -938,6 +948,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 50.8) (xy 163.83 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d55c62-1560-46af-ba82-1f4e1eedb99e")
+	)
+	(wire
+		(pts
 			(xy 125.73 118.11) (xy 137.16 118.11)
 		)
 		(stroke
@@ -985,6 +1005,16 @@
 			(type default)
 		)
 		(uuid "dd02b2d3-9330-463a-b75f-1eff40a15578")
+	)
+	(wire
+		(pts
+			(xy 152.4 55.88) (xy 163.83 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe45b31-fa67-434d-859b-cc8b6608af9e")
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129381-916001BLF")
