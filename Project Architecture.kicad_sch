@@ -268,7 +268,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "0a9d7c2f-4973-4a52-bb63-2c0801859ff2")
-		(property "Sheetname" "INPUT_MONITOR"
+		(property "Sheetname" "Monitor de entrada"
 			(at 260.35 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
