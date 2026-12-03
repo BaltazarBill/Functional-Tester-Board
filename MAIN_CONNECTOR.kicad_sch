@@ -831,7 +831,7 @@
 		(uuid "c4a01dac-268f-41c9-8133-e39d29895cd0")
 	)
 	(bus_entry
-		(at 59.69 116.84)
+		(at 66.04 114.3)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -840,7 +840,7 @@
 		(uuid "12a8c882-497b-4f03-91da-185666c1799e")
 	)
 	(bus_entry
-		(at 59.69 113.03)
+		(at 66.04 110.49)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -880,7 +880,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 115.57) (xy 68.58 115.57)
+			(xy 68.58 113.03) (xy 74.93 113.03)
 		)
 		(stroke
 			(width 0)
@@ -920,7 +920,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 58.42) (xy 63.5 58.42)
+			(xy 62.23 63.5) (xy 73.66 63.5)
 		)
 		(stroke
 			(width 0)
@@ -930,7 +930,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 119.38) (xy 68.58 119.38)
+			(xy 68.58 116.84) (xy 74.93 116.84)
 		)
 		(stroke
 			(width 0)
@@ -940,7 +940,7 @@
 	)
 	(bus
 		(pts
-			(xy 59.69 109.22) (xy 59.69 120.65)
+			(xy 66.04 106.68) (xy 66.04 118.11)
 		)
 		(stroke
 			(width 0)
@@ -980,7 +980,7 @@
 	)
 	(bus
 		(pts
-			(xy 49.53 109.22) (xy 59.69 109.22)
+			(xy 55.88 106.68) (xy 66.04 106.68)
 		)
 		(stroke
 			(width 0)
@@ -990,7 +990,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 54.61) (xy 63.5 54.61)
+			(xy 62.23 59.69) (xy 73.66 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1040,7 +1040,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 46.99) (xy 63.5 46.99)
+			(xy 62.23 52.07) (xy 73.66 52.07)
 		)
 		(stroke
 			(width 0)
@@ -1120,7 +1120,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 50.8) (xy 63.5 50.8)
+			(xy 62.23 55.88) (xy 73.66 55.88)
 		)
 		(stroke
 			(width 0)
@@ -1259,7 +1259,7 @@
 		(uuid "1cb7b6f6-f5ed-49c4-8d4e-5e1310039c07")
 	)
 	(label "GND-UUT"
-		(at 63.5 50.8 180)
+		(at 73.66 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1269,7 +1269,7 @@
 		(uuid "20213c61-67d8-4c77-9b3b-dbccd65ab557")
 	)
 	(label "GND-LOG"
-		(at 63.5 58.42 180)
+		(at 73.66 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1319,7 +1319,7 @@
 		(uuid "3af4edcf-07e7-4005-8a4b-f4eee035bfb0")
 	)
 	(label "V-UUT-SW"
-		(at 63.5 46.99 180)
+		(at 73.66 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1329,7 +1329,7 @@
 		(uuid "3dfea6be-df80-4f1d-8823-b2fb12572f27")
 	)
 	(label "SDA"
-		(at 68.58 119.38 0)
+		(at 74.93 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1369,7 +1369,7 @@
 		(uuid "aea584d5-c5d9-46d4-b096-f5a0d9996b62")
 	)
 	(label "SCL"
-		(at 68.58 115.57 0)
+		(at 74.93 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1429,7 +1429,7 @@
 		(uuid "d90f056e-d5ff-4ee7-a474-ff2658ecf2cf")
 	)
 	(label "VCC-LOG"
-		(at 63.5 54.61 180)
+		(at 73.66 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1480,7 +1480,7 @@
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
-		(at 52.07 54.61 180)
+		(at 62.23 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1491,7 +1491,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 52.07 58.42 180)
+		(at 62.23 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1502,7 +1502,7 @@
 	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
-		(at 52.07 50.8 180)
+		(at 62.23 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1513,7 +1513,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 49.53 109.22 180)
+		(at 55.88 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1524,7 +1524,7 @@
 	)
 	(hierarchical_label "V-UUT-SW"
 		(shape input)
-		(at 52.07 46.99 180)
+		(at 62.23 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
