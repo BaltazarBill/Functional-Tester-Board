@@ -831,7 +831,7 @@
 		(uuid "c4a01dac-268f-41c9-8133-e39d29895cd0")
 	)
 	(bus_entry
-		(at 50.8 74.93)
+		(at 59.69 116.84)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -840,7 +840,7 @@
 		(uuid "12a8c882-497b-4f03-91da-185666c1799e")
 	)
 	(bus_entry
-		(at 50.8 71.12)
+		(at 59.69 113.03)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -880,7 +880,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 73.66) (xy 59.69 73.66)
+			(xy 62.23 115.57) (xy 68.58 115.57)
 		)
 		(stroke
 			(width 0)
@@ -920,7 +920,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 77.47) (xy 59.69 77.47)
+			(xy 62.23 119.38) (xy 68.58 119.38)
 		)
 		(stroke
 			(width 0)
@@ -930,7 +930,7 @@
 	)
 	(bus
 		(pts
-			(xy 50.8 67.31) (xy 50.8 78.74)
+			(xy 59.69 109.22) (xy 59.69 120.65)
 		)
 		(stroke
 			(width 0)
@@ -970,7 +970,7 @@
 	)
 	(bus
 		(pts
-			(xy 40.64 67.31) (xy 50.8 67.31)
+			(xy 49.53 109.22) (xy 59.69 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1259,7 +1259,7 @@
 		(uuid "3af4edcf-07e7-4005-8a4b-f4eee035bfb0")
 	)
 	(label "SDA"
-		(at 59.69 77.47 0)
+		(at 68.58 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1299,7 +1299,7 @@
 		(uuid "aea584d5-c5d9-46d4-b096-f5a0d9996b62")
 	)
 	(label "SCL"
-		(at 59.69 73.66 0)
+		(at 68.58 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1400,7 +1400,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 40.64 67.31 180)
+		(at 49.53 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
