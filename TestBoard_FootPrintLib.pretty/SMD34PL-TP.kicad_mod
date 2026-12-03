@@ -1,0 +1,118 @@
+(footprint "SMD34PL-TP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.375 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5977a0ad-3eae-4aac-95d1-8d676b23f026")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SOD-123FL"
+		(at 0 1.025 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "95b6fec1-8c3d-4787-946b-256a818e2f63")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C725481.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e54d7797-0ec5-4d26-b39c-2cb55cbcc77a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "MCC SMD34PL-TP"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fbee848d-4ffc-4346-9f77-f5c9bfd7e1ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.2 -0.7)
+		(end 2.2 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d8c67d74-9634-484a-958b-f6893c996f47")
+	)
+	(fp_rect
+		(start -1.025 -0.7)
+		(end -0.725 0.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "338f9c9f-c932-4410-9125-1175f6cffc9d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.475 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5a2fbe93-679d-4dae-9cbf-0f11fccaa4a1")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.635 0)
+		(size 0.91 1.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "977ffd7c-1f2c-4dd6-b262-a5e662e979a8")
+	)
+	(pad "2" smd roundrect
+		(at 1.635 0)
+		(size 0.91 1.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "062e0a40-8209-4e6a-9dda-a176cfddb314")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D_Models/CR_SZSMF_LTF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -180)
+		)
+	)
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TesterBoard_SchemSymLib") (type "KiCad") (uri "${KIPRJMOD}/TesterBoard_SchemSymLib.kicad_sym") (options "") (descr ""))
+)

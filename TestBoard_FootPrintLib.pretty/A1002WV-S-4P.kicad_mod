@@ -1,0 +1,196 @@
+(footprint "A1002WV-S-4P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "990b0905-ab20-4510-93e3-c6cd9c9cf1e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SMD,P=1mm"
+		(at 0 3.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1a38eb89-0fd0-45ab-bfce-4c8a76df17ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C239513.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d676a515-6058-4451-847a-299c0218a95b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "CONN HEADER SMD 4POS 1mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71b8016c-8265-494c-8c47-03e6f95f3df8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.6 -2.45)
+		(end 3.6 2.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "824e5e4a-573e-47ab-9a13-16ff7399720c")
+	)
+	(fp_circle
+		(center 1.5 -3.1)
+		(end 1.7 -3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "1ea1d9aa-1372-49b5-999c-eddfacbe1b62")
+	)
+	(fp_line
+		(start -2.8 -1.4)
+		(end -2.8 0.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "dfa8cbcc-9fdd-48d7-a270-0da2c1538c17")
+	)
+	(fp_line
+		(start -1.9 -1.4)
+		(end -2.8 -1.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a92036ef-0eda-41dd-8596-679dfac4db18")
+	)
+	(fp_line
+		(start 1.9 -1.4)
+		(end 2.8 -1.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c80d40b2-fad4-4338-bbf9-99653e319203")
+	)
+	(fp_line
+		(start 2.1 1.6)
+		(end -2.1 1.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ffbc0e32-addc-4779-9e6a-ebcf2710a6b1")
+	)
+	(fp_line
+		(start 2.8 -1.4)
+		(end 2.8 0.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "70c032d3-9744-44a0-b9e3-64ace55efe15")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5.1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "597f1402-d239-4259-871c-036d6c395bc2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 1.5 -1.35)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "94518718-9579-4057-ae50-6a984469fa91")
+	)
+	(pad "2" smd roundrect
+		(at 0.5 -1.35)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "43af2ebc-e3a4-4378-a927-d2dc12cdc564")
+	)
+	(pad "3" smd roundrect
+		(at -0.5 -1.35)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "8f59687a-8798-4646-802b-c30115f6418b")
+	)
+	(pad "4" smd roundrect
+		(at -1.5 -1.35)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "dac9cce6-81ac-4d9a-8c3e-b84b12a8c335")
+	)
+	(pad "5" smd roundrect
+		(at 2.8 1.475)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e802e33d-3d06-4288-99c4-bd0da889867e")
+	)
+	(pad "6" smd roundrect
+		(at -2.8 1.475)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e5b13abd-0179-48c6-abe6-80e30c8fcc6c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D_Models/BM04B-SRSS-TB -LF--SN---3DModel-STEP-56544.STEP"
+		(offset
+			(xyz 0 -1.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)

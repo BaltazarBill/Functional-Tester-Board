@@ -1,0 +1,119 @@
+(footprint "R04"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5194d086-b59e-4c1e-a726-e468ec36911d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "2512"
+		(at 0 0.025 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6dee62d6-ec6e-4ca6-8659-8028386597e8")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C52033636.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e475d4e9-40a0-4311-aa0b-00556371ced9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "R04"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c884989d-85a9-4a30-b700-e315c3480e0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.8 -2.1125)
+		(end 3.8 2.1125)
+		(radius 0.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3f6db2f3-6eae-430d-ad26-4e1cad35397a")
+	)
+	(fp_rect
+		(start -3.85 -2.15)
+		(end 3.85 2.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d6a493fc-180b-4aa1-b296-40334c6f2df8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.475 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "80b646c0-61fa-476f-b730-e578e967820d")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.6 0)
+		(size 2.1 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "6e47155c-0b66-41fe-b1a5-8cfc8e9240a1")
+	)
+	(pad "2" smd roundrect
+		(at 2.6 0)
+		(size 2.1 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e0ccfcbe-4202-42a5-94e0-265ac8aba23a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D_Models/PE2512FKE070R04L.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

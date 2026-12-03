@@ -1,3 +1,4 @@
+
 <p align="center" width="100%">
   <img alt="Logo" width="33%" src="Logos/dummy_logo.svg">
 </p>
@@ -26,7 +27,7 @@
 
 ## SPECIFICATIONS
 
-| Parameter | Value | 
+| Parameter | Value |
 | --- | --- |
 | Dimensions | ${bb_w_mm} × ${bb_h_mm} mm |
 
@@ -35,37 +36,37 @@
 ## DIRECTORY STRUCTURE
 
     .
-    ├─ Computations       # Misc calculations
-    ├─ HTML               # HTML files for generated webpage
-    ├─ Images             # Pictures and renders
+    ├─ Computations       # Cálculos diversos
+    ├─ HTML               # Archivos HTML de la página web generada
+    ├─ Images             # Imágenes y renderizados
     │
-    ├─ kibot_resources    # External resources for KiBot
-    │  ├─ colors          # Color theme for KiCad
-    │  ├─ fonts           # Fonts used in the project
-    │  ├─ scripts         # External scripts used with KiBot
-    │  └─ templates       # Templates for KiBot generated reports
+    ├─ kibot_resources    # Recursos externos para KiBot
+    │  ├─ colors          # Esquema de colores para KiCad
+    │  ├─ fonts           # Fuentes tipográficas utilizadas en el proyecto
+    │  ├─ scripts         # Scripts externos utilizados con KiBot
+    │  └─ templates       # Plantillas para informes generados por KiBot
     │
-    ├─ kibot_yaml         # KiBot YAML config files
-    ├─ KiRI               # KiRI (PCB diff viewer) files
+    ├─ kibot_yaml         # Archivos YAML de configuración de KiBot
+    ├─ KiRI               # Archivos de KiRI (visor de diferencias de PCB)
     │
-    ├─ lib                # KiCad footprint and symbol libraries
-    │  ├─ 3d_models       # Component 3D models
-    │  ├─ lib_fp          # Footprint libraries
-    │  └─ lib_sym         # Symbol libraries
+    ├─ lib                # Bibliotecas de huellas y símbolos de KiCad
+    │  ├─ 3d_models       # Modelos 3D de componentes
+    │  ├─ lib_fp          # Bibliotecas de huellas
+    │  └─ lib_sym         # Bibliotecas de símbolos
     │
-    ├─ Logos              # Logos
+    ├─ Logos              # Logotipos
     │
-    ├─ Manufacturing      # Assembly and fabrication documents
-    │  ├─ Assembly        # Assembly documents (BoM, pos, notes)
+    ├─ Manufacturing      # Documentación de montaje y fabricación
+    │  ├─ Assembly        # Documentación de montaje (BOM, posiciones, notas)
     │  │
-    │  └─ Fabrication     # Fabrication documents (ZIP, notes)
-    │     ├─ Drill Tables # CSV drill tables
-    │     └─ Gerbers      # Gerbers
+    │  └─ Fabrication     # Documentación de fabricación (ZIP, notas)
+    │     ├─ Drill Tables # Tablas de perforaciones en formato CSV
+    │     └─ Gerbers      # Archivos Gerber
     │
-    ├─ Report             # Reports for ERC/DRC
-    ├─ Schematic          # PDF of schematic
-    ├─ Templates          # Title block templates
+    ├─ Report             # Informes de verificación ERC/DRC
+    ├─ Schematic          # Esquemático en formato PDF
+    ├─ Templates          # Plantillas de rótulos de planos
     ├─ Testing
-    │  └─ Testpoints      # Testpoints tables      
+    │  └─ Testpoints      # Tablas de puntos de prueba
     │
-    └─ Variants           # Outputs for assembly variants
+    └─ Variants           # Archivos generados para las variantes de montaje

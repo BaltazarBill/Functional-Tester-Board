@@ -573,8 +573,8 @@ definitions:
 
   # BoM ========================================================================
 
-  MPN_FIELD: 'Manufacturer Part Number'
-  MAN_FIELD: 'Manufacturer'
+  MPN_FIELD: 'MPN'
+  MAN_FIELD: 'Fabricante'
 
   # Drill table and drill map parameters =======================================
 
