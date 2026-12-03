@@ -1890,7 +1890,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c5103ceb-5325-4a84-a025-9638a412984e")
-		(property "Sheetname" "Project Architecture"
+		(property "Sheetname" "Diagrama general de interconexión"
 			(at 299.72 312.6609 0)
 			(show_name no)
 			(do_not_autoplace no)
