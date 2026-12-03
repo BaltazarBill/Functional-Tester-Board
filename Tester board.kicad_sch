@@ -1841,7 +1841,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "82da9dbf-ba38-4d08-ba35-a220fa2963b1")
-		(property "Sheetname" "Block Diagram"
+		(property "Sheetname" "Diagrama en bloques"
 			(at 299.72 301.2309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1890,7 +1890,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c5103ceb-5325-4a84-a025-9638a412984e")
-		(property "Sheetname" "Arquitectura del proyecto"
+		(property "Sheetname" "Project Architecture"
 			(at 299.72 312.6609 0)
 			(show_name no)
 			(do_not_autoplace no)
