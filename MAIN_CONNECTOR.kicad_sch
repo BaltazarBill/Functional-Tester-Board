@@ -830,6 +830,24 @@
 		(at 153.67 123.19)
 		(uuid "c4a01dac-268f-41c9-8133-e39d29895cd0")
 	)
+	(bus_entry
+		(at 50.8 74.93)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12a8c882-497b-4f03-91da-185666c1799e")
+	)
+	(bus_entry
+		(at 50.8 71.12)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d8e153-df65-4860-8e10-1a39e7fb67eb")
+	)
 	(wire
 		(pts
 			(xy 125.73 60.96) (xy 137.16 60.96)
@@ -859,6 +877,16 @@
 			(type default)
 		)
 		(uuid "1374b25e-381a-48c5-822b-9d5c409ecf2c")
+	)
+	(wire
+		(pts
+			(xy 53.34 73.66) (xy 59.69 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1acb95af-9d42-408e-8527-3ded0f947955")
 	)
 	(wire
 		(pts
@@ -892,6 +920,26 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 77.47) (xy 59.69 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33dfe93d-7d69-478d-b542-ca2026ee11af")
+	)
+	(bus
+		(pts
+			(xy 50.8 67.31) (xy 50.8 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bbae5c8-5955-46bf-a554-64066fe9ad4f")
+	)
+	(wire
+		(pts
 			(xy 135.89 110.49) (xy 137.16 110.49)
 		)
 		(stroke
@@ -919,6 +967,16 @@
 			(type default)
 		)
 		(uuid "5621207b-8fc2-49a9-a743-793ee939924c")
+	)
+	(bus
+		(pts
+			(xy 40.64 67.31) (xy 50.8 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56653327-de01-4732-bd9d-73e4d864b3bf")
 	)
 	(wire
 		(pts
@@ -1200,6 +1258,16 @@
 		)
 		(uuid "3af4edcf-07e7-4005-8a4b-f4eee035bfb0")
 	)
+	(label "SDA"
+		(at 59.69 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55ec999b-62bf-4e3a-805a-1a67a5e6abaa")
+	)
 	(label "GND-UUT"
 		(at 125.73 58.42 0)
 		(effects
@@ -1229,6 +1297,16 @@
 			(justify right bottom)
 		)
 		(uuid "aea584d5-c5d9-46d4-b096-f5a0d9996b62")
+	)
+	(label "SCL"
+		(at 59.69 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b98aedb5-54a5-4a05-b8dc-800a913f575c")
 	)
 	(label "GND-LOG"
 		(at 163.83 107.95 180)
@@ -1279,6 +1357,16 @@
 			(justify right bottom)
 		)
 		(uuid "d90f056e-d5ff-4ee7-a474-ff2658ecf2cf")
+	)
+	(label "{TWI}"
+		(at 40.64 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb0dc2e4-10cb-4b7d-b5bd-c1026262ac06")
 	)
 	(label "GND-LOG"
 		(at 125.73 107.95 0)
