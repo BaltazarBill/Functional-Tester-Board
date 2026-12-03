@@ -1207,12 +1207,12 @@
 		(uuid "efaf1f21-9a06-42d7-8e4b-9be875459658")
 	)
 	(label "V-UUT-SW"
-		(at 163.83 50.8 0)
+		(at 163.83 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
 	)
