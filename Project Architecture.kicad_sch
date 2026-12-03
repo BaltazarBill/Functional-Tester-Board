@@ -498,7 +498,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "e2bf074e-67e2-43a2-ad30-0231379952f3")
-		(property "Sheetname" "OUTPUT_MONITOR"
+		(property "Sheetname" "Monitor de salida"
 			(at 250.19 142.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
