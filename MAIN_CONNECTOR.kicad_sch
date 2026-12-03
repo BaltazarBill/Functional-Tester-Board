@@ -787,6 +787,10 @@
 		(uuid "dba08403-e704-495d-8144-130e40ff23c8")
 	)
 	(no_connect
+		(at 163.83 63.5)
+		(uuid "0818f98c-6f19-408a-abea-db8280126e74")
+	)
+	(no_connect
 		(at 125.73 113.03)
 		(uuid "10f607a6-9d54-45d3-8fba-b150af5c6e3a")
 	)
@@ -1146,6 +1150,16 @@
 		)
 		(uuid "0a851560-15fb-4b2c-9fca-d99d8490592e")
 	)
+	(label "GND-UUT"
+		(at 163.83 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1cb7b6f6-f5ed-49c4-8d4e-5e1310039c07")
+	)
 	(label "V-UUT-SW"
 		(at 163.83 53.34 180)
 		(effects
@@ -1155,6 +1169,26 @@
 			(justify right bottom)
 		)
 		(uuid "2b365f43-d366-4230-815a-079eb856060f")
+	)
+	(label "GND-UUT"
+		(at 163.83 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3841230f-ae06-41d0-bf12-2ebe124dd1dc")
+	)
+	(label "VCC-LOG"
+		(at 163.83 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3af4edcf-07e7-4005-8a4b-f4eee035bfb0")
 	)
 	(label "GND-UUT"
 		(at 125.73 58.42 0)
@@ -1195,6 +1229,16 @@
 			(justify left bottom)
 		)
 		(uuid "c9b9e1d3-e196-4fdf-abb2-f94d3e521a83")
+	)
+	(label "GND-LOG"
+		(at 163.83 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1483aeb-c4fa-467f-b48d-0a3eddd2d1bd")
 	)
 	(label "GND-LOG"
 		(at 125.73 63.5 0)
