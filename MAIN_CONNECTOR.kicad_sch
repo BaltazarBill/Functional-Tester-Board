@@ -1170,6 +1170,16 @@
 		)
 		(uuid "2b365f43-d366-4230-815a-079eb856060f")
 	)
+	(label "GND-LOG"
+		(at 125.73 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3646dc34-9098-4226-9a8a-0c5bbc7d49c6")
+	)
 	(label "GND-UUT"
 		(at 163.83 58.42 180)
 		(effects
@@ -1210,6 +1220,26 @@
 		)
 		(uuid "8ff9e0e7-4394-4a2b-bccd-ab6f16d411b0")
 	)
+	(label "SCL"
+		(at 163.83 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aea584d5-c5d9-46d4-b096-f5a0d9996b62")
+	)
+	(label "GND-LOG"
+		(at 163.83 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c679076d-b5a4-4094-88a6-d690b45840e9")
+	)
 	(label "V-UUT-SW"
 		(at 125.73 53.34 0)
 		(effects
@@ -1241,6 +1271,26 @@
 		(uuid "d1483aeb-c4fa-467f-b48d-0a3eddd2d1bd")
 	)
 	(label "GND-LOG"
+		(at 163.83 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d90f056e-d5ff-4ee7-a474-ff2658ecf2cf")
+	)
+	(label "GND-LOG"
+		(at 125.73 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec2ecbc7-7c68-445e-85a3-9fe047e7552e")
+	)
+	(label "GND-LOG"
 		(at 125.73 63.5 0)
 		(effects
 			(font
@@ -1249,6 +1299,16 @@
 			(justify left bottom)
 		)
 		(uuid "efaf1f21-9a06-42d7-8e4b-9be875459658")
+	)
+	(label "SDA"
+		(at 125.73 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2d96f6b-e72c-4f86-bae7-d126b42f25a5")
 	)
 	(label "V-UUT-SW"
 		(at 163.83 50.8 180)
