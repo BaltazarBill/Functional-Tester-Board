@@ -406,7 +406,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "a21e49ce-5b24-46b7-a2e9-35c696a207b5")
-		(property "Sheetname" "ELECTRONIC_LOAD"
+		(property "Sheetname" "Carga electrónica"
 			(at 314.96 163.1184 0)
 			(show_name no)
 			(do_not_autoplace no)
