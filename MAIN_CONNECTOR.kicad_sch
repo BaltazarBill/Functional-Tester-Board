@@ -815,7 +815,7 @@
 		(uuid "40fe3dba-ada2-4ccf-b6b7-4c674ca4660a")
 	)
 	(no_connect
-		(at 125.73 123.19)
+		(at 135.89 123.19)
 		(uuid "6eef4c45-e959-4e34-9b22-9e19bd45be8a")
 	)
 	(no_connect
@@ -982,7 +982,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 123.19) (xy 137.16 123.19)
+			(xy 135.89 123.19) (xy 137.16 123.19)
 		)
 		(stroke
 			(width 0)
