@@ -1196,6 +1196,16 @@
 		)
 		(uuid "efaf1f21-9a06-42d7-8e4b-9be875459658")
 	)
+	(label "V-UUT-SW"
+		(at 163.83 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
+	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129381-916001BLF")
 		(at 144.78 114.3 0)
