@@ -768,7 +768,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129381-916001BLF")
-		(at 144.78 105.41 0)
+		(at 144.78 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -779,7 +779,7 @@
 		(fields_autoplaced yes)
 		(uuid "90c9aafd-037f-4df5-aa61-f494decf7be9")
 		(property "Reference" "J2"
-			(at 144.78 88.9 0)
+			(at 144.78 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -789,7 +789,7 @@
 			)
 		)
 		(property "Value" "10129381-916001BLF"
-			(at 144.78 91.44 0)
+			(at 144.78 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -799,7 +799,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:10129381-916001BLF"
-			(at 144.78 129.794 0)
+			(at 144.78 138.684 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -810,7 +810,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C3331785.pdf"
-			(at 144.78 122.174 0)
+			(at 144.78 131.064 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -821,7 +821,7 @@
 			)
 		)
 		(property "Description" "Pin Header 16 Position 2.54mm Pitch Dual Row Through Hole -55℃~+105℃"
-			(at 144.78 120.142 0)
+			(at 144.78 129.032 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -832,7 +832,7 @@
 			)
 		)
 		(property "LCSC #" "C3331785"
-			(at 144.78 125.984 0)
+			(at 144.78 134.874 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -843,7 +843,7 @@
 			)
 		)
 		(property "MPN" "10129381-916001BLF"
-			(at 144.78 124.206 0)
+			(at 144.78 133.096 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -854,7 +854,7 @@
 			)
 		)
 		(property "Fabricante" "Amphenol"
-			(at 144.78 127.762 0)
+			(at 144.78 136.652 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -923,7 +923,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129382-914001BLF")
-		(at 144.78 49.53 0)
+		(at 144.78 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -934,7 +934,7 @@
 		(fields_autoplaced yes)
 		(uuid "da88b8d9-1665-43ed-b372-ed3f53ef702e")
 		(property "Reference" "J1"
-			(at 144.78 34.29 0)
+			(at 144.78 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -944,7 +944,7 @@
 			)
 		)
 		(property "Value" "10129382-914001BLF"
-			(at 144.78 36.83 0)
+			(at 144.78 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -954,7 +954,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:10129381-914001BLF"
-			(at 144.78 74.422 0)
+			(at 144.78 83.312 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -965,7 +965,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C6782182.pdf"
-			(at 144.78 63.5 0)
+			(at 144.78 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -976,7 +976,7 @@
 			)
 		)
 		(property "Description" "Pin Header 14 Position 2.54mm Pitch Dual Row Through Hole -55℃~+105℃"
-			(at 144.78 67.564 0)
+			(at 144.78 76.454 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -987,7 +987,7 @@
 			)
 		)
 		(property "LCSC #" "C6782182"
-			(at 144.78 72.136 0)
+			(at 144.78 81.026 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -998,7 +998,7 @@
 			)
 		)
 		(property "MPN" "10129381-914001BLF"
-			(at 144.78 65.532 0)
+			(at 144.78 74.422 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1009,7 +1009,7 @@
 			)
 		)
 		(property "Fabricante" "Amphenol"
-			(at 144.78 69.85 0)
+			(at 144.78 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
