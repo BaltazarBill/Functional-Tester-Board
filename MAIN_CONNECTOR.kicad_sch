@@ -1398,6 +1398,39 @@
 		)
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
 	)
+	(hierarchical_label "VCC-LOG"
+		(shape input)
+		(at 52.07 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7030e2ea-44b1-403f-ae93-2ca1e055ae0c")
+	)
+	(hierarchical_label "GND-LOG"
+		(shape input)
+		(at 52.07 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "81f0f71c-722b-45b7-82b3-b15ba93442ab")
+	)
+	(hierarchical_label "GND-UUT"
+		(shape input)
+		(at 52.07 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8940ce65-ff98-43dd-bfec-cfaaa298c106")
+	)
 	(hierarchical_label "TWI"
 		(shape input)
 		(at 49.53 109.22 180)
@@ -1408,6 +1441,17 @@
 			(justify right)
 		)
 		(uuid "ca05b56c-16b4-444b-a9e8-da0bb671632a")
+	)
+	(hierarchical_label "V-UUT-SW"
+		(shape input)
+		(at 52.07 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ea81c3dd-8591-483c-8906-4bfa4008f1c0")
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129381-916001BLF")
