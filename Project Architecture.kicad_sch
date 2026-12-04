@@ -117,7 +117,7 @@
 	)
 	(text "Page 5"
 		(exclude_from_sim no)
-		(at 250.19 135.382 0)
+		(at 236.22 116.332 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -391,7 +391,7 @@
 		)
 	)
 	(sheet
-		(at 194.31 80.01)
+		(at 180.34 60.96)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -407,7 +407,7 @@
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
-			(at 194.31 78.9809 0)
+			(at 180.34 59.9309 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -419,7 +419,7 @@
 			)
 		)
 		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
-			(at 194.31 136.4746 0)
+			(at 180.34 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
