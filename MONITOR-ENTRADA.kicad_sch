@@ -1850,7 +1850,7 @@
 		(cells
 			(table_cell "SJ1(A0)"
 				(exclude_from_sim no)
-				(at 54.61 48.26 0)
+				(at 127 49.53 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1867,7 +1867,7 @@
 			)
 			(table_cell "SJ2(A1)"
 				(exclude_from_sim no)
-				(at 73.66 48.26 0)
+				(at 146.05 49.53 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1884,7 +1884,7 @@
 			)
 			(table_cell "Dirección I²C"
 				(exclude_from_sim no)
-				(at 92.71 48.26 0)
+				(at 165.1 49.53 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1901,7 +1901,7 @@
 			)
 			(table_cell "Abierto"
 				(exclude_from_sim no)
-				(at 54.61 50.8 0)
+				(at 127 52.07 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1918,7 +1918,7 @@
 			)
 			(table_cell "Abierto"
 				(exclude_from_sim no)
-				(at 73.66 50.8 0)
+				(at 146.05 52.07 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1935,7 +1935,7 @@
 			)
 			(table_cell "0x40"
 				(exclude_from_sim no)
-				(at 92.71 50.8 0)
+				(at 165.1 52.07 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1952,7 +1952,7 @@
 			)
 			(table_cell "Cerrado"
 				(exclude_from_sim no)
-				(at 54.61 53.34 0)
+				(at 127 54.61 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1969,7 +1969,7 @@
 			)
 			(table_cell "Abierto"
 				(exclude_from_sim no)
-				(at 73.66 53.34 0)
+				(at 146.05 54.61 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1986,7 +1986,7 @@
 			)
 			(table_cell "0x41"
 				(exclude_from_sim no)
-				(at 92.71 53.34 0)
+				(at 165.1 54.61 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2003,7 +2003,7 @@
 			)
 			(table_cell "Abierto"
 				(exclude_from_sim no)
-				(at 54.61 55.88 0)
+				(at 127 57.15 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2020,7 +2020,7 @@
 			)
 			(table_cell "Cerrado"
 				(exclude_from_sim no)
-				(at 73.66 55.88 0)
+				(at 146.05 57.15 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2037,7 +2037,7 @@
 			)
 			(table_cell "0x44"
 				(exclude_from_sim no)
-				(at 92.71 55.88 0)
+				(at 165.1 57.15 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2054,7 +2054,7 @@
 			)
 			(table_cell "Cerrado"
 				(exclude_from_sim no)
-				(at 54.61 58.42 0)
+				(at 127 59.69 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2071,7 +2071,7 @@
 			)
 			(table_cell "Cerrado"
 				(exclude_from_sim no)
-				(at 73.66 58.42 0)
+				(at 146.05 59.69 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -2088,7 +2088,7 @@
 			)
 			(table_cell "0x45"
 				(exclude_from_sim no)
-				(at 92.71 58.42 0)
+				(at 165.1 59.69 0)
 				(size 19.05 2.54)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
