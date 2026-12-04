@@ -103,9 +103,9 @@
 		(uuid "94ad6bc3-4505-4c4a-89fc-83d0c51dd562")
 	)
 	(arc
-		(start 49.53 161.29)
-		(mid 50.2739 159.4939)
-		(end 52.07 158.75)
+		(start 49.53 146.05)
+		(mid 50.2739 144.2539)
+		(end 52.07 143.51)
 		(stroke
 			(width 0)
 			(type default)
