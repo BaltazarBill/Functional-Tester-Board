@@ -299,7 +299,7 @@
 		)
 	)
 	(sheet
-		(at 205.74 143.51)
+		(at 186.69 156.21)
 		(size 39.37 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -315,7 +315,7 @@
 		)
 		(uuid "a21e49ce-5b24-46b7-a2e9-35c696a207b5")
 		(property "Sheetname" "Carga electrónica"
-			(at 205.74 142.7984 0)
+			(at 186.69 155.4984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -326,7 +326,7 @@
 			)
 		)
 		(property "Sheetfile" "CARGA-ELECTRÓNICA.kicad_sch"
-			(at 205.74 172.0346 0)
+			(at 186.69 184.7346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
