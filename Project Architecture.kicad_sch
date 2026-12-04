@@ -345,7 +345,7 @@
 		)
 	)
 	(sheet
-		(at 325.12 143.51)
+		(at 304.8 143.51)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -361,7 +361,7 @@
 		)
 		(uuid "e2bf074e-67e2-43a2-ad30-0231379952f3")
 		(property "Sheetname" "Monitor de salida"
-			(at 325.12 142.7984 0)
+			(at 304.8 142.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -372,7 +372,7 @@
 			)
 		)
 		(property "Sheetfile" "MONITOR-SALIDA.kicad_sch"
-			(at 325.12 199.9746 0)
+			(at 304.8 199.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
