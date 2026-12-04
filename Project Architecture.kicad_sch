@@ -159,6 +159,20 @@
 	)
 	(text "Page 4"
 		(exclude_from_sim no)
+		(at 360.68 198.882 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+				(color 20 60 40 1)
+			)
+			(justify right bottom)
+			(href "#4")
+		)
+		(uuid "d3ee1cc3-2d98-4337-9ce7-cbcc3b87b6a4")
+	)
+	(text "Page 4"
+		(exclude_from_sim no)
 		(at 114.3 198.882 0)
 		(effects
 			(font
