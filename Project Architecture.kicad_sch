@@ -265,7 +265,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 128 255 128 1)
 		)
 		(uuid "0a9d7c2f-4973-4a52-bb63-2c0801859ff2")
 		(property "Sheetname" "Monitor de entrada"
