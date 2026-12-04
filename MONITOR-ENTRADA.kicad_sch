@@ -1201,10 +1201,10 @@
 		)
 		(uuid "04d2989c-c5af-40be-ba29-7ade81ad65e2")
 	)
-	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND-LOG, incluyendo sobretensiones transitorias."
+	(text_box "DESIGN NOTE:\nCon R3 = 100 mΩ y un rango diferencial de ±320 mV, la corriente máxima medible es de ±3,2 A. Verificar la capacidad térmica de R3 antes de operar a dicha corriente."
 		(exclude_from_sim no)
 		(at 213.36 116.84 0)
-		(size 30.48 12.7869)
+		(size 30.48 14.4669)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
