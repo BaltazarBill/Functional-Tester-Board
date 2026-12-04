@@ -1202,7 +1202,7 @@
 	(text_box "DESIGN NOTE:\nMedición de corriente en configuración High-Side mediante una resistencia shunt de 100 mΩ, sin interrumpir la referencia de masa."
 		(exclude_from_sim no)
 		(at 54.61 88.9 0)
-		(size 27.94 12.2869)
+		(size 29.21 12.2869)
 		(margins 2 2 2 2)
 		(stroke
 			(width 1)
