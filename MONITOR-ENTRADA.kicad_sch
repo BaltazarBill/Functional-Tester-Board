@@ -1200,13 +1200,13 @@
 		(uuid "dcb2915e-e259-4423-8e6f-d13acbb15d80")
 	)
 	(junction
-		(at 99.06 104.14)
+		(at 132.08 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "345738ad-4a3e-4880-8876-3e116cd8a822")
 	)
 	(junction
-		(at 115.57 107.95)
+		(at 148.59 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "964fd538-b5fd-48c0-b119-89f9740dc03e")
@@ -1247,7 +1247,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 95.25) (xy 152.4 85.09)
+			(xy 148.59 95.25) (xy 148.59 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1277,7 +1277,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 95.25) (xy 171.45 95.25)
+			(xy 148.59 95.25) (xy 171.45 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1337,7 +1337,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 99.06) (xy 135.89 85.09)
+			(xy 132.08 99.06) (xy 132.08 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1357,7 +1357,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 104.14) (xy 99.06 111.76)
+			(xy 132.08 104.14) (xy 132.08 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1387,7 +1387,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 124.46) (xy 99.06 128.27)
+			(xy 132.08 124.46) (xy 132.08 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1437,7 +1437,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 124.46) (xy 115.57 128.27)
+			(xy 148.59 124.46) (xy 148.59 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1507,7 +1507,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 107.95) (xy 115.57 111.76)
+			(xy 148.59 107.95) (xy 148.59 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1517,7 +1517,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 99.06) (xy 171.45 99.06)
+			(xy 132.08 99.06) (xy 171.45 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1546,7 +1546,7 @@
 		(uuid "c4d8a347-4f38-4714-9576-327d32b1f5de")
 	)
 	(label "SDA"
-		(at 152.4 99.06 0)
+		(at 148.59 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1556,7 +1556,7 @@
 		(uuid "cbbd34cb-7d97-4b4a-a04a-94784c98b31e")
 	)
 	(label "SCL"
-		(at 152.4 95.25 0)
+		(at 148.59 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2084,7 +2084,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 115.57 128.27 0)
+		(at 148.59 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2095,7 +2095,7 @@
 		(fields_autoplaced yes)
 		(uuid "59f7e135-163e-4712-b76f-00f52bb03873")
 		(property "Reference" "#PWR08"
-			(at 115.57 134.62 0)
+			(at 148.59 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2106,7 +2106,7 @@
 			)
 		)
 		(property "Value" "GND-LOG"
-			(at 115.57 133.35 0)
+			(at 148.59 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2116,7 +2116,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 128.27 0)
+			(at 148.59 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2127,7 +2127,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 128.27 0)
+			(at 148.59 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2138,7 +2138,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 115.57 128.27 0)
+			(at 148.59 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2433,7 +2433,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:R10K")
-		(at 135.89 78.74 270)
+		(at 132.08 78.74 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2444,7 +2444,7 @@
 		(fields_autoplaced yes)
 		(uuid "83277ff9-27c2-4773-93b6-f86d67cd89a7")
 		(property "Reference" "R4"
-			(at 138.43 77.4699 90)
+			(at 134.62 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2455,7 +2455,7 @@
 			)
 		)
 		(property "Value" "R10K"
-			(at 138.43 80.0099 90)
+			(at 134.62 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2466,7 +2466,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:R10K"
-			(at 123.444 78.74 0)
+			(at 119.634 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2477,7 +2477,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906982.pdf"
-			(at 131.826 78.74 0)
+			(at 128.016 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2488,7 +2488,7 @@
 			)
 		)
 		(property "Description" "RES 10kΩ ±1% 100mW 0603"
-			(at 130.048 78.74 0)
+			(at 126.238 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2499,7 +2499,7 @@
 			)
 		)
 		(property "LSCS #" "C2906982"
-			(at 125.222 78.74 0)
+			(at 121.412 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2510,7 +2510,7 @@
 			)
 		)
 		(property "MPN" "FRC0603F1002TS"
-			(at 128.27 78.74 0)
+			(at 124.46 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2521,7 +2521,7 @@
 			)
 		)
 		(property "Fabricante" "FOJAN"
-			(at 126.746 78.74 0)
+			(at 122.936 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2626,7 +2626,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 99.06 128.27 0)
+		(at 132.08 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2637,7 +2637,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a40cfde-6620-42a1-88f4-8d6d4f8c4607")
 		(property "Reference" "#PWR09"
-			(at 99.06 134.62 0)
+			(at 132.08 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2648,7 +2648,7 @@
 			)
 		)
 		(property "Value" "GND-LOG"
-			(at 99.06 133.35 0)
+			(at 132.08 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2658,7 +2658,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 128.27 0)
+			(at 132.08 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2669,7 +2669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 128.27 0)
+			(at 132.08 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2680,7 +2680,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 128.27 0)
+			(at 132.08 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2863,7 +2863,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:R10K")
-		(at 152.4 78.74 270)
+		(at 148.59 78.74 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2874,7 +2874,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5506e40-3e76-4d3d-9e11-c95f67d436ab")
 		(property "Reference" "R5"
-			(at 154.94 77.4699 90)
+			(at 151.13 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2885,7 +2885,7 @@
 			)
 		)
 		(property "Value" "R10K"
-			(at 154.94 80.0099 90)
+			(at 151.13 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2896,7 +2896,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:R10K"
-			(at 139.954 78.74 0)
+			(at 136.144 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2907,7 +2907,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906982.pdf"
-			(at 148.336 78.74 0)
+			(at 144.526 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2918,7 +2918,7 @@
 			)
 		)
 		(property "Description" "RES 10kΩ ±1% 100mW 0603"
-			(at 146.558 78.74 0)
+			(at 142.748 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2929,7 +2929,7 @@
 			)
 		)
 		(property "LSCS #" "C2906982"
-			(at 141.732 78.74 0)
+			(at 137.922 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2940,7 +2940,7 @@
 			)
 		)
 		(property "MPN" "FRC0603F1002TS"
-			(at 144.78 78.74 0)
+			(at 140.97 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2951,7 +2951,7 @@
 			)
 		)
 		(property "Fabricante" "FOJAN"
-			(at 143.256 78.74 0)
+			(at 139.446 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2978,7 +2978,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:R10K")
-		(at 99.06 118.11 270)
+		(at 132.08 118.11 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2989,7 +2989,7 @@
 		(fields_autoplaced yes)
 		(uuid "ceae9aff-0fe4-4f36-8ee6-eb54ce01cd3e")
 		(property "Reference" "R1"
-			(at 101.6 116.8399 90)
+			(at 134.62 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3000,7 +3000,7 @@
 			)
 		)
 		(property "Value" "R10K"
-			(at 101.6 119.3799 90)
+			(at 134.62 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3011,7 +3011,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:R10K"
-			(at 86.614 118.11 0)
+			(at 119.634 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3022,7 +3022,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906982.pdf"
-			(at 94.996 118.11 0)
+			(at 128.016 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3033,7 +3033,7 @@
 			)
 		)
 		(property "Description" "RES 10kΩ ±1% 100mW 0603"
-			(at 93.218 118.11 0)
+			(at 126.238 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3044,7 +3044,7 @@
 			)
 		)
 		(property "LSCS #" "C2906982"
-			(at 88.392 118.11 0)
+			(at 121.412 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3055,7 +3055,7 @@
 			)
 		)
 		(property "MPN" "FRC0603F1002TS"
-			(at 91.44 118.11 0)
+			(at 124.46 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3066,7 +3066,7 @@
 			)
 		)
 		(property "Fabricante" "FOJAN"
-			(at 89.916 118.11 0)
+			(at 122.936 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3093,7 +3093,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:R10K")
-		(at 115.57 118.11 270)
+		(at 148.59 118.11 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3104,7 +3104,7 @@
 		(fields_autoplaced yes)
 		(uuid "e10c8b5a-137c-43b9-96b1-5398948562b5")
 		(property "Reference" "R2"
-			(at 118.11 116.8399 90)
+			(at 151.13 116.8399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3115,7 +3115,7 @@
 			)
 		)
 		(property "Value" "R10K"
-			(at 118.11 119.3799 90)
+			(at 151.13 119.3799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3126,7 +3126,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:R10K"
-			(at 103.124 118.11 0)
+			(at 136.144 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3137,7 +3137,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906982.pdf"
-			(at 111.506 118.11 0)
+			(at 144.526 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3148,7 +3148,7 @@
 			)
 		)
 		(property "Description" "RES 10kΩ ±1% 100mW 0603"
-			(at 109.728 118.11 0)
+			(at 142.748 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3159,7 +3159,7 @@
 			)
 		)
 		(property "LSCS #" "C2906982"
-			(at 104.902 118.11 0)
+			(at 137.922 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3170,7 +3170,7 @@
 			)
 		)
 		(property "MPN" "FRC0603F1002TS"
-			(at 107.95 118.11 0)
+			(at 140.97 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3181,7 +3181,7 @@
 			)
 		)
 		(property "Fabricante" "FOJAN"
-			(at 106.426 118.11 0)
+			(at 139.446 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
