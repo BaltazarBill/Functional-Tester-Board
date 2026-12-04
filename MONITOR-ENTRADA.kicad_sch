@@ -1178,8 +1178,8 @@
 	)
 	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND-LOG, incluyendo sobretensiones transitorias."
 		(exclude_from_sim no)
-		(at 213.36 74.8431 0)
-		(size 30.48 12.7869)
+		(at 213.36 66.9296 0)
+		(size 30.48 21.9704)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
@@ -1192,7 +1192,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1 1)
+				(size 1.5 1.5)
 				(thickness 0.4)
 				(bold yes)
 				(color 0 0 0 1)
