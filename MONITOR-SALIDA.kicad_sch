@@ -1848,7 +1848,7 @@
 		(row_heights 2.54 2.54 2.54 2.54 2.54)
 		(uuid "4bbcf020-9be7-470f-baad-0d7385ce5a88")
 		(cells
-			(table_cell "SJ1(A0)"
+			(table_cell "SJ3(A0)"
 				(exclude_from_sim no)
 				(at 53.34 46.99 0)
 				(size 19.05 2.54)
