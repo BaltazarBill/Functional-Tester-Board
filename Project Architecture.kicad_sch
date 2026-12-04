@@ -189,14 +189,14 @@
 		)
 		(uuid "97bb5e92-ab26-4907-9b80-08d49465fc86")
 	)
-	(text_box "[${#}] ${TITLE}"
+	(text_box "[${#}] ${SHEETNAME}"
 		(exclude_from_sim no)
-		(at 144.78 21.59 0)
-		(size 130.81 12.7)
+		(at 118.11 20.5376 0)
+		(size 200.66 37.8824)
 		(margins 5.9999 5.9999 5.9999 5.9999)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
