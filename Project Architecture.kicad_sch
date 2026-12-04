@@ -145,7 +145,7 @@
 		(uuid "a8536f48-c537-4b46-a47f-80e42206358f")
 	)
 	(hierarchical_label "GND-LOG"
-		(shape output)
+		(shape input)
 		(at 114.3 160.02 180)
 		(effects
 			(font
@@ -171,7 +171,7 @@
 		(uuid "368f479c-efcd-4b0d-ab5e-a413e0df4a02")
 	)
 	(hierarchical_label "GND-LOG"
-		(shape output)
+		(shape input)
 		(at 140.97 160.02 0)
 		(effects
 			(font
@@ -223,7 +223,7 @@
 		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
 	)
 	(hierarchical_label "V-UUT-SW"
-		(shape output)
+		(shape input)
 		(at 140.97 156.21 0)
 		(effects
 			(font
@@ -236,7 +236,7 @@
 		(uuid "ece6ae99-504f-4aff-b0c1-7c61229ee897")
 	)
 	(hierarchical_label "V-UUT-SW"
-		(shape output)
+		(shape input)
 		(at 114.3 156.21 180)
 		(effects
 			(font
