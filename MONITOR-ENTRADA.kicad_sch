@@ -1757,7 +1757,7 @@
 				)
 				(uuid "ede37909-2b71-411a-be9a-ae0c44a733f5")
 			)
-			(table_cell "Dirección I²C (7 bits)"
+			(table_cell "Dirección I²C"
 				(exclude_from_sim no)
 				(at 63.5 153.67 0)
 				(size 19.05 2.54)
