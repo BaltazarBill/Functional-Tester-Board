@@ -403,7 +403,7 @@
 			(type solid)
 		)
 		(fill
-			(color 255 200 0 0.502)
+			(color 128 255 128 1)
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
