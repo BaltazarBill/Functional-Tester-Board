@@ -391,8 +391,8 @@
 		)
 	)
 	(sheet
-		(at 205.74 85.09)
-		(size 36.83 38.1)
+		(at 194.31 80.01)
+		(size 55.88 43.18)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -407,7 +407,7 @@
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
-			(at 205.74 84.0609 0)
+			(at 194.31 78.9809 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -419,7 +419,7 @@
 			)
 		)
 		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
-			(at 205.74 123.7746 0)
+			(at 194.31 123.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
