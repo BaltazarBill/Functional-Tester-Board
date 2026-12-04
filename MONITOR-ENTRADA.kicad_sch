@@ -1192,7 +1192,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1 1)
 				(thickness 0.4)
 				(bold yes)
 				(color 255 0 0 1)
