@@ -460,7 +460,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.905 1.905)
+					(size 2 2)
 					(bold yes)
 				)
 				(justify left bottom)
