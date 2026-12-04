@@ -439,8 +439,8 @@
 		)
 	)
 	(sheet
-		(at 54.61 148.59)
-		(size 57.15 48.26)
+		(at 54.61 143.51)
+		(size 57.15 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -455,7 +455,7 @@
 		)
 		(uuid "f06537ee-772d-44d3-8c50-e0ba41038c9c")
 		(property "Sheetname" "Conectores principales"
-			(at 54.61 147.5609 0)
+			(at 54.61 142.4571 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -467,7 +467,7 @@
 			)
 		)
 		(property "Sheetfile" "CONECTORES-PRINCIPALES.kicad_sch"
-			(at 54.61 197.4346 0)
+			(at 54.61 199.9984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
