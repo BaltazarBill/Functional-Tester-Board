@@ -285,7 +285,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 46.99) (xy 62.23 46.99)
+			(xy 39.37 52.07) (xy 52.07 52.07)
 		)
 		(stroke
 			(width 0)
@@ -295,7 +295,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 52.07) (xy 62.23 52.07)
+			(xy 39.37 57.15) (xy 52.07 57.15)
 		)
 		(stroke
 			(width 0)
@@ -305,7 +305,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 46.99) (xy 62.23 41.91)
+			(xy 52.07 52.07) (xy 52.07 46.99)
 		)
 		(stroke
 			(width 0)
@@ -315,7 +315,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 52.07) (xy 62.23 57.15)
+			(xy 52.07 57.15) (xy 52.07 62.23)
 		)
 		(stroke
 			(width 0)
@@ -325,7 +325,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 49.53 52.07 180)
+		(at 39.37 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -336,7 +336,7 @@
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
-		(at 49.53 46.99 180)
+		(at 39.37 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -347,7 +347,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 62.23 41.91 0)
+		(at 52.07 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -358,7 +358,7 @@
 		(fields_autoplaced yes)
 		(uuid "746ae390-143f-4bc2-9439-2caedaf77e87")
 		(property "Reference" "#PWR01"
-			(at 62.23 45.72 0)
+			(at 52.07 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -369,7 +369,7 @@
 			)
 		)
 		(property "Value" "VCC-LOG"
-			(at 62.23 36.83 0)
+			(at 52.07 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -379,7 +379,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 41.91 0)
+			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -390,7 +390,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 41.91 0)
+			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -401,7 +401,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 62.23 41.91 0)
+			(at 52.07 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -425,7 +425,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 62.23 57.15 0)
+		(at 52.07 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -436,7 +436,7 @@
 		(fields_autoplaced yes)
 		(uuid "e883b23f-1f20-47c1-8968-0d1d2b284881")
 		(property "Reference" "#PWR02"
-			(at 62.23 63.5 0)
+			(at 52.07 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -447,7 +447,7 @@
 			)
 		)
 		(property "Value" "GND-LOG"
-			(at 62.23 62.23 0)
+			(at 52.07 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -457,7 +457,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 57.15 0)
+			(at 52.07 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -468,7 +468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 57.15 0)
+			(at 52.07 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -479,7 +479,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 62.23 57.15 0)
+			(at 52.07 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
