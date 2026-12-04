@@ -1176,10 +1176,10 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "DESIGN NOTE:\nExample text for debug notes."
+	(text_box "DESIGN NOTE:\nLos jumpers SJ1 y SJ2 permiten configurar la dirección I²C del INA219. Verificar que los monitores de entrada y salida posean direcciones diferentes."
 		(exclude_from_sim no)
 		(at 76.2 36.83 0)
-		(size 30.48 20.32)
+		(size 49.53 24.13)
 		(margins 2 2 2 2)
 		(stroke
 			(width 1)
