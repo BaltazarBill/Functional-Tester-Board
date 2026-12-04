@@ -25,9 +25,9 @@
 		(uuid "13e3bc56-4a98-40ef-8c39-3b21620a792f")
 	)
 	(arc
-		(start 318.79 146.03)
-		(mid 317.8949 145.6551)
-		(end 317.52 144.76)
+		(start 203.22 92.69)
+		(mid 202.3249 92.3151)
+		(end 201.95 91.42)
 		(stroke
 			(width 0)
 			(type default)
@@ -38,9 +38,9 @@
 		(uuid "19c30b2f-1391-4be0-8a5f-17a3226c0876")
 	)
 	(arc
-		(start 317.52 147.3)
-		(mid 317.8949 146.4049)
-		(end 318.79 146.03)
+		(start 201.95 93.96)
+		(mid 202.3249 93.0649)
+		(end 203.22 92.69)
 		(stroke
 			(width 0)
 			(type default)
@@ -51,9 +51,9 @@
 		(uuid "5b059745-d833-4f9d-9745-ec7a90904541")
 	)
 	(arc
-		(start 317.52 156.19)
-		(mid 316.7761 157.9861)
-		(end 314.98 158.73)
+		(start 201.95 102.85)
+		(mid 201.2061 104.6461)
+		(end 199.41 105.39)
 		(stroke
 			(width 0)
 			(type default)
@@ -90,9 +90,9 @@
 		(uuid "7c454724-851d-42c5-8823-df570c1fc5eb")
 	)
 	(arc
-		(start 314.98 133.33)
-		(mid 316.7702 134.0798)
-		(end 317.52 135.87)
+		(start 199.41 79.99)
+		(mid 201.2002 80.7398)
+		(end 201.95 82.53)
 		(stroke
 			(width 0)
 			(type default)
@@ -117,7 +117,7 @@
 	)
 	(text "Page 5"
 		(exclude_from_sim no)
-		(at 309.88 154.94 0)
+		(at 194.31 101.6 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -168,7 +168,7 @@
 	)
 	(text_box "Description"
 		(exclude_from_sim no)
-		(at 318.77 143.51 0)
+		(at 203.2 90.17 0)
 		(size 26.015 5.1)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
@@ -224,7 +224,7 @@
 	)
 	(polyline
 		(pts
-			(xy 317.5 147.32) (xy 317.5 156.21)
+			(xy 201.93 93.98) (xy 201.93 102.87)
 		)
 		(stroke
 			(width 0)
@@ -244,7 +244,7 @@
 	)
 	(polyline
 		(pts
-			(xy 317.5 135.89) (xy 317.5 144.78)
+			(xy 201.93 82.55) (xy 201.93 91.44)
 		)
 		(stroke
 			(width 0)
@@ -299,7 +299,7 @@
 		)
 	)
 	(sheet
-		(at 223.52 182.88)
+		(at 158.75 121.92)
 		(size 39.37 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -315,7 +315,7 @@
 		)
 		(uuid "a21e49ce-5b24-46b7-a2e9-35c696a207b5")
 		(property "Sheetname" "Carga electrónica"
-			(at 223.52 182.1684 0)
+			(at 158.75 121.2084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -326,7 +326,7 @@
 			)
 		)
 		(property "Sheetfile" "CARGA-ELECTRÓNICA.kicad_sch"
-			(at 223.52 211.4046 0)
+			(at 158.75 150.4446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -391,7 +391,7 @@
 		)
 	)
 	(sheet
-		(at 274.32 135.89)
+		(at 158.75 82.55)
 		(size 36.83 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -407,7 +407,7 @@
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
-			(at 274.32 134.8609 0)
+			(at 158.75 81.5209 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -419,7 +419,7 @@
 			)
 		)
 		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
-			(at 274.32 156.7946 0)
+			(at 158.75 103.4546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
