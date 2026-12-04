@@ -391,8 +391,8 @@
 		)
 	)
 	(sheet
-		(at 205.74 104.14)
-		(size 36.83 20.32)
+		(at 205.74 85.09)
+		(size 36.83 39.37)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -407,7 +407,7 @@
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
-			(at 205.74 103.1109 0)
+			(at 205.74 84.0609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
