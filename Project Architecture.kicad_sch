@@ -345,8 +345,8 @@
 		)
 	)
 	(sheet
-		(at 269.24 147.32)
-		(size 36.83 22.86)
+		(at 269.24 144.78)
+		(size 36.83 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -361,7 +361,7 @@
 		)
 		(uuid "e2bf074e-67e2-43a2-ad30-0231379952f3")
 		(property "Sheetname" "Monitor de salida"
-			(at 269.24 146.6084 0)
+			(at 269.24 144.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
