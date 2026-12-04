@@ -104,18 +104,8 @@
 		)
 		(uuid "f4789478-c68e-4cee-9edd-5d11b744f94d")
 	)
-	(wire
-		(pts
-			(xy 114.3 152.4) (xy 140.97 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa2d0f05-c1d6-46d4-961a-fbf09cbcba4e")
-	)
 	(hierarchical_label "VCC-LOG"
-		(shape input)
+		(shape output)
 		(at 114.3 152.4 180)
 		(effects
 			(font
@@ -123,10 +113,10 @@
 			)
 			(justify right)
 		)
-		(uuid "1958b96c-ace6-4f7f-b18f-9433d1d47e85")
+		(uuid "368f479c-efcd-4b0d-ab5e-a413e0df4a02")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape input)
+		(shape output)
 		(at 140.97 152.4 0)
 		(effects
 			(font
@@ -134,7 +124,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2e43169a-d9d8-40d0-8041-c3380a8a072e")
+		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
 	)
 	(sheet
 		(at 140.97 143.51)
