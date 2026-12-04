@@ -1623,7 +1623,7 @@
 		)
 		(uuid "aac1e667-3aa9-4091-8e36-e943cd79e1f5")
 	)
-	(label "SDA"
+	(label "VIN1-"
 		(at 52.07 125.73 0)
 		(effects
 			(font
