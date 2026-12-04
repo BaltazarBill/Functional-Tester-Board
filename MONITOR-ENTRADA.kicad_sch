@@ -1227,6 +1227,24 @@
 		(uuid "45bcd318-b8b4-4637-a0e6-31485fc284a9")
 	)
 	(bus_entry
+		(at 43.18 123.19)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79da8366-df35-48d3-b6b7-17c53910d157")
+	)
+	(bus_entry
+		(at 43.18 119.38)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93b78353-5071-489e-816f-5a78877c3c7d")
+	)
+	(bus_entry
 		(at 43.18 88.9)
 		(size 2.54 2.54)
 		(stroke
@@ -1234,6 +1252,16 @@
 			(type default)
 		)
 		(uuid "c64a7900-253f-458b-8ae6-073168804872")
+	)
+	(bus
+		(pts
+			(xy 33.02 115.57) (xy 43.18 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00a09ee6-5556-44c3-86c5-a0500a15ff2a")
 	)
 	(wire
 		(pts
@@ -1447,6 +1475,26 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 125.73) (xy 52.07 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1425c3c-8310-4951-b8a1-5c06d98a1ea7")
+	)
+	(bus
+		(pts
+			(xy 43.18 115.57) (xy 43.18 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b15b1cd5-4b59-44c9-93cd-72c373cf1a2b")
+	)
+	(wire
+		(pts
 			(xy 110.49 81.28) (xy 110.49 91.44)
 		)
 		(stroke
@@ -1474,6 +1522,16 @@
 			(type default)
 		)
 		(uuid "cbf476a1-e5bd-4b30-a0e2-5464eebb8e80")
+	)
+	(wire
+		(pts
+			(xy 45.72 121.92) (xy 52.07 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d167ec0b-5538-4dbb-9a92-57b19bb14d1c")
 	)
 	(wire
 		(pts
@@ -1546,6 +1604,16 @@
 		(uuid "f7c2e89b-0db8-4356-a6fe-bf071f6a5271")
 	)
 	(label "SCL"
+		(at 52.07 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fcc357d-6320-4314-a834-fa5a51948bf3")
+	)
+	(label "SCL"
 		(at 52.07 91.44 0)
 		(effects
 			(font
@@ -1554,6 +1622,16 @@
 			(justify left bottom)
 		)
 		(uuid "aac1e667-3aa9-4091-8e36-e943cd79e1f5")
+	)
+	(label "SDA"
+		(at 52.07 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5e0d673-099d-4424-ab2d-eb1502ff9b3b")
 	)
 	(label "SDA"
 		(at 52.07 95.25 0)
@@ -1595,6 +1673,17 @@
 			(justify right)
 		)
 		(uuid "7f6af849-dbf0-442a-ac50-06195fb5292a")
+	)
+	(hierarchical_label "TWI"
+		(shape input)
+		(at 33.02 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "93134640-4a1c-499d-9d5e-887a8cdbaebe")
 	)
 	(hierarchical_label "TWI"
 		(shape input)
