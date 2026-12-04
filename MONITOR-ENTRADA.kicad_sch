@@ -1203,7 +1203,7 @@
 	)
 	(text_box "LAYOUT NOTE:\nDimensionar las pistas VIN1+ y VIN1− para la máxima corriente de ensayo, considerando las restricciones térmicas de la PCB."
 		(exclude_from_sim no)
-		(at 30.48 179.0699 0)
+		(at 31.75 177.8 0)
 		(size 48.26 11.4299)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
@@ -1217,7 +1217,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1 1)
+				(size 1.5 1.5)
 				(thickness 0.4)
 				(bold yes)
 				(color 0 0 0 1)
@@ -1253,7 +1253,7 @@
 	)
 	(text_box "LAYOUT NOTE:\nUbicar C1 (100 nF) lo más próximo posible a los pines 4 (VCC) y 3 (GND) de U1."
 		(exclude_from_sim no)
-		(at 30.48 163.8299 0)
+		(at 31.75 160.0201 0)
 		(size 48.26 11.4299)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
@@ -1267,7 +1267,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1 1)
+				(size 1.5 1.5)
 				(thickness 0.4)
 				(bold yes)
 				(color 0 0 0 1)
@@ -1278,8 +1278,8 @@
 	)
 	(text_box "LAYOUT NOTE:\nImplementar conexiones Kelvin desde los terminales de R3 hasta los pines VIN+ y VIN− de U1, evitando incluir la caída de tensión de las pistas de potencia en la medición."
 		(exclude_from_sim no)
-		(at 30.48 148.59 0)
-		(size 48.26 11.4299)
+		(at 31.75 137.1601 0)
+		(size 48.26 19.4504)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
@@ -1292,7 +1292,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1 1)
+				(size 1.5 1.5)
 				(thickness 0.4)
 				(bold yes)
 				(color 0 0 0 1)
