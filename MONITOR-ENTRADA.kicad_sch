@@ -1226,6 +1226,31 @@
 		)
 		(uuid "247d82f9-ab22-4645-9a02-0d000b1ac860")
 	)
+	(text_box "LAYOUT NOTE:\nExample text for critical layout guidelines."
+		(exclude_from_sim no)
+		(at 16.51 125.73 0)
+		(size 30.48 20.32)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+				(color 0 0 255 1)
+			)
+			(justify left top)
+		)
+		(uuid "2ef2f455-f57d-4daa-926e-e4d316254523")
+	)
 	(text_box "DESIGN NOTE:\nLos jumpers SJ1 y SJ2 permiten configurar la dirección I²C del INA219. Verificar que los monitores de entrada y salida posean direcciones diferentes."
 		(exclude_from_sim no)
 		(at 54.61 71.9431 0)
