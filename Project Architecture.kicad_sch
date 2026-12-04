@@ -253,7 +253,7 @@
 		(uuid "9543d363-0f36-4c41-97bc-b97723f48818")
 	)
 	(sheet
-		(at 118.11 143.51)
+		(at 153.67 143.51)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -269,7 +269,7 @@
 		)
 		(uuid "0a9d7c2f-4973-4a52-bb63-2c0801859ff2")
 		(property "Sheetname" "Monitor de entrada"
-			(at 118.11 142.7984 0)
+			(at 153.67 142.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -280,7 +280,7 @@
 			)
 		)
 		(property "Sheetfile" "MONITOR-ENTRADA.kicad_sch"
-			(at 118.11 199.9746 0)
+			(at 153.67 199.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -299,7 +299,7 @@
 		)
 	)
 	(sheet
-		(at 181.61 143.51)
+		(at 233.68 144.78)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -315,7 +315,7 @@
 		)
 		(uuid "a21e49ce-5b24-46b7-a2e9-35c696a207b5")
 		(property "Sheetname" "Carga electrónica"
-			(at 181.61 142.7984 0)
+			(at 233.68 144.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -326,7 +326,7 @@
 			)
 		)
 		(property "Sheetfile" "CARGA-ELECTRÓNICA.kicad_sch"
-			(at 181.61 199.9746 0)
+			(at 233.68 201.2446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
