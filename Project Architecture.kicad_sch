@@ -451,7 +451,7 @@
 			(type solid)
 		)
 		(fill
-			(color 128 255 128 0.5)
+			(color 0 194 0 1)
 		)
 		(uuid "f06537ee-772d-44d3-8c50-e0ba41038c9c")
 		(property "Sheetname" "Conectores principales"
