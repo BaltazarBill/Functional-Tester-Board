@@ -1201,7 +1201,7 @@
 		)
 		(uuid "04d2989c-c5af-40be-ba29-7ade81ad65e2")
 	)
-	(text_box "LAYOUT NOTE:\nImplementar conexiones Kelvin desde los terminales de R3 hasta los pines VIN+ y VIN− de U1, evitando incluir la caída de tensión de las pistas de potencia en la medición."
+	(text_box "LAYOUT NOTE:\nDimensionar las pistas VIN1+ y VIN1− para la máxima corriente de ensayo, considerando las restricciones térmicas de la PCB."
 		(exclude_from_sim no)
 		(at 30.48 161.29 0)
 		(size 48.26 11.4299)
