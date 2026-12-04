@@ -25,9 +25,9 @@
 		(uuid "13e3bc56-4a98-40ef-8c39-3b21620a792f")
 	)
 	(arc
-		(start 143.53 143.49)
-		(mid 142.6349 143.1151)
-		(end 142.26 142.22)
+		(start 318.79 146.03)
+		(mid 317.8949 145.6551)
+		(end 317.52 144.76)
 		(stroke
 			(width 0)
 			(type default)
@@ -38,9 +38,9 @@
 		(uuid "19c30b2f-1391-4be0-8a5f-17a3226c0876")
 	)
 	(arc
-		(start 142.26 144.76)
-		(mid 142.6349 143.8649)
-		(end 143.53 143.49)
+		(start 317.52 147.3)
+		(mid 317.8949 146.4049)
+		(end 318.79 146.03)
 		(stroke
 			(width 0)
 			(type default)
@@ -51,9 +51,9 @@
 		(uuid "5b059745-d833-4f9d-9745-ec7a90904541")
 	)
 	(arc
-		(start 142.26 153.65)
-		(mid 141.5161 155.4461)
-		(end 139.72 156.19)
+		(start 317.52 156.19)
+		(mid 316.7761 157.9861)
+		(end 314.98 158.73)
 		(stroke
 			(width 0)
 			(type default)
@@ -90,9 +90,9 @@
 		(uuid "7c454724-851d-42c5-8823-df570c1fc5eb")
 	)
 	(arc
-		(start 139.72 130.79)
-		(mid 141.5102 131.5398)
-		(end 142.26 133.33)
+		(start 314.98 133.33)
+		(mid 316.7702 134.0798)
+		(end 317.52 135.87)
 		(stroke
 			(width 0)
 			(type default)
@@ -117,7 +117,7 @@
 	)
 	(text "Page 5"
 		(exclude_from_sim no)
-		(at 134.62 152.4 0)
+		(at 309.88 154.94 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -168,7 +168,7 @@
 	)
 	(text_box "Description"
 		(exclude_from_sim no)
-		(at 143.51 140.97 0)
+		(at 318.77 143.51 0)
 		(size 26.015 5.1)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
@@ -224,7 +224,7 @@
 	)
 	(polyline
 		(pts
-			(xy 142.24 144.78) (xy 142.24 153.67)
+			(xy 317.5 147.32) (xy 317.5 156.21)
 		)
 		(stroke
 			(width 0)
@@ -244,7 +244,7 @@
 	)
 	(polyline
 		(pts
-			(xy 142.24 133.35) (xy 142.24 142.24)
+			(xy 317.5 135.89) (xy 317.5 144.78)
 		)
 		(stroke
 			(width 0)
@@ -483,7 +483,7 @@
 		)
 	)
 	(sheet
-		(at 99.06 133.35)
+		(at 274.32 135.89)
 		(size 36.83 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -499,7 +499,7 @@
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
-			(at 99.06 132.3209 0)
+			(at 274.32 134.8609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -511,7 +511,7 @@
 			)
 		)
 		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
-			(at 99.06 154.2546 0)
+			(at 274.32 156.7946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
