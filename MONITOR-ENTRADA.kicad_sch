@@ -1226,7 +1226,7 @@
 		)
 		(uuid "247d82f9-ab22-4645-9a02-0d000b1ac860")
 	)
-	(text_box "LAYOUT NOTE:\nExample text for critical layout guidelines."
+	(text_box "LAYOUT NOTE:\nImplementar conexiones Kelvin desde los terminales de R3 hasta los pines VIN+ y VIN− de U1, evitando incluir la caída de tensión de las pistas de potencia en la medición."
 		(exclude_from_sim no)
 		(at 16.51 125.73 0)
 		(size 30.48 20.32)
@@ -1242,10 +1242,10 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1 1)
 				(thickness 0.4)
 				(bold yes)
-				(color 0 0 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left top)
 		)
