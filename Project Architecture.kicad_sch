@@ -392,7 +392,7 @@
 	)
 	(sheet
 		(at 205.74 85.09)
-		(size 36.83 39.37)
+		(size 36.83 38.1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -419,7 +419,7 @@
 			)
 		)
 		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
-			(at 205.74 125.0446 0)
+			(at 205.74 123.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
