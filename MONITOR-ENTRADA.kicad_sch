@@ -1200,7 +1200,7 @@
 		(uuid "dcb2915e-e259-4423-8e6f-d13acbb15d80")
 	)
 	(junction
-		(at 226.06 114.3)
+		(at 227.33 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "20e6f0fc-caa8-44d9-bf96-fa154ad92d6f")
@@ -1212,7 +1212,7 @@
 		(uuid "345738ad-4a3e-4880-8876-3e116cd8a822")
 	)
 	(junction
-		(at 226.06 91.44)
+		(at 227.33 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7573854a-c09c-4ab1-a34e-e6da7993e219")
@@ -1317,7 +1317,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 91.44) (xy 226.06 96.52)
+			(xy 227.33 91.44) (xy 227.33 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1537,7 +1537,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 114.3) (xy 226.06 109.22)
+			(xy 227.33 114.3) (xy 227.33 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2655,7 +2655,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:01R")
-		(at 226.06 102.87 270)
+		(at 227.33 102.87 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2666,7 +2666,7 @@
 		(fields_autoplaced yes)
 		(uuid "7fada6aa-530d-4a8d-a92e-1ac092ed27d5")
 		(property "Reference" "R3"
-			(at 228.6 101.5999 90)
+			(at 229.87 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2677,7 +2677,7 @@
 			)
 		)
 		(property "Value" "01R"
-			(at 228.6 104.1399 90)
+			(at 229.87 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2688,7 +2688,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:R10K"
-			(at 213.614 102.87 0)
+			(at 214.884 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2699,7 +2699,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C105588.pdf"
-			(at 221.996 102.87 0)
+			(at 223.266 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2710,7 +2710,7 @@
 			)
 		)
 		(property "Description" "RES 100Ω ±1% 100mW 0603"
-			(at 220.218 102.87 0)
+			(at 221.488 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2721,7 +2721,7 @@
 			)
 		)
 		(property "LSCS #" "C105588"
-			(at 215.392 102.87 0)
+			(at 216.662 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2732,7 +2732,7 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07100RL"
-			(at 218.44 102.87 0)
+			(at 219.71 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2743,7 +2743,7 @@
 			)
 		)
 		(property "Fabricante" "YAGEO"
-			(at 216.916 102.87 0)
+			(at 218.186 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
