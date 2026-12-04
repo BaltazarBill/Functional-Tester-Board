@@ -604,7 +604,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "MAIN_CONNECTOR.kicad_sch"
+		(property "Sheetfile" "CONECTORES-PRINCIPALES.kicad_sch"
 			(at 190.5 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
