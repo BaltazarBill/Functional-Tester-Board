@@ -168,6 +168,26 @@
 		)
 		(uuid "dcb2915e-e259-4423-8e6f-d13acbb15d80")
 	)
+	(wire
+		(pts
+			(xy 49.53 46.99) (xy 62.23 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15ba8769-84a1-4da3-8b1f-da6e2d480ef5")
+	)
+	(wire
+		(pts
+			(xy 62.23 46.99) (xy 62.23 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9e7049c-7a83-42d9-acfc-3cefa2da031e")
+	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
 		(at 49.53 52.07 180)
@@ -213,7 +233,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC"
+		(property "Value" "VCC-LOG"
 			(at 62.23 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
