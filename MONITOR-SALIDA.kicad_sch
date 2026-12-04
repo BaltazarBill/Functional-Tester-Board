@@ -1675,7 +1675,7 @@
 		)
 		(uuid "11bf327e-6798-4d50-a079-ab1100643fd8")
 	)
-	(label "VIN1+"
+	(label "VOUT2+"
 		(at 247.65 88.9 180)
 		(effects
 			(font
