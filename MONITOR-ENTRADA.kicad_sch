@@ -834,6 +834,16 @@
 		)
 		(uuid "77d8e57b-b81c-4cc7-aaaa-736cbb637cbb")
 	)
+	(wire
+		(pts
+			(xy 128.27 92.71) (xy 139.7 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ac696c-b33f-4733-a45a-8cc6ae9bc3bb")
+	)
 	(bus
 		(pts
 			(xy 91.44 52.07) (xy 91.44 63.5)
@@ -853,6 +863,16 @@
 			(type default)
 		)
 		(uuid "aa14ed73-1004-4d80-afff-5b06d5a270e0")
+	)
+	(wire
+		(pts
+			(xy 128.27 96.52) (xy 139.7 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01cc908-26c9-43e9-b840-7ddbfc4c2f24")
 	)
 	(wire
 		(pts
@@ -903,6 +923,26 @@
 			(type default)
 		)
 		(uuid "ec91eed0-2583-4337-a365-920a41573e92")
+	)
+	(label "SCL"
+		(at 128.27 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ce5ef11-b613-4a24-ac2f-d3db993a5821")
+	)
+	(label "SDA"
+		(at 128.27 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bee814f-b351-4c30-8f6f-5a746ff97555")
 	)
 	(label "SCL"
 		(at 100.33 58.42 0)
