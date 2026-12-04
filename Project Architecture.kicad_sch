@@ -11,7 +11,7 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols)
-	(text "Page 4"
+	(text "Page 11"
 		(exclude_from_sim no)
 		(at 277.876 198.882 0)
 		(effects
@@ -21,7 +21,7 @@
 				(color 20 60 40 1)
 			)
 			(justify right bottom)
-			(href "#4")
+			(href "#11")
 		)
 		(uuid "421727e5-8d59-40c1-8825-b40c1f6aa885")
 	)
