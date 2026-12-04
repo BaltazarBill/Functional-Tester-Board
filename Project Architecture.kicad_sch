@@ -25,9 +25,9 @@
 		(uuid "13e3bc56-4a98-40ef-8c39-3b21620a792f")
 	)
 	(arc
-		(start 372.13 86.34)
-		(mid 371.2349 85.9651)
-		(end 370.86 85.07)
+		(start 283.23 87.61)
+		(mid 282.3349 87.2351)
+		(end 281.96 86.34)
 		(stroke
 			(width 0)
 			(type default)
@@ -38,9 +38,9 @@
 		(uuid "19c30b2f-1391-4be0-8a5f-17a3226c0876")
 	)
 	(arc
-		(start 370.86 87.61)
-		(mid 371.2349 86.7149)
-		(end 372.13 86.34)
+		(start 281.96 88.88)
+		(mid 282.3349 87.9849)
+		(end 283.23 87.61)
 		(stroke
 			(width 0)
 			(type default)
@@ -51,9 +51,9 @@
 		(uuid "5b059745-d833-4f9d-9745-ec7a90904541")
 	)
 	(arc
-		(start 370.86 96.5)
-		(mid 370.1161 98.2961)
-		(end 368.32 99.04)
+		(start 281.96 97.77)
+		(mid 281.2161 99.5661)
+		(end 279.42 100.31)
 		(stroke
 			(width 0)
 			(type default)
@@ -90,9 +90,9 @@
 		(uuid "7c454724-851d-42c5-8823-df570c1fc5eb")
 	)
 	(arc
-		(start 368.32 73.64)
-		(mid 370.1102 74.3898)
-		(end 370.86 76.18)
+		(start 279.42 74.91)
+		(mid 281.2102 75.6598)
+		(end 281.96 77.45)
 		(stroke
 			(width 0)
 			(type default)
@@ -168,7 +168,7 @@
 	)
 	(text_box "Description"
 		(exclude_from_sim no)
-		(at 372.11 83.82 0)
+		(at 283.21 85.09 0)
 		(size 26.015 5.1)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
@@ -224,7 +224,7 @@
 	)
 	(polyline
 		(pts
-			(xy 370.84 87.63) (xy 370.84 96.52)
+			(xy 281.94 88.9) (xy 281.94 97.79)
 		)
 		(stroke
 			(width 0)
@@ -244,7 +244,7 @@
 	)
 	(polyline
 		(pts
-			(xy 370.84 76.2) (xy 370.84 85.09)
+			(xy 281.94 77.47) (xy 281.94 86.36)
 		)
 		(stroke
 			(width 0)
