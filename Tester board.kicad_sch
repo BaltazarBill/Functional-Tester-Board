@@ -420,7 +420,7 @@
 		)
 		(uuid "3e77b120-e346-455e-abaf-4a9c7d1682fd")
 	)
-	(text "${CURRENTDATE}"
+	(text "${RELEASE_DATE_NUM}"
 		(exclude_from_sim no)
 		(at 388.62 40.64 0)
 		(effects
