@@ -1200,10 +1200,22 @@
 		(uuid "dcb2915e-e259-4423-8e6f-d13acbb15d80")
 	)
 	(junction
+		(at 232.41 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20e6f0fc-caa8-44d9-bf96-fa154ad92d6f")
+	)
+	(junction
 		(at 132.08 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "345738ad-4a3e-4880-8876-3e116cd8a822")
+	)
+	(junction
+		(at 232.41 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7573854a-c09c-4ab1-a34e-e6da7993e219")
 	)
 	(junction
 		(at 148.59 107.95)
@@ -1352,6 +1364,16 @@
 			(type default)
 		)
 		(uuid "38036575-9465-4376-9ebc-cce06040dabf")
+	)
+	(wire
+		(pts
+			(xy 232.41 114.3) (xy 243.84 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c9a9959-002e-4ed6-8f27-f5e4b313f8be")
 	)
 	(wire
 		(pts
@@ -1605,6 +1627,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 91.44) (xy 243.84 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb6f80ae-8e82-465a-8c85-37016691b5c4")
+	)
+	(wire
+		(pts
 			(xy 52.07 57.15) (xy 52.07 62.23)
 		)
 		(stroke
@@ -1664,6 +1696,16 @@
 		(uuid "aac1e667-3aa9-4091-8e36-e943cd79e1f5")
 	)
 	(label "VIN1-"
+		(at 243.84 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac027da3-face-4e02-a578-10921b05c654")
+	)
+	(label "VIN1-"
 		(at 52.07 125.73 0)
 		(effects
 			(font
@@ -1692,6 +1734,16 @@
 			(justify left bottom)
 		)
 		(uuid "cbbd34cb-7d97-4b4a-a04a-94784c98b31e")
+	)
+	(label "VIN1+"
+		(at 243.84 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f2e09d3a-c5e5-45ac-b7cc-40d5c6b8cc41")
 	)
 	(label "SCL"
 		(at 148.59 95.25 0)
