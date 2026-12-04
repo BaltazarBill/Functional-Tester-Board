@@ -28,4 +28,28 @@
 		)
 		(uuid "dcb2915e-e259-4423-8e6f-d13acbb15d80")
 	)
+	(global_label "VCC-LOG"
+		(shape input)
+		(at 49.53 50.8 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2647b5fe-54df-4b68-841f-33c058de9174")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.7152 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 )
