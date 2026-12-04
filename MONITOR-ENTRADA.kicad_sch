@@ -1203,8 +1203,8 @@
 	)
 	(text_box "LAYOUT NOTE:\nDimensionar las pistas VIN1+ y VIN1− para la máxima corriente de ensayo, considerando las restricciones térmicas de la PCB."
 		(exclude_from_sim no)
-		(at 31.75 177.8 0)
-		(size 48.26 11.4299)
+		(at 31.75 174.8396 0)
+		(size 48.26 16.9304)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
