@@ -544,7 +544,7 @@
 			(color 255 200 0 0.502)
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
-		(property "Sheetname" "Cama de Pogo"
+		(property "Sheetname" "Cama de Pogos"
 			(at 190.5 113.2709 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -556,7 +556,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "POGO_BED.kicad_sch"
+		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
 			(at 190.5 135.2046 0)
 			(show_name no)
 			(do_not_autoplace no)
