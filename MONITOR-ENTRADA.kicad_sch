@@ -1007,6 +1007,26 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 101.6) (xy 91.44 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eb52d05-1448-4d29-9dbc-88a8208af542")
+	)
+	(wire
+		(pts
+			(xy 91.44 101.6) (xy 91.44 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61f7e19f-6123-47ca-89b4-03ed1419785e")
+	)
+	(wire
+		(pts
 			(xy 93.98 62.23) (xy 100.33 62.23)
 		)
 		(stroke
@@ -1067,6 +1087,26 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 105.41) (xy 107.95 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8118ba6-77bb-4076-9d92-30889598144a")
+	)
+	(wire
+		(pts
+			(xy 107.95 121.92) (xy 107.95 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb5e5b11-67a5-40ae-8c84-4e62b7ad86e4")
+	)
+	(wire
+		(pts
 			(xy 52.07 52.07) (xy 52.07 46.99)
 		)
 		(stroke
@@ -1094,6 +1134,16 @@
 			(type default)
 		)
 		(uuid "ec91eed0-2583-4337-a365-920a41573e92")
+	)
+	(wire
+		(pts
+			(xy 107.95 105.41) (xy 107.95 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f330f8d1-9b43-4cb4-a633-a84c42057ff3")
 	)
 	(label "SCL"
 		(at 128.27 92.71 0)
