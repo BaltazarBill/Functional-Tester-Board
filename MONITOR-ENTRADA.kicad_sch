@@ -301,17 +301,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "45d37e08-85fe-4cdb-b8d1-01981ba50b89")
-	)
-	(wire
-		(pts
-			(xy 62.23 52.07) (xy 62.23 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86421770-57de-4f72-98dd-d3a3d448f517")
+		(uuid "38036575-9465-4376-9ebc-cce06040dabf")
 	)
 	(wire
 		(pts
@@ -322,6 +312,16 @@
 			(type default)
 		)
 		(uuid "d9e7049c-7a83-42d9-acfc-3cefa2da031e")
+	)
+	(wire
+		(pts
+			(xy 62.23 52.07) (xy 62.23 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec91eed0-2583-4337-a365-920a41573e92")
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
