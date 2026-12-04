@@ -325,7 +325,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "FAN_CONTROL.kicad_sch"
+		(property "Sheetfile" "CONTROL-COOLER.kicad_sch"
 			(at 339.09 99.6446 0)
 			(show_name no)
 			(do_not_autoplace no)
