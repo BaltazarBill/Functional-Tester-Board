@@ -119,7 +119,6 @@
 		(at 114.3 152.4 180)
 		(effects
 			(font
-				(face "KiCad Font")
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
