@@ -1178,8 +1178,8 @@
 	)
 	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND-LOG, incluyendo sobretensiones transitorias."
 		(exclude_from_sim no)
-		(at 213.36 66.9296 0)
-		(size 30.48 21.9704)
+		(at 213.36 70.6996 0)
+		(size 40.64 16.9304)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
@@ -1229,7 +1229,7 @@
 	(text_box "DESIGN NOTE:\nCon R3 = 100 mΩ y un rango diferencial de ±320 mV, la corriente máxima medible es de ±3,2 A."
 		(exclude_from_sim no)
 		(at 213.36 116.84 0)
-		(size 30.48 11.4299)
+		(size 40.64 11.4299)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
