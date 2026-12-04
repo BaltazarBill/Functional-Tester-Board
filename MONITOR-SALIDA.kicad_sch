@@ -5,4 +5,27 @@
 	(uuid "ed40f07f-5b94-43b4-bff4-099411c62acd")
 	(paper "A4")
 	(lib_symbols)
+	(text_box "[${#}] ${SHEETNAME}"
+		(exclude_from_sim no)
+		(at 76.2 8.89 0)
+		(size 139.7 37.8824)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "c0713954-a588-43b7-a59b-9b9d12f0683a")
+	)
 )
