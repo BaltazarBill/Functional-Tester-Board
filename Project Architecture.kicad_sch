@@ -157,7 +157,7 @@
 		)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 2 2)
 				(thickness 0.381)
 				(bold yes)
 				(color 0 0 0 1)
