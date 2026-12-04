@@ -12,9 +12,9 @@
 	)
 	(lib_symbols)
 	(arc
-		(start 93.98 157.48)
-		(mid 93.6051 158.3751)
-		(end 92.71 158.75)
+		(start 80.01 157.48)
+		(mid 79.6351 158.3751)
+		(end 78.74 158.75)
 		(stroke
 			(width 0)
 			(type default)
@@ -64,9 +64,9 @@
 		(uuid "62bb3cd5-23b6-4c8e-a8f2-a293aca5d83b")
 	)
 	(arc
-		(start 92.71 158.75)
-		(mid 93.6051 159.1249)
-		(end 93.98 160.02)
+		(start 78.74 158.75)
+		(mid 79.6351 159.1249)
+		(end 80.01 160.02)
 		(stroke
 			(width 0)
 			(type default)
@@ -77,9 +77,9 @@
 		(uuid "787eda22-1bf9-4d1b-96b2-11995bb2af0f")
 	)
 	(arc
-		(start 96.52 173.99)
-		(mid 94.7298 173.2402)
-		(end 93.98 171.45)
+		(start 82.55 173.99)
+		(mid 80.7598 173.2402)
+		(end 80.01 171.45)
 		(stroke
 			(width 0)
 			(type default)
@@ -103,9 +103,9 @@
 		(uuid "94ad6bc3-4505-4c4a-89fc-83d0c51dd562")
 	)
 	(arc
-		(start 93.98 146.05)
-		(mid 94.7239 144.2539)
-		(end 96.52 143.51)
+		(start 80.01 146.05)
+		(mid 80.7539 144.2539)
+		(end 82.55 143.51)
 		(stroke
 			(width 0)
 			(type default)
@@ -131,7 +131,7 @@
 	)
 	(text "Page 4"
 		(exclude_from_sim no)
-		(at 134.62 167.64 0)
+		(at 120.65 167.64 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -145,7 +145,7 @@
 	)
 	(text_box "Description"
 		(exclude_from_sim no)
-		(at 74.93 156.21 0)
+		(at 60.96 156.21 0)
 		(size 17.145 5.08)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
@@ -214,7 +214,7 @@
 	)
 	(polyline
 		(pts
-			(xy 93.98 160.02) (xy 93.98 171.45)
+			(xy 80.01 160.02) (xy 80.01 171.45)
 		)
 		(stroke
 			(width 0)
@@ -234,7 +234,7 @@
 	)
 	(polyline
 		(pts
-			(xy 93.98 157.48) (xy 93.98 146.05)
+			(xy 80.01 157.48) (xy 80.01 146.05)
 		)
 		(stroke
 			(width 0)
@@ -253,7 +253,7 @@
 		(uuid "9543d363-0f36-4c41-97bc-b97723f48818")
 	)
 	(sheet
-		(at 146.05 147.32)
+		(at 142.24 147.32)
 		(size 46.99 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -269,7 +269,7 @@
 		)
 		(uuid "0a9d7c2f-4973-4a52-bb63-2c0801859ff2")
 		(property "Sheetname" "Monitor de entrada"
-			(at 146.05 146.6084 0)
+			(at 142.24 146.6084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -280,7 +280,7 @@
 			)
 		)
 		(property "Sheetfile" "MONITOR-ENTRADA.kicad_sch"
-			(at 146.05 170.7646 0)
+			(at 142.24 170.7646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -439,7 +439,7 @@
 		)
 	)
 	(sheet
-		(at 99.06 148.59)
+		(at 85.09 148.59)
 		(size 36.83 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -455,7 +455,7 @@
 		)
 		(uuid "f06537ee-772d-44d3-8c50-e0ba41038c9c")
 		(property "Sheetname" "Conectores principales"
-			(at 99.06 147.5609 0)
+			(at 85.09 147.5609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -467,7 +467,7 @@
 			)
 		)
 		(property "Sheetfile" "CONECTORES-PRINCIPALES.kicad_sch"
-			(at 99.06 169.4946 0)
+			(at 85.09 169.4946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
