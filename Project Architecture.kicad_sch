@@ -77,9 +77,9 @@
 		(uuid "787eda22-1bf9-4d1b-96b2-11995bb2af0f")
 	)
 	(arc
-		(start 52.07 186.69)
-		(mid 50.2798 185.9402)
-		(end 49.53 184.15)
+		(start 52.07 199.39)
+		(mid 50.2798 198.6402)
+		(end 49.53 196.85)
 		(stroke
 			(width 0)
 			(type default)
@@ -103,9 +103,9 @@
 		(uuid "94ad6bc3-4505-4c4a-89fc-83d0c51dd562")
 	)
 	(arc
-		(start 49.53 158.75)
-		(mid 50.2739 156.9539)
-		(end 52.07 156.21)
+		(start 49.53 146.05)
+		(mid 50.2739 144.2539)
+		(end 52.07 143.51)
 		(stroke
 			(width 0)
 			(type default)
@@ -214,7 +214,7 @@
 	)
 	(polyline
 		(pts
-			(xy 49.53 172.72) (xy 49.53 184.15)
+			(xy 49.53 172.72) (xy 49.53 196.85)
 		)
 		(stroke
 			(width 0)
