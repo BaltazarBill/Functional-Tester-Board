@@ -509,7 +509,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "OUTPUT_MONITOR.kicad_sch"
+		(property "Sheetfile" "MONITOR-SALIDA.kicad_sch"
 			(at 250.19 166.9546 0)
 			(show_name no)
 			(do_not_autoplace no)
