@@ -736,6 +736,24 @@
 		(color 0 0 0 0)
 		(uuid "ab73ba7b-9836-46a5-a790-9b965d9616bc")
 	)
+	(bus_entry
+		(at 91.44 59.69)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45bcd318-b8b4-4637-a0e6-31485fc284a9")
+	)
+	(bus_entry
+		(at 91.44 55.88)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c64a7900-253f-458b-8ae6-073168804872")
+	)
 	(wire
 		(pts
 			(xy 39.37 52.07) (xy 52.07 52.07)
@@ -798,6 +816,36 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 58.42) (xy 100.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c8a5cfc-711e-44a5-b543-a5c3da5f8ada")
+	)
+	(wire
+		(pts
+			(xy 93.98 62.23) (xy 100.33 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77d8e57b-b81c-4cc7-aaaa-736cbb637cbb")
+	)
+	(bus
+		(pts
+			(xy 91.44 52.07) (xy 91.44 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919f58fb-45d1-448b-a6ab-9b0ca37930f8")
+	)
+	(wire
+		(pts
 			(xy 109.22 77.47) (xy 109.22 81.28)
 		)
 		(stroke
@@ -836,6 +884,16 @@
 		)
 		(uuid "dba37837-654a-4890-9433-62c2eb49a02d")
 	)
+	(bus
+		(pts
+			(xy 81.28 52.07) (xy 91.44 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e062ef01-e221-4ae7-a7c0-7be148a2cfe5")
+	)
 	(wire
 		(pts
 			(xy 52.07 57.15) (xy 52.07 62.23)
@@ -845,6 +903,26 @@
 			(type default)
 		)
 		(uuid "ec91eed0-2583-4337-a365-920a41573e92")
+	)
+	(label "SCL"
+		(at 100.33 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aac1e667-3aa9-4091-8e36-e943cd79e1f5")
+	)
+	(label "SDA"
+		(at 100.33 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4d8a347-4f38-4714-9576-327d32b1f5de")
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
@@ -856,6 +934,17 @@
 			(justify right)
 		)
 		(uuid "7f6af849-dbf0-442a-ac50-06195fb5292a")
+	)
+	(hierarchical_label "TWI"
+		(shape input)
+		(at 81.28 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b9438683-d605-4a73-8302-65581bc76f43")
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
