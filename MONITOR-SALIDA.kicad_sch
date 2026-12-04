@@ -1251,7 +1251,7 @@
 		)
 		(uuid "5bf894b7-7805-4ec8-ab9e-9888f7aa0945")
 	)
-	(text_box "DESIGN NOTE:\nLos jumpers SJ1 y SJ2 permiten configurar la dirección I²C del INA219. Verificar que los monitores de entrada y salida posean direcciones diferentes."
+	(text_box "DESIGN NOTE:\nLos jumpers SJ3 y SJ4 permiten configurar la dirección I²C del INA219. Verificar que los monitores de entrada y salida posean direcciones diferentes."
 		(exclude_from_sim no)
 		(at 53.34 66.1796 0)
 		(size 29.21 23.9904)
