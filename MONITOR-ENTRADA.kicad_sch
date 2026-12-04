@@ -1506,26 +1506,6 @@
 		(uuid "f330f8d1-9b43-4cb4-a633-a84c42057ff3")
 	)
 	(label "SCL"
-		(at 160.02 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5ce5ef11-b613-4a24-ac2f-d3db993a5821")
-	)
-	(label "SDA"
-		(at 160.02 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7bee814f-b351-4c30-8f6f-5a746ff97555")
-	)
-	(label "SCL"
 		(at 100.33 58.42 0)
 		(effects
 			(font
