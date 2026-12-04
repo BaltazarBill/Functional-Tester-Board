@@ -1768,7 +1768,7 @@
 		)
 		(uuid "5bf888ad-fde6-4316-bcc7-ad4bc364be1a")
 	)
-	(hierarchical_label "VIN1"
+	(hierarchical_label "VOUT2"
 		(shape input)
 		(at 35.56 130.81 180)
 		(effects
