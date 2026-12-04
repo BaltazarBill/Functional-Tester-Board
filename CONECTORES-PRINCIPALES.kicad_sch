@@ -788,7 +788,7 @@
 	)
 	(text_box "[${#}] ${SHEETNAME}"
 		(exclude_from_sim no)
-		(at 83.82 12.9176 0)
+		(at 83.82 7.8376 0)
 		(size 139.7 37.8824)
 		(margins 5.9999 5.9999 5.9999 5.9999)
 		(stroke
