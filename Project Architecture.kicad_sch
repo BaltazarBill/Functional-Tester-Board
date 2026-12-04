@@ -77,9 +77,9 @@
 		(uuid "787eda22-1bf9-4d1b-96b2-11995bb2af0f")
 	)
 	(arc
-		(start 52.07 189.23)
-		(mid 50.2798 188.4802)
-		(end 49.53 186.69)
+		(start 52.07 199.39)
+		(mid 50.2798 198.6402)
+		(end 49.53 196.85)
 		(stroke
 			(width 0)
 			(type default)
