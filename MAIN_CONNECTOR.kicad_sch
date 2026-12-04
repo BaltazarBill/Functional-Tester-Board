@@ -786,14 +786,14 @@
 		)
 		(uuid "dba08403-e704-495d-8144-130e40ff23c8")
 	)
-	(text_box "[${#}] ${TITLE}"
+	(text_box "[${#}] ${SHEETNAME}"
 		(exclude_from_sim no)
 		(at 88.9 22.86 0)
-		(size 130.81 12.7)
+		(size 130.81 37.8824)
 		(margins 5.9999 5.9999 5.9999 5.9999)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
