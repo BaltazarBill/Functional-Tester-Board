@@ -1201,6 +1201,31 @@
 		)
 		(uuid "04d2989c-c5af-40be-ba29-7ade81ad65e2")
 	)
+	(text_box "LAYOUT NOTE:\nImplementar conexiones Kelvin desde los terminales de R3 hasta los pines VIN+ y VIN− de U1, evitando incluir la caída de tensión de las pistas de potencia en la medición."
+		(exclude_from_sim no)
+		(at 30.48 161.29 0)
+		(size 48.26 11.4299)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1 1)
+				(thickness 0.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "173f676c-d6b2-4a35-8790-4934ab01498e")
+	)
 	(text_box "DESIGN NOTE:\nCon R3 = 100 mΩ y un rango diferencial de ±320 mV, la corriente máxima medible es de ±3,2 A."
 		(exclude_from_sim no)
 		(at 213.36 116.84 0)
@@ -1225,6 +1250,31 @@
 			(justify left top)
 		)
 		(uuid "247d82f9-ab22-4645-9a02-0d000b1ac860")
+	)
+	(text_box "LAYOUT NOTE:\nImplementar conexiones Kelvin desde los terminales de R3 hasta los pines VIN+ y VIN− de U1, evitando incluir la caída de tensión de las pistas de potencia en la medición."
+		(exclude_from_sim no)
+		(at 30.48 146.05 0)
+		(size 48.26 11.4299)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1 1)
+				(thickness 0.4)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "264d5ffd-77a2-4b33-bfbb-9c482ad67dff")
 	)
 	(text_box "LAYOUT NOTE:\nImplementar conexiones Kelvin desde los terminales de R3 hasta los pines VIN+ y VIN− de U1, evitando incluir la caída de tensión de las pistas de potencia en la medición."
 		(exclude_from_sim no)
