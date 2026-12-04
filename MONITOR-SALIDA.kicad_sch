@@ -1226,7 +1226,7 @@
 		)
 		(uuid "416c852f-40de-4fe5-8827-25baf4eb2884")
 	)
-	(text_box "DESIGN NOTE:\nCon R3 = 100 mΩ y un rango diferencial de ±320 mV, la corriente máxima medible es de ±3,2 A."
+	(text_box "DESIGN NOTE:\nCon R10 = 100 mΩ y un rango diferencial de ±320 mV, la corriente máxima medible es de ±3,2 A."
 		(exclude_from_sim no)
 		(at 212.09 115.57 0)
 		(size 40.64 14.4104)
