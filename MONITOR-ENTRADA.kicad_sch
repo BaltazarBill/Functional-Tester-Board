@@ -1603,7 +1603,7 @@
 		)
 		(uuid "f7c2e89b-0db8-4356-a6fe-bf071f6a5271")
 	)
-	(label "SCL"
+	(label "VIN1+"
 		(at 52.07 121.92 0)
 		(effects
 			(font
