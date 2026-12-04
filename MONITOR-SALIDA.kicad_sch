@@ -1178,7 +1178,7 @@
 	)
 	(text_box "LAYOUT NOTE:\nDimensionar las pistas VIN1+ y VIN1− para la máxima corriente de ensayo, considerando las restricciones térmicas de la PCB."
 		(exclude_from_sim no)
-		(at 30.48 173.5696 0)
+		(at 30.48 174.8396 0)
 		(size 48.26 16.9304)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
@@ -1274,10 +1274,10 @@
 		)
 		(uuid "8859db2a-09fc-42d5-82b4-de2f34f115bf")
 	)
-	(text_box "LAYOUT NOTE:\nUbicar C1 (100 nF) lo más próximo posible a los pines 4 (VCC) y 3 (GND) de U1."
+	(text_box "LAYOUT NOTE:\nUbicar C2 (100 nF) lo más próximo posible a los pines 4 (VCC) y 3 (GND) de U2."
 		(exclude_from_sim no)
 		(at 30.48 158.7501 0)
-		(size 48.26 11.4299)
+		(size 48.26 11.8904)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
