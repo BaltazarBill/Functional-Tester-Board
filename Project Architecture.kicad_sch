@@ -357,7 +357,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 128 255 128 1)
 		)
 		(uuid "e2bf074e-67e2-43a2-ad30-0231379952f3")
 		(property "Sheetname" "Monitor de salida"
