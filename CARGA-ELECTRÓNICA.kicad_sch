@@ -28,4 +28,56 @@
 		)
 		(uuid "2ef0e9e6-f4ac-4568-a0a2-c3a1b6833a4f")
 	)
+	(hierarchical_label "V-UUT-SW"
+		(shape output)
+		(at 0.3048 4.6672 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5573b94c-c8b7-47c5-aa8b-0d9121e8719f")
+	)
+	(hierarchical_label "GND-LOG"
+		(shape output)
+		(at 0.3048 8.4772 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b98f23b9-a7cd-419a-804e-3ef1a34d9cc5")
+	)
+	(hierarchical_label "VCC-LOG"
+		(shape input)
+		(at 0.3048 0.8572 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "cfcb3f63-4a12-40f1-8be4-c6bcf4febe9e")
+	)
+	(hierarchical_label "GND-UUT"
+		(shape output)
+		(at 0.3048 12.2872 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ec46ec0a-b8b4-47b3-a0fa-d21729af709e")
+	)
 )
