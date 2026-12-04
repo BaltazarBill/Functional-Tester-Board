@@ -1257,16 +1257,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 99.06) (xy 135.89 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d9d5ce2-cfa8-4c69-b31e-c1652b0b010b")
-	)
-	(wire
-		(pts
 			(xy 39.37 52.07) (xy 52.07 52.07)
 		)
 		(stroke
@@ -1347,6 +1337,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 99.06) (xy 135.89 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4826094f-e5a6-4e9b-bea2-00376f355ba2")
+	)
+	(wire
+		(pts
 			(xy 93.98 58.42) (xy 100.33 58.42)
 		)
 		(stroke
@@ -1394,16 +1394,6 @@
 			(type default)
 		)
 		(uuid "789b697c-1aa7-41b6-b8fa-1ac82b6750ec")
-	)
-	(wire
-		(pts
-			(xy 135.89 99.06) (xy 171.45 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8313280b-a415-4b0b-bc80-c5a2e6127840")
 	)
 	(bus
 		(pts
@@ -1525,6 +1515,16 @@
 		)
 		(uuid "f330f8d1-9b43-4cb4-a633-a84c42057ff3")
 	)
+	(wire
+		(pts
+			(xy 135.89 99.06) (xy 171.45 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7c2e89b-0db8-4356-a6fe-bf071f6a5271")
+	)
 	(label "SCL"
 		(at 100.33 58.42 0)
 		(effects
@@ -1544,6 +1544,26 @@
 			(justify left bottom)
 		)
 		(uuid "c4d8a347-4f38-4714-9576-327d32b1f5de")
+	)
+	(label "SDA"
+		(at 152.4 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbbd34cb-7d97-4b4a-a04a-94784c98b31e")
+	)
+	(label "SCL"
+		(at 152.4 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5beeb00-e9c9-4df1-bc07-02e5ab5a673b")
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
