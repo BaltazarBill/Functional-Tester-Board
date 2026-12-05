@@ -242,7 +242,7 @@
 		(uuid "2e6a1c22-55f9-4a75-abe2-715ea3a611dd")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape output)
+		(shape input)
 		(at 278.13 152.4 180)
 		(effects
 			(font
@@ -255,7 +255,7 @@
 		(uuid "35ce50f8-b596-4555-b016-8ced479740e1")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape output)
+		(shape input)
 		(at 114.3 152.4 180)
 		(effects
 			(font
@@ -396,7 +396,7 @@
 		(uuid "d55a15b1-9570-4918-9bde-c14862152766")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape output)
+		(shape input)
 		(at 140.97 152.4 0)
 		(effects
 			(font
@@ -448,7 +448,7 @@
 		(uuid "f38b351e-ef1f-4c25-bd89-b522715031a1")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape output)
+		(shape input)
 		(at 304.8 152.4 0)
 		(effects
 			(font
