@@ -1503,12 +1503,12 @@
 	)
 	(hierarchical_label ""
 		(shape output)
-		(at 110.49 60.96 180)
+		(at 110.49 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "0d9462c1-394f-4255-b1b6-2da66605b8a0")
 	)
@@ -1547,13 +1547,13 @@
 	)
 	(hierarchical_label ""
 		(shape output)
-		(at 110.49 57.15 180)
+		(at 110.49 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.1588)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "87757b80-d424-4b80-bc60-086b63cc7e94")
 	)
