@@ -114,6 +114,16 @@
 		)
 		(uuid "18d86543-31be-4061-ae08-e31a57a12f48")
 	)
+	(bus
+		(pts
+			(xy 278.13 184.15) (xy 304.8 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f04e7f3-e60e-4f69-9784-c998d4fcf073")
+	)
 	(wire
 		(pts
 			(xy 114.3 152.4) (xy 140.97 152.4)
@@ -154,8 +164,21 @@
 		)
 		(uuid "ce03a0a4-5a6a-4cc7-a6dc-1320b662a29e")
 	)
+	(hierarchical_label "GND-UUT"
+		(shape output)
+		(at 278.13 163.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "0debe75a-ee18-4fce-8910-cdf11e11a3cd")
+	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape output)
 		(at 140.97 184.15 0)
 		(effects
 			(font
@@ -166,7 +189,7 @@
 		(uuid "2c4a2ea9-7dd3-4782-9f7a-b3db0e5b4b77")
 	)
 	(hierarchical_label "GND-LOG"
-		(shape input)
+		(shape output)
 		(at 114.3 160.02 180)
 		(effects
 			(font
@@ -179,7 +202,20 @@
 		(uuid "2e6a1c22-55f9-4a75-abe2-715ea3a611dd")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape input)
+		(shape output)
+		(at 278.13 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "35ce50f8-b596-4555-b016-8ced479740e1")
+	)
+	(hierarchical_label "VCC-LOG"
+		(shape output)
 		(at 114.3 152.4 180)
 		(effects
 			(font
@@ -192,7 +228,7 @@
 		(uuid "368f479c-efcd-4b0d-ab5e-a413e0df4a02")
 	)
 	(hierarchical_label "V-UUT-SW"
-		(shape input)
+		(shape output)
 		(at 304.8 156.21 0)
 		(effects
 			(font
@@ -205,7 +241,7 @@
 		(uuid "47887951-7d17-4b76-9b93-9da176061c72")
 	)
 	(hierarchical_label "GND-LOG"
-		(shape input)
+		(shape output)
 		(at 140.97 160.02 0)
 		(effects
 			(font
@@ -217,8 +253,47 @@
 		)
 		(uuid "55968689-3809-422b-9b92-37db51b17e4c")
 	)
+	(hierarchical_label "V-UUT-SW"
+		(shape output)
+		(at 278.13 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "65f05982-8cc7-4b24-89ec-6f3f5033ae80")
+	)
+	(hierarchical_label "GND-LOG"
+		(shape output)
+		(at 278.13 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "7ca8abdf-fd33-4e7d-905e-9b040f3d0b1c")
+	)
+	(hierarchical_label "TWI"
+		(shape output)
+		(at 278.13 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "80a9b4f2-ca09-45a8-bb01-7a585de50c20")
+	)
 	(hierarchical_label "GND-UUT"
-		(shape input)
+		(shape output)
 		(at 304.8 163.83 0)
 		(effects
 			(font
@@ -231,7 +306,7 @@
 		(uuid "92cb8342-52d8-4525-a93e-9c5782afd481")
 	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape output)
 		(at 114.3 184.15 180)
 		(effects
 			(font
@@ -242,7 +317,7 @@
 		(uuid "9439f886-faf2-4ba6-bb14-a7148343adf0")
 	)
 	(hierarchical_label "GND-UUT"
-		(shape input)
+		(shape output)
 		(at 140.97 163.83 0)
 		(effects
 			(font
@@ -255,7 +330,7 @@
 		(uuid "9b5569fd-a94a-49bb-92ab-7ead9ee9a32b")
 	)
 	(hierarchical_label "GND-UUT"
-		(shape input)
+		(shape output)
 		(at 114.3 163.83 180)
 		(effects
 			(font
@@ -268,7 +343,7 @@
 		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
 	)
 	(hierarchical_label "GND-LOG"
-		(shape input)
+		(shape output)
 		(at 304.8 160.02 0)
 		(effects
 			(font
@@ -281,7 +356,7 @@
 		(uuid "d55a15b1-9570-4918-9bde-c14862152766")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape input)
+		(shape output)
 		(at 140.97 152.4 0)
 		(effects
 			(font
@@ -294,7 +369,7 @@
 		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
 	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape output)
 		(at 304.8 184.15 0)
 		(effects
 			(font
@@ -307,7 +382,7 @@
 		(uuid "e3c7017a-6c9e-4bff-9cb5-c2e7418bd007")
 	)
 	(hierarchical_label "V-UUT-SW"
-		(shape input)
+		(shape output)
 		(at 140.97 156.21 0)
 		(effects
 			(font
@@ -320,7 +395,7 @@
 		(uuid "ece6ae99-504f-4aff-b0c1-7c61229ee897")
 	)
 	(hierarchical_label "V-UUT-SW"
-		(shape input)
+		(shape output)
 		(at 114.3 156.21 180)
 		(effects
 			(font
@@ -333,7 +408,7 @@
 		(uuid "f38b351e-ef1f-4c25-bd89-b522715031a1")
 	)
 	(hierarchical_label "VCC-LOG"
-		(shape input)
+		(shape output)
 		(at 304.8 152.4 0)
 		(effects
 			(font
