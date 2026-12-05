@@ -293,6 +293,19 @@
 		)
 		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
 	)
+	(hierarchical_label "TWI"
+		(shape input)
+		(at 304.8 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "e3c7017a-6c9e-4bff-9cb5-c2e7418bd007")
+	)
 	(hierarchical_label "V-UUT-SW"
 		(shape input)
 		(at 140.97 156.21 0)
