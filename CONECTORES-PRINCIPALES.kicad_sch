@@ -1501,28 +1501,6 @@
 		)
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
 	)
-	(hierarchical_label ""
-		(shape output)
-		(at 110.49 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0d9462c1-394f-4255-b1b6-2da66605b8a0")
-	)
-	(hierarchical_label ""
-		(shape output)
-		(at 110.49 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "171b83ff-829f-4769-8f45-860e143fe01c")
-	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
 		(at 99.06 64.77 180)
@@ -1545,18 +1523,6 @@
 		)
 		(uuid "81f0f71c-722b-45b7-82b3-b15ba93442ab")
 	)
-	(hierarchical_label ""
-		(shape output)
-		(at 110.49 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left)
-		)
-		(uuid "87757b80-d424-4b80-bc60-086b63cc7e94")
-	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
 		(at 99.06 60.96 180)
@@ -1578,17 +1544,6 @@
 			(justify right)
 		)
 		(uuid "ca05b56c-16b4-444b-a9e8-da0bb671632a")
-	)
-	(hierarchical_label ""
-		(shape output)
-		(at 110.49 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cadcc28a-411c-40fc-8874-cb9fc809eddc")
 	)
 	(hierarchical_label "V-UUT-SW"
 		(shape input)
