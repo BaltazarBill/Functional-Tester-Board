@@ -2185,16 +2185,53 @@
 		)
 		(uuid "f5beeb00-e9c9-4df1-bc07-02e5ab5a673b")
 	)
-	(hierarchical_label "GND-LOG"
+	(global_label "VCC-LOG"
 		(shape input)
-		(at 31.75 49.53 180)
+		(at 31.75 44.45 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "7f6af849-dbf0-442a-ac50-06195fb5292a")
+		(uuid "a0b7bf24-6039-41d8-9a81-3d883fe7dd0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 19.9352 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND-LOG"
+		(shape input)
+		(at 31.75 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e16b7a2b-1470-4a17-91e8-1381595b0439")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 19.6933 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "VIN1"
 		(shape input)
@@ -2217,17 +2254,6 @@
 			(justify right)
 		)
 		(uuid "b9438683-d605-4a73-8302-65581bc76f43")
-	)
-	(hierarchical_label "VCC-LOG"
-		(shape input)
-		(at 31.75 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eed1dd9f-aac7-4f2b-a68a-788b905d7b8f")
 	)
 	(symbol
 		(lib_id "power:GND")
