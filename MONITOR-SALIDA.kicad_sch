@@ -2187,6 +2187,19 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
+		(at 0.3048 8.4772 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "489c231c-503b-4a4d-853b-175c240f9309")
+	)
+	(hierarchical_label "GND-LOG"
+		(shape input)
 		(at 30.48 48.26 180)
 		(effects
 			(font
@@ -2206,6 +2219,32 @@
 			(justify right)
 		)
 		(uuid "7117cc53-2f92-4bd0-a329-df07474bc5d1")
+	)
+	(hierarchical_label "V-UUT-SW"
+		(shape input)
+		(at 0.3048 4.6672 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "767db582-d951-4d98-9d74-6b334472945f")
+	)
+	(hierarchical_label "VCC-LOG"
+		(shape input)
+		(at 0.3048 0.8572 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "94f0fa43-028f-4262-9302-bda16590a361")
 	)
 	(hierarchical_label "TWI"
 		(shape input)
@@ -2228,6 +2267,19 @@
 			(justify right)
 		)
 		(uuid "f1e7349b-6d01-49ac-8a8f-6f646c0e9657")
+	)
+	(hierarchical_label "GND-UUT"
+		(shape input)
+		(at 0.3048 12.2872 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "fde91635-6816-47da-b8b6-44892eb015e3")
 	)
 	(symbol
 		(lib_id "power:GND")
