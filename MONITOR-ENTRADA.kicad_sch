@@ -1345,7 +1345,7 @@
 		)
 		(uuid "d49e8e95-966c-4196-bfac-c9a5f019f4cc")
 	)
-	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND-LOG, incluyendo sobretensiones transitorias."
+	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND, incluyendo sobretensiones transitorias."
 		(exclude_from_sim no)
 		(at 227.33 77.0496 0)
 		(size 40.64 16.9304)
