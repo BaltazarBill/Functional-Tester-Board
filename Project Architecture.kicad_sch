@@ -156,7 +156,7 @@
 	)
 	(bus
 		(pts
-			(xy 114.3 184.15) (xy 140.97 184.15)
+			(xy 114.3 167.64) (xy 140.97 167.64)
 		)
 		(stroke
 			(width 0)
@@ -179,7 +179,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 140.97 184.15 0)
+		(at 140.97 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -281,7 +281,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 114.3 184.15 180)
+		(at 114.3 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -292,7 +292,7 @@
 	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
-		(at 114.3 163.83 180)
+		(at 114.3 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -344,7 +344,7 @@
 	)
 	(hierarchical_label "V-UUT-SW"
 		(shape input)
-		(at 114.3 156.21 180)
+		(at 114.3 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
