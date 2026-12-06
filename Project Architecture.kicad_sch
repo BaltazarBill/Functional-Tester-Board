@@ -724,19 +724,6 @@
 		)
 		(uuid "2c4a2ea9-7dd3-4782-9f7a-b3db0e5b4b77")
 	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 345.44 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "2c7342ef-1663-41bd-a237-33f7da89aa7e")
-	)
 	(hierarchical_label "GND"
 		(shape passive)
 		(at 74.93 186.69 180)
@@ -1911,6 +1898,8 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 				(justify left)
 			)
