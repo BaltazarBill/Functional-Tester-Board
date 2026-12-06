@@ -353,6 +353,16 @@
 		)
 		(uuid "2a9c7960-9496-4808-9630-6c1d22ad7747")
 	)
+	(wire
+		(pts
+			(xy 238.76 153.67) (xy 262.89 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "399f5e76-861a-4456-9d37-18f4ceb96ac7")
+	)
 	(bus
 		(pts
 			(xy 332.74 194.31) (xy 345.44 194.31)
@@ -583,6 +593,19 @@
 		)
 		(uuid "72f82207-c1a3-4f72-ae50-cdc819e9a44d")
 	)
+	(hierarchical_label "9V"
+		(shape output)
+		(at 238.76 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "8f560823-7969-4a1c-bfd8-3427f3c0d7c6")
+	)
 	(hierarchical_label "TWI"
 		(shape input)
 		(at 74.93 194.31 180)
@@ -608,6 +631,19 @@
 			(justify right)
 		)
 		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
+	)
+	(hierarchical_label "9V"
+		(shape output)
+		(at 262.89 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "becc4bd8-1fea-4213-a995-ea138d169cbf")
 	)
 	(hierarchical_label "VCC"
 		(shape input)
