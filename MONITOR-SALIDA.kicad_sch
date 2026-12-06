@@ -2165,6 +2165,30 @@
 		)
 		(uuid "fd1784d6-72e2-47ea-8be7-566eb35d9c7c")
 	)
+	(global_label "VOUT2"
+		(shape input)
+		(at 24.13 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "094ec538-4eca-443f-9cc7-42159e4e9337")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.2181 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "VOUT2+"
 		(shape bidirectional)
 		(at 260.35 97.79 0)
@@ -2284,17 +2308,6 @@
 			(justify right)
 		)
 		(uuid "b19c2979-7a14-4623-9689-6f59de766dbb")
-	)
-	(hierarchical_label "VOUT2"
-		(shape input)
-		(at 24.13 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f1e7349b-6d01-49ac-8a8f-6f646c0e9657")
 	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
