@@ -2165,30 +2165,6 @@
 		)
 		(uuid "eb7ad834-9b74-408d-af2e-c13a2f37e64c")
 	)
-	(global_label "TWI"
-		(shape input)
-		(at 25.4 77.47 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "48b3557f-eb73-43fe-8f9b-0a49f039e817")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.391 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VIN1+"
 		(shape bidirectional)
 		(at 257.81 97.79 0)
@@ -2210,30 +2186,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "VCC-LOG"
-		(shape input)
-		(at 31.75 44.45 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6cab9bef-619d-404b-9389-9da58f7973d6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.9352 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -2261,53 +2213,57 @@
 			)
 		)
 	)
-	(global_label "GND-LOG"
+	(hierarchical_label "VCC"
 		(shape input)
-		(at 31.75 49.53 180)
-		(fields_autoplaced yes)
+		(at 31.75 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify right)
 		)
-		(uuid "bc886407-8dc8-4a6d-a485-155be4aa658e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.6933 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "11b59ea2-87cd-4a5a-854f-1341b05bc616")
 	)
-	(global_label "VIN1"
-		(shape input)
-		(at 25.4 107.95 180)
-		(fields_autoplaced yes)
+	(hierarchical_label "{TWI}"
+		(shape bidirectional)
+		(at 25.4 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify right)
 		)
-		(uuid "f6f25ec9-1fd8-4b34-9f2d-f337c9195704")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.1814 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+		(uuid "39a07323-764c-4791-ab01-fdc5ef21809f")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 31.75 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
+			(justify right)
 		)
+		(uuid "9d344ae1-bb4b-462e-abe9-f70b526b4360")
+	)
+	(hierarchical_label "{VIN1}"
+		(shape bidirectional)
+		(at 25.4 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "ca19e932-094a-494a-8b55-90a139e91f38")
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:R10K")
