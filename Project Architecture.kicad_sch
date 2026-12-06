@@ -340,7 +340,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "15fb5858-7f0d-4e7b-8f20-dd6cbe044261")
-		(property "Sheetname" "DAC"
+		(property "Sheetname" "Monitor de entrada2"
 			(at 182.88 176.6996 0)
 			(show_name no)
 			(do_not_autoplace no)
