@@ -349,6 +349,16 @@
 		)
 		(uuid "085c88ef-cb36-4569-affe-6a792d331d41")
 	)
+	(wire
+		(pts
+			(xy 332.74 186.69) (xy 345.44 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0891fc76-aec8-4cc4-b90d-6876f3c2a172")
+	)
 	(bus
 		(pts
 			(xy 306.07 129.54) (xy 388.62 129.54)
@@ -378,6 +388,16 @@
 			(type default)
 		)
 		(uuid "2a9c7960-9496-4808-9630-6c1d22ad7747")
+	)
+	(wire
+		(pts
+			(xy 332.74 182.88) (xy 345.44 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "382df489-9b62-4a9f-ac23-2b206bbbffa0")
 	)
 	(wire
 		(pts
@@ -640,293 +660,7 @@
 		(uuid "f33b0ee9-bc05-4579-bd0a-581ead7175c1")
 	)
 	(hierarchical_label "GND"
-		(shape input)
-		(at 182.88 186.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "090b0012-aac7-401f-8f36-cd6b31702e7a")
-	)
-	(hierarchical_label "VOUT2"
-		(shape bidirectional)
-		(at 388.62 143.51 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "1b511d6c-67b4-4939-b53f-60d3fe393a06")
-	)
-	(hierarchical_label "ANALOG"
-		(shape input)
-		(at 238.76 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "1ba4629d-fef4-44b1-8f39-79542d0f26f7")
-	)
-	(hierarchical_label "VIN1"
-		(shape bidirectional)
-		(at 262.89 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "26993bea-d01a-4896-a174-0879cb058a97")
-	)
-	(hierarchical_label "TWI"
-		(shape bidirectional)
-		(at 101.6 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "2c4a2ea9-7dd3-4782-9f7a-b3db0e5b4b77")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 74.93 186.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "2e6a1c22-55f9-4a75-abe2-715ea3a611dd")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 74.93 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "368f479c-efcd-4b0d-ab5e-a413e0df4a02")
-	)
-	(hierarchical_label "VOUT2"
-		(shape bidirectional)
-		(at 306.07 115.57 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3f5f3787-3c1d-422a-bd92-ff4e75e5ec41")
-	)
-	(hierarchical_label "VIN1"
-		(shape bidirectional)
-		(at 143.51 143.51 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "4bb7bd23-9c41-472d-a43a-5a2f35175306")
-	)
-	(hierarchical_label "GND-UUT"
-		(shape input)
-		(at 262.89 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "51dd9846-7a74-4671-9649-3d1d91be441f")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 101.6 186.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "55968689-3809-422b-9b92-37db51b17e4c")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 182.88 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "705a70d8-26d4-4661-8457-9f94f9eb88d5")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 182.88 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "71b2c599-9cd9-4bbb-8c80-02edcf25ae95")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 182.88 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "72f82207-c1a3-4f72-ae50-cdc819e9a44d")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 262.89 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "77c0ff47-9072-441c-99c1-65ac403cb7f9")
-	)
-	(hierarchical_label "9V"
-		(shape input)
-		(at 238.76 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "8f560823-7969-4a1c-bfd8-3427f3c0d7c6")
-	)
-	(hierarchical_label "TWI"
-		(shape bidirectional)
-		(at 74.93 194.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "9439f886-faf2-4ba6-bb14-a7148343adf0")
-	)
-	(hierarchical_label "GND-UUT"
-		(shape input)
-		(at 74.93 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
-	)
-	(hierarchical_label "ANALOG"
-		(shape input)
-		(at 262.89 187.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "a98c0837-adc7-460c-87b3-45db9b0ad5a2")
-	)
-	(hierarchical_label "9V"
-		(shape input)
-		(at 262.89 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "becc4bd8-1fea-4213-a995-ea138d169cbf")
-	)
-	(hierarchical_label "V-UUT-SW"
-		(shape input)
-		(at 262.89 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "c457a27f-a6f3-41a1-a468-383f5f751034")
-	)
-	(hierarchical_label "VOUT2"
-		(shape bidirectional)
-		(at 306.07 143.51 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "d13f7f81-3809-4cbd-b5f3-40d9a85548f9")
-	)
-	(hierarchical_label "GND"
-		(shape input)
+		(shape passive)
 		(at 238.76 156.21 180)
 		(effects
 			(font
@@ -938,57 +672,85 @@
 		)
 		(uuid "d1d62ebb-080c-4d09-a4c0-900fb26ef4cd")
 	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 101.6 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+	(symbol
+		(lib_id "power:GND")
+		(at 332.74 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1644d720-4774-4356-a955-671eaa80bbc9")
+		(property "Reference" "#PWR032"
+			(at 332.74 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left)
 		)
-		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
-	)
-	(hierarchical_label "TWI"
-		(shape bidirectional)
-		(at 345.44 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+		(property "Value" "GND"
+			(at 332.74 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
 			)
-			(justify left)
 		)
-		(uuid "e3c7017a-6c9e-4bff-9cb5-c2e7418bd007")
-	)
-	(hierarchical_label "TWI"
-		(shape bidirectional)
-		(at 182.88 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+		(property "Footprint" ""
+			(at 332.74 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left)
 		)
-		(uuid "f3334ed7-62c6-4f61-a69a-6783486eb3e2")
-	)
-	(hierarchical_label "V-UUT-SW"
-		(shape input)
-		(at 74.93 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+		(property "Datasheet" ""
+			(at 332.74 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify right)
 		)
-		(uuid "f38b351e-ef1f-4c25-bd89-b522715031a1")
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 332.74 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe177725-d65b-47b2-8cf8-1d030cd64f9a")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:VCC")
@@ -1470,6 +1232,86 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 332.74 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da8d72d7-1c5f-4c31-82ba-a68237d8f734")
+		(property "Reference" "#PWR033"
+			(at 332.74 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 332.74 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 332.74 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 332.74 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16418ec2-b2a4-490d-849d-1ff44479e4c2")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 101.6 143.51)
 		(size 55.88 55.88)
@@ -1508,6 +1350,54 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VCC" input
+			(at 101.6 182.88 180)
+			(uuid "dde2be23-5b2e-4648-99bb-1d430e1a0f56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VIN1}" bidirectional
+			(at 143.51 143.51 90)
+			(uuid "039007a5-2d53-4378-9ace-68ff6956a4a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" passive
+			(at 101.6 186.69 180)
+			(uuid "8f9cf13d-b196-4564-beb5-04dccae37c7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 101.6 194.31 180)
+			(uuid "007b2583-1f52-44c4-9028-5f4c7db63f88")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -1558,6 +1448,54 @@
 				(justify left top)
 			)
 		)
+		(pin "ANALOG" output
+			(at 238.76 187.96 0)
+			(uuid "111ce102-a374-4834-aa84-4ba279443c30")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 182.88 194.31 180)
+			(uuid "3133ddf4-de0e-40b4-afb4-58509789d25c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 182.88 186.69 180)
+			(uuid "6d5d71be-6295-4e0c-ad35-72059955bd1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" input
+			(at 182.88 182.88 180)
+			(uuid "71044a20-fd8b-4384-be12-133e5baa0359")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
@@ -1604,6 +1542,42 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VCC" input
+			(at 182.88 152.4 180)
+			(uuid "8020678b-b73f-488b-adee-1200e4ba82ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 182.88 156.21 180)
+			(uuid "9a64ef03-acf3-48b3-bdc2-e49b938de1a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "9V" output
+			(at 238.76 152.4 0)
+			(uuid "bf9b8678-e541-4498-9c5b-dbd0c206a528")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -1654,6 +1628,54 @@
 				(justify left top)
 			)
 		)
+		(pin "9V" input
+			(at 262.89 152.4 180)
+			(uuid "2db2b892-5615-4b45-969d-3a7e53b91e52")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 262.89 156.21 180)
+			(uuid "25a69185-d28c-4144-ac50-13d4e0e66437")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG" input
+			(at 262.89 187.96 180)
+			(uuid "0676e07d-5add-4058-a917-2af2e9404bf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VOUT2}" bidirectional
+			(at 306.07 143.51 90)
+			(uuid "10b83d32-0091-4542-a977-0263743d68d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
@@ -1700,6 +1722,54 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "VCC" input
+			(at 345.44 182.88 180)
+			(uuid "695412f7-0e5d-444f-b3ac-d61d80ffe6d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 345.44 186.69 180)
+			(uuid "723bb5c9-41c5-4be6-bbfc-588fd804aef5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 345.44 194.31 180)
+			(uuid "c264c79f-ecd9-41a8-9be3-8dca90fb4211")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VOUT2}" bidirectional
+			(at 388.62 143.51 90)
+			(uuid "9b610b82-fff0-4e34-abbc-5af2ff024c19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -1750,6 +1820,54 @@
 				(justify left top)
 			)
 		)
+		(pin "V-UUT-SW" input
+			(at 262.89 72.39 180)
+			(uuid "44c75a53-a71a-4b49-b943-c6cc86ebc494")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND-UUT" passive
+			(at 262.89 76.2 180)
+			(uuid "036ae5a6-0013-4e10-8081-e242bfa6be8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VIN1}" bidirectional
+			(at 262.89 101.6 180)
+			(uuid "9d96dd44-a832-490f-93f2-e016f966a96e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VOUT2}" bidirectional
+			(at 306.07 115.57 270)
+			(uuid "68e82f62-840a-4752-9ca5-dbea0c127fbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
@@ -1796,6 +1914,66 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "GND" passive
+			(at 74.93 186.69 0)
+			(uuid "74f9a93c-0edc-40de-93b3-cd04fff680b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND-UUT" output
+			(at 74.93 152.4 0)
+			(uuid "d1363044-67d1-45b2-bc69-094f4b2fc7d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
+		(pin "V-UUT-SW" output
+			(at 74.93 148.59 0)
+			(uuid "1e39bfa2-ce11-4924-b17d-e10d61eece3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 74.93 194.31 0)
+			(uuid "b3652012-e184-4f18-9943-6611c56cb32c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC" output
+			(at 74.93 182.88 0)
+			(uuid "18149a24-7adf-47d8-bfb9-f59d14ce470b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify right)
 			)
 		)
 		(instances

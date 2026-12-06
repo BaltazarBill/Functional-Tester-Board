@@ -1176,7 +1176,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "LAYOUT NOTE:\nDimensionar las pistas VIN1+ y VIN1− para la máxima corriente de ensayo, considerando las restricciones térmicas de la PCB."
+	(text_box "LAYOUT NOTE:\nDimensionar las pistas VOUT2+ y VOUT2− para la máxima corriente de ensayo, considerando las restricciones térmicas de la PCB."
 		(exclude_from_sim no)
 		(at 30.48 174.8396 0)
 		(size 48.26 16.9304)
@@ -1201,7 +1201,7 @@
 		)
 		(uuid "2b402150-d557-47a1-8b38-bb43efb773e2")
 	)
-	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND-LOG, incluyendo sobretensiones transitorias."
+	(text_box "DESIGN NOTE:\nNo superar los 26 V en los terminales VIN+ y VIN− respecto de GND, incluyendo sobretensiones transitorias."
 		(exclude_from_sim no)
 		(at 229.87 77.0496 0)
 		(size 40.64 16.9304)
@@ -2165,54 +2165,6 @@
 		)
 		(uuid "fd1784d6-72e2-47ea-8be7-566eb35d9c7c")
 	)
-	(global_label "VOUT2"
-		(shape input)
-		(at 24.13 106.68 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "094ec538-4eca-443f-9cc7-42159e4e9337")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 15.2181 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "GND-LOG"
-		(shape input)
-		(at 30.48 48.26 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5dd18fb9-1ad4-4c10-99bc-f829b1f47273")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.4233 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VOUT2+"
 		(shape bidirectional)
 		(at 260.35 97.79 0)
@@ -2234,54 +2186,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "TWI"
-		(shape input)
-		(at 24.13 76.2 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "68f38283-af98-4a58-a98c-229ee2450462")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.121 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VCC-LOG"
-		(shape input)
-		(at 30.48 43.18 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d7378f71-6245-4644-85e3-e54be20d3dac")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.6652 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -2309,57 +2213,57 @@
 			)
 		)
 	)
-	(hierarchical_label "GND-LOG"
-		(shape input)
-		(at 0.3048 8.4772 0)
+	(hierarchical_label "{TWI}"
+		(shape bidirectional)
+		(at 24.13 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "489c231c-503b-4a4d-853b-175c240f9309")
+		(uuid "1d06a4e7-c7c4-4d25-a41a-e326120b661b")
 	)
-	(hierarchical_label "V-UUT-SW"
-		(shape input)
-		(at 0.3048 4.6672 0)
+	(hierarchical_label "{VOUT2}"
+		(shape bidirectional)
+		(at 24.13 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "767db582-d951-4d98-9d74-6b334472945f")
+		(uuid "c23253b7-42af-4f31-bfae-fc469600d25b")
 	)
-	(hierarchical_label "VCC-LOG"
-		(shape input)
-		(at 0.3048 0.8572 0)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 30.48 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "94f0fa43-028f-4262-9302-bda16590a361")
+		(uuid "c79f2e12-9b66-4e40-b26d-065c1627eb29")
 	)
-	(hierarchical_label "GND-UUT"
+	(hierarchical_label "VCC"
 		(shape input)
-		(at 0.3048 12.2872 0)
+		(at 30.48 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "fde91635-6816-47da-b8b6-44892eb015e3")
+		(uuid "d8f5dcee-c1ff-4495-9b29-d8c12c0aeb23")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2384,7 +2288,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 181.61 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2462,7 +2366,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 43.18 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2525,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 115.57 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2699,7 +2603,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 148.59 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2777,7 +2681,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 148.59 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2970,7 +2874,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 165.1 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3429,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 104.14 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3718,7 +3622,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 127 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3796,7 +3700,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 165.1 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4070,7 +3974,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 43.18 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4148,7 +4052,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 127 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
