@@ -401,6 +401,16 @@
 	)
 	(bus
 		(pts
+			(xy 143.51 143.51) (xy 143.51 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4651e924-5a63-463e-9a64-5dcd82aa8d5f")
+	)
+	(bus
+		(pts
 			(xy 170.18 194.31) (xy 182.88 194.31)
 		)
 		(stroke
@@ -528,6 +538,16 @@
 			(type default)
 		)
 		(uuid "ce03a0a4-5a6a-4cc7-a6dc-1320b662a29e")
+	)
+	(bus
+		(pts
+			(xy 143.51 101.6) (xy 262.89 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d714cba7-c1bd-42be-9a60-8419c71daaaf")
 	)
 	(wire
 		(pts
