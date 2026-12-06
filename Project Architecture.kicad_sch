@@ -1935,6 +1935,76 @@
 				(justify left top)
 			)
 		)
+		(pin "GND" output
+			(at 74.93 186.69 0)
+			(uuid "74f9a93c-0edc-40de-93b3-cd04fff680b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND-UUT" input
+			(at 74.93 152.4 0)
+			(uuid "d1363044-67d1-45b2-bc69-094f4b2fc7d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V-UUT-SW" input
+			(at 74.93 148.59 0)
+			(uuid "1e39bfa2-ce11-4924-b17d-e10d61eece3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND-LOG" input
+			(at 17.78 171.45 180)
+			(uuid "534992be-654b-477b-98ee-8fcaaf1b8273")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 74.93 194.31 0)
+			(uuid "b3652012-e184-4f18-9943-6611c56cb32c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VCC-LOG" input
+			(at 17.78 175.26 180)
+			(uuid "9de37461-bae1-44c0-9384-af2e2880c25f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" output
+			(at 74.93 182.88 0)
+			(uuid "18149a24-7adf-47d8-bfb9-f59d14ce470b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
