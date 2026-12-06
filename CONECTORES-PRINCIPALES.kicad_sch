@@ -2467,7 +2467,7 @@
 		(uuid "4a1bce0b-ce30-4006-9cbb-3abe2e1dbbb3")
 	)
 	(hierarchical_label "GND-UUT"
-		(shape input)
+		(shape output)
 		(at 77.47 66.04 180)
 		(effects
 			(font
@@ -2493,7 +2493,7 @@
 		(uuid "c8f311a6-15cc-4c2f-897c-d67aaa5b7803")
 	)
 	(hierarchical_label "V-UUT-SW"
-		(shape input)
+		(shape output)
 		(at 77.47 62.23 180)
 		(effects
 			(font

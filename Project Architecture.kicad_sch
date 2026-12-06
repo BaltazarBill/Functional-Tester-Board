@@ -1943,7 +1943,7 @@
 				(justify right)
 			)
 		)
-		(pin "GND-UUT" input
+		(pin "GND-UUT" output
 			(at 74.93 152.4 0)
 			(uuid "d1363044-67d1-45b2-bc69-094f4b2fc7d6")
 			(effects
@@ -1955,7 +1955,7 @@
 				(justify right)
 			)
 		)
-		(pin "V-UUT-SW" input
+		(pin "V-UUT-SW" output
 			(at 74.93 148.59 0)
 			(uuid "1e39bfa2-ce11-4924-b17d-e10d61eece3a")
 			(effects
