@@ -678,7 +678,7 @@
 		)
 		(uuid "1ba4629d-fef4-44b1-8f39-79542d0f26f7")
 	)
-	(hierarchical_label "VIN1"
+	(hierarchical_label "{VIN1}"
 		(shape bidirectional)
 		(at 262.89 101.6 0)
 		(effects
