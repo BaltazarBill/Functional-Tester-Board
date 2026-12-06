@@ -1501,6 +1501,78 @@
 		)
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
 	)
+	(global_label "VCC-LOG"
+		(shape input)
+		(at 99.06 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "310118e8-ef68-4267-8a3c-b99205885e8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.2452 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND-LOG"
+		(shape input)
+		(at 99.06 68.58 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "79c25ccd-f254-4352-9f0e-44d5e218bc24")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.0033 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "V-UUT-SW"
+		(shape input)
+		(at 99.06 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf0cdfcc-48e3-4c9b-b416-9b84e96cecb3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.5519 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "TWI"
 		(shape input)
 		(at 92.71 111.76 180)
@@ -1525,49 +1597,29 @@
 			)
 		)
 	)
-	(hierarchical_label "VCC-LOG"
-		(shape output)
-		(at 99.06 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7030e2ea-44b1-403f-ae93-2ca1e055ae0c")
-	)
-	(hierarchical_label "GND-LOG"
-		(shape output)
-		(at 99.06 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "81f0f71c-722b-45b7-82b3-b15ba93442ab")
-	)
-	(hierarchical_label "GND-UUT"
-		(shape output)
+	(global_label "GND-UUT"
+		(shape input)
 		(at 99.06 60.96 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "8940ce65-ff98-43dd-bfec-cfaaa298c106")
-	)
-	(hierarchical_label "V-UUT-SW"
-		(shape output)
-		(at 99.06 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(uuid "ed69dae3-b6f7-4b58-94d1-73b9d369651a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.0033 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
-			(justify right)
 		)
-		(uuid "ea81c3dd-8591-483c-8906-4bfa4008f1c0")
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129381-916001BLF")
