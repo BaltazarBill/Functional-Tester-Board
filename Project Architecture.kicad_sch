@@ -1908,6 +1908,46 @@
 				(justify left top)
 			)
 		)
+		(pin "VCC" input
+			(at 345.44 152.4 180)
+			(uuid "695412f7-0e5d-444f-b3ac-d61d80ffe6d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 345.44 154.94 180)
+			(uuid "723bb5c9-41c5-4be6-bbfc-588fd804aef5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 345.44 157.48 180)
+			(uuid "c264c79f-ecd9-41a8-9be3-8dca90fb4211")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VOUT2}" bidirectional
+			(at 345.44 160.02 180)
+			(uuid "9b610b82-fff0-4e34-abbc-5af2ff024c19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
