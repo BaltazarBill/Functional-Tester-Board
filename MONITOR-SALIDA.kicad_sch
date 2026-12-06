@@ -2213,6 +2213,30 @@
 			)
 		)
 	)
+	(global_label "TWI"
+		(shape input)
+		(at 24.13 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "68f38283-af98-4a58-a98c-229ee2450462")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 18.121 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "VOUT2-"
 		(shape bidirectional)
 		(at 260.35 120.65 0)
@@ -2297,17 +2321,6 @@
 			(justify left)
 		)
 		(uuid "94f0fa43-028f-4262-9302-bda16590a361")
-	)
-	(hierarchical_label "TWI"
-		(shape input)
-		(at 24.13 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b19c2979-7a14-4623-9689-6f59de766dbb")
 	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
