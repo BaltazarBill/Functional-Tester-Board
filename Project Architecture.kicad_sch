@@ -730,7 +730,7 @@
 		)
 		(uuid "368f479c-efcd-4b0d-ab5e-a413e0df4a02")
 	)
-	(hierarchical_label "VOUT2"
+	(hierarchical_label "{VOUT2}"
 		(shape bidirectional)
 		(at 306.07 115.57 90)
 		(effects
