@@ -576,7 +576,7 @@
 		(uuid "1b511d6c-67b4-4939-b53f-60d3fe393a06")
 	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape bidirectional)
 		(at 101.6 194.31 0)
 		(effects
 			(font
@@ -706,7 +706,7 @@
 		(uuid "8f560823-7969-4a1c-bfd8-3427f3c0d7c6")
 	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape bidirectional)
 		(at 74.93 194.31 180)
 		(effects
 			(font
@@ -784,7 +784,7 @@
 		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
 	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape bidirectional)
 		(at 345.44 194.31 0)
 		(effects
 			(font
@@ -797,7 +797,7 @@
 		(uuid "e3c7017a-6c9e-4bff-9cb5-c2e7418bd007")
 	)
 	(hierarchical_label "TWI"
-		(shape input)
+		(shape bidirectional)
 		(at 182.88 194.31 0)
 		(effects
 			(font
