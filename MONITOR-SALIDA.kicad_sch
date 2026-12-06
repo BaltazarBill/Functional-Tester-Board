@@ -2125,16 +2125,6 @@
 		)
 		(uuid "0a7be8b8-3331-442a-be1f-ac699679f3ed")
 	)
-	(label "VOUT2-"
-		(at 260.35 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4d3fb849-6eaf-47af-9864-ec908dabc9aa")
-	)
 	(label "SDA"
 		(at 165.1 105.41 0)
 		(effects
@@ -2188,6 +2178,30 @@
 		(uuid "623cf7cb-1544-4a48-96e4-d456afb28fa5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 271.9456 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "VOUT2-"
+		(shape bidirectional)
+		(at 260.35 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc5c4e4f-6a21-4166-9957-f5db86c32519")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.9456 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
