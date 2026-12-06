@@ -290,6 +290,12 @@
 		(uuid "f4789478-c68e-4cee-9edd-5d11b744f94d")
 	)
 	(junction
+		(at 306.07 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "272b2e76-4fa1-496d-b1a3-2b0fda42039e")
+	)
+	(junction
 		(at 170.18 207.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -332,6 +338,16 @@
 			(type default)
 		)
 		(uuid "085c88ef-cb36-4569-affe-6a792d331d41")
+	)
+	(bus
+		(pts
+			(xy 306.07 129.54) (xy 388.62 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f6af886-5fa4-4671-8194-5f5f47a55601")
 	)
 	(bus
 		(pts
@@ -425,13 +441,13 @@
 	)
 	(bus
 		(pts
-			(xy 306.07 115.57) (xy 306.07 142.24)
+			(xy 306.07 115.57) (xy 306.07 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7107666e-1a5f-4aaf-b195-e4f65a5b1814")
+		(uuid "77fb487a-2305-439e-860e-8074f77b049a")
 	)
 	(bus
 		(pts
@@ -442,6 +458,16 @@
 			(type default)
 		)
 		(uuid "85db7adf-7544-4c91-880c-10ede87aad7e")
+	)
+	(bus
+		(pts
+			(xy 306.07 129.54) (xy 306.07 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91081882-5001-4d04-b5c3-9c940ce9e433")
 	)
 	(bus
 		(pts
@@ -502,6 +528,16 @@
 			(type default)
 		)
 		(uuid "ddbefe51-365f-460c-81f8-3706095121bc")
+	)
+	(bus
+		(pts
+			(xy 388.62 129.54) (xy 388.62 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f33b0ee9-bc05-4579-bd0a-581ead7175c1")
 	)
 	(hierarchical_label "GND"
 		(shape input)
