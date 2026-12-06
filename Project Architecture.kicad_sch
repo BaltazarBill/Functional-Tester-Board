@@ -594,7 +594,7 @@
 		(uuid "72f82207-c1a3-4f72-ae50-cdc819e9a44d")
 	)
 	(hierarchical_label "9V"
-		(shape output)
+		(shape input)
 		(at 238.76 153.67 180)
 		(effects
 			(font
@@ -633,7 +633,7 @@
 		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
 	)
 	(hierarchical_label "9V"
-		(shape output)
+		(shape input)
 		(at 262.89 153.67 0)
 		(effects
 			(font
