@@ -1471,7 +1471,7 @@
 		)
 		(uuid "dba08403-e704-495d-8144-130e40ff23c8")
 	)
-	(text "Comunicaciones"
+	(text "Cooler 5V"
 		(exclude_from_sim no)
 		(at 181.356 143.002 0)
 		(effects
@@ -1513,6 +1513,10 @@
 		(uuid "10f607a6-9d54-45d3-8fba-b150af5c6e3a")
 	)
 	(no_connect
+		(at 173.99 138.43)
+		(uuid "16769d02-8d82-4f6c-986b-b70bbdd22b85")
+	)
+	(no_connect
 		(at 190.5 102.87)
 		(uuid "1712df72-e135-4e35-9ae7-c5b4e05689c9")
 	)
@@ -1525,6 +1529,10 @@
 		(uuid "27f6a8b3-d7a7-490f-9f9e-c0680b85bb33")
 	)
 	(no_connect
+		(at 173.99 125.73)
+		(uuid "28fd4cfc-fbe6-48a8-b7de-77a9d8d30a54")
+	)
+	(no_connect
 		(at 190.5 97.79)
 		(uuid "2b744fce-b14e-473e-858d-c93bb960cbf6")
 	)
@@ -1533,12 +1541,20 @@
 		(uuid "40fe3dba-ada2-4ccf-b6b7-4c674ca4660a")
 	)
 	(no_connect
+		(at 173.99 130.81)
+		(uuid "520599db-05a5-4270-a336-756223edb357")
+	)
+	(no_connect
 		(at 172.72 107.95)
 		(uuid "6eef4c45-e959-4e34-9b22-9e19bd45be8a")
 	)
 	(no_connect
 		(at 190.5 100.33)
 		(uuid "764d905d-f01e-4bea-8e09-80cd5ecefdb6")
+	)
+	(no_connect
+		(at 173.99 135.89)
+		(uuid "7a8f57a6-1d85-4d30-912b-fb7a5e5f5dfe")
 	)
 	(no_connect
 		(at 172.72 95.25)
