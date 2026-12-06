@@ -36,7 +36,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 156.21) (xy 304.8 156.21)
+			(xy 318.77 156.21) (xy 345.44 156.21)
 		)
 		(stroke
 			(width 0)
@@ -46,7 +46,7 @@
 	)
 	(bus
 		(pts
-			(xy 278.13 184.15) (xy 304.8 184.15)
+			(xy 318.77 184.15) (xy 345.44 184.15)
 		)
 		(stroke
 			(width 0)
@@ -56,7 +56,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 152.4) (xy 140.97 152.4)
+			(xy 74.93 152.4) (xy 101.6 152.4)
 		)
 		(stroke
 			(width 0)
@@ -66,7 +66,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 152.4) (xy 304.8 152.4)
+			(xy 318.77 152.4) (xy 345.44 152.4)
 		)
 		(stroke
 			(width 0)
@@ -76,7 +76,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 156.21) (xy 140.97 156.21)
+			(xy 74.93 156.21) (xy 101.6 156.21)
 		)
 		(stroke
 			(width 0)
@@ -86,7 +86,7 @@
 	)
 	(bus
 		(pts
-			(xy 114.3 167.64) (xy 140.97 167.64)
+			(xy 74.93 167.64) (xy 101.6 167.64)
 		)
 		(stroke
 			(width 0)
@@ -96,7 +96,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 140.97 167.64 0)
+		(at 101.6 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -109,7 +109,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 114.3 156.21 180)
+		(at 74.93 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -122,7 +122,7 @@
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
-		(at 278.13 152.4 180)
+		(at 318.77 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -135,7 +135,7 @@
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
-		(at 114.3 152.4 180)
+		(at 74.93 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -148,7 +148,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 140.97 156.21 0)
+		(at 101.6 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -161,7 +161,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 278.13 156.21 180)
+		(at 318.77 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -174,7 +174,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 278.13 184.15 180)
+		(at 318.77 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -187,7 +187,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 114.3 167.64 180)
+		(at 74.93 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -200,7 +200,7 @@
 	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
-		(at 114.3 187.96 180)
+		(at 74.93 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -213,7 +213,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 304.8 156.21 0)
+		(at 345.44 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -226,7 +226,7 @@
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
-		(at 140.97 152.4 0)
+		(at 101.6 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -239,7 +239,7 @@
 	)
 	(hierarchical_label "TWI"
 		(shape input)
-		(at 304.8 184.15 0)
+		(at 345.44 184.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -252,7 +252,7 @@
 	)
 	(hierarchical_label "V-UUT-SW"
 		(shape input)
-		(at 114.3 184.15 180)
+		(at 74.93 184.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -265,7 +265,7 @@
 	)
 	(hierarchical_label "VCC-LOG"
 		(shape input)
-		(at 304.8 152.4 0)
+		(at 345.44 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -277,7 +277,7 @@
 		(uuid "fe322b39-58bc-4f2e-92ff-e6c3746fb7b6")
 	)
 	(sheet
-		(at 140.97 143.51)
+		(at 101.6 143.51)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -293,7 +293,7 @@
 		)
 		(uuid "0a9d7c2f-4973-4a52-bb63-2c0801859ff2")
 		(property "Sheetname" "Monitor de entrada"
-			(at 140.97 142.7984 0)
+			(at 101.6 142.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -306,7 +306,7 @@
 			)
 		)
 		(property "Sheetfile" "MONITOR-ENTRADA.kicad_sch"
-			(at 140.97 199.9746 0)
+			(at 101.6 199.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -325,7 +325,7 @@
 		)
 	)
 	(sheet
-		(at 222.25 143.51)
+		(at 262.89 143.51)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -341,7 +341,7 @@
 		)
 		(uuid "a21e49ce-5b24-46b7-a2e9-35c696a207b5")
 		(property "Sheetname" "Carga electrónica"
-			(at 222.25 142.7984 0)
+			(at 262.89 142.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -354,7 +354,7 @@
 			)
 		)
 		(property "Sheetfile" "CARGA-ELECTRÓNICA.kicad_sch"
-			(at 222.25 199.9746 0)
+			(at 262.89 199.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -373,7 +373,7 @@
 		)
 	)
 	(sheet
-		(at 304.8 143.51)
+		(at 345.44 143.51)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -389,7 +389,7 @@
 		)
 		(uuid "e2bf074e-67e2-43a2-ad30-0231379952f3")
 		(property "Sheetname" "Monitor de salida"
-			(at 304.8 142.7984 0)
+			(at 345.44 142.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -402,7 +402,7 @@
 			)
 		)
 		(property "Sheetfile" "MONITOR-SALIDA.kicad_sch"
-			(at 304.8 199.9746 0)
+			(at 345.44 199.9746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -421,7 +421,7 @@
 		)
 	)
 	(sheet
-		(at 222.25 59.69)
+		(at 262.89 59.69)
 		(size 55.88 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -437,7 +437,7 @@
 		)
 		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
 		(property "Sheetname" "Cama de Pogos"
-			(at 222.25 58.6609 0)
+			(at 262.89 58.6609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -449,7 +449,7 @@
 			)
 		)
 		(property "Sheetfile" "CAMA-POGOS.kicad_sch"
-			(at 222.25 116.1546 0)
+			(at 262.89 116.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -469,7 +469,7 @@
 		)
 	)
 	(sheet
-		(at 57.15 143.51)
+		(at 17.78 143.51)
 		(size 57.15 55.88)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -485,7 +485,7 @@
 		)
 		(uuid "f06537ee-772d-44d3-8c50-e0ba41038c9c")
 		(property "Sheetname" "Conectores principales"
-			(at 57.15 142.4571 0)
+			(at 17.78 142.4571 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -497,7 +497,7 @@
 			)
 		)
 		(property "Sheetfile" "CONECTORES-PRINCIPALES.kicad_sch"
-			(at 57.15 199.9984 0)
+			(at 17.78 199.9984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
