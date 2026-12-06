@@ -107,7 +107,7 @@
 		)
 		(uuid "2c4a2ea9-7dd3-4782-9f7a-b3db0e5b4b77")
 	)
-	(hierarchical_label "GND-LOG"
+	(hierarchical_label "GND"
 		(shape input)
 		(at 74.93 156.21 180)
 		(effects
@@ -224,7 +224,7 @@
 		)
 		(uuid "d55a15b1-9570-4918-9bde-c14862152766")
 	)
-	(hierarchical_label "VCC-LOG"
+	(hierarchical_label "VCC"
 		(shape input)
 		(at 101.6 152.4 0)
 		(effects
