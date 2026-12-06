@@ -698,19 +698,6 @@
 		)
 		(uuid "26993bea-d01a-4896-a174-0879cb058a97")
 	)
-	(hierarchical_label "{TWI}"
-		(shape bidirectional)
-		(at 101.6 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "2c4a2ea9-7dd3-4782-9f7a-b3db0e5b4b77")
-	)
 	(hierarchical_label "{VOUT2}"
 		(shape bidirectional)
 		(at 306.07 115.57 90)
@@ -724,19 +711,6 @@
 		)
 		(uuid "3f5f3787-3c1d-422a-bd92-ff4e75e5ec41")
 	)
-	(hierarchical_label "{VIN1}"
-		(shape bidirectional)
-		(at 143.51 143.51 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "4bb7bd23-9c41-472d-a43a-5a2f35175306")
-	)
 	(hierarchical_label "GND-UUT"
 		(shape passive)
 		(at 262.89 76.2 0)
@@ -749,19 +723,6 @@
 			(justify left)
 		)
 		(uuid "51dd9846-7a74-4671-9649-3d1d91be441f")
-	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 101.6 186.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "55968689-3809-422b-9b92-37db51b17e4c")
 	)
 	(hierarchical_label "VCC"
 		(shape input)
@@ -892,19 +853,6 @@
 			(justify right)
 		)
 		(uuid "d1d62ebb-080c-4d09-a4c0-900fb26ef4cd")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 101.6 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "d5ae7d0a-0e80-4afc-92c6-ee74feaca0fb")
 	)
 	(hierarchical_label "{TWI}"
 		(shape bidirectional)
