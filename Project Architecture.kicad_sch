@@ -757,7 +757,7 @@
 		(uuid "4bb7bd23-9c41-472d-a43a-5a2f35175306")
 	)
 	(hierarchical_label "GND-UUT"
-		(shape input)
+		(shape passive)
 		(at 262.89 76.2 0)
 		(effects
 			(font
@@ -861,7 +861,7 @@
 		(uuid "9439f886-faf2-4ba6-bb14-a7148343adf0")
 	)
 	(hierarchical_label "GND-UUT"
-		(shape input)
+		(shape passive)
 		(at 74.93 152.4 180)
 		(effects
 			(font
