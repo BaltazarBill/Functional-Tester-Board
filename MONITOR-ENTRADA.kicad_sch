@@ -2535,7 +2535,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 124.46 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2691,7 +2691,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 146.05 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3392,7 +3392,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 179.07 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3741,7 +3741,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 162.56 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
