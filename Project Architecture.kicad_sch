@@ -679,7 +679,7 @@
 		)
 		(uuid "72f82207-c1a3-4f72-ae50-cdc819e9a44d")
 	)
-	(hierarchical_label ""
+	(hierarchical_label "GND"
 		(shape output)
 		(at 262.89 156.21 0)
 		(effects
