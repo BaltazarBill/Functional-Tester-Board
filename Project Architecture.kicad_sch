@@ -750,19 +750,6 @@
 		)
 		(uuid "2e6a1c22-55f9-4a75-abe2-715ea3a611dd")
 	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 345.44 186.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "350b9ced-1514-437f-a256-1f984365bcf3")
-	)
 	(hierarchical_label "VCC"
 		(shape input)
 		(at 74.93 182.88 180)
@@ -1919,7 +1906,7 @@
 			)
 		)
 		(pin "GND" input
-			(at 345.44 154.94 180)
+			(at 345.44 186.69 180)
 			(uuid "723bb5c9-41c5-4be6-bbfc-588fd804aef5")
 			(effects
 				(font
