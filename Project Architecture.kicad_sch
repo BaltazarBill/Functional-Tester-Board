@@ -452,19 +452,6 @@
 		)
 		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 345.44 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "d55a15b1-9570-4918-9bde-c14862152766")
-	)
 	(hierarchical_label "VCC"
 		(shape input)
 		(at 101.6 152.4 0)
@@ -503,19 +490,6 @@
 			(justify right)
 		)
 		(uuid "f38b351e-ef1f-4c25-bd89-b522715031a1")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 345.44 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "fe322b39-58bc-4f2e-92ff-e6c3746fb7b6")
 	)
 	(symbol
 		(lib_id "power:VCC")
