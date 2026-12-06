@@ -598,6 +598,19 @@
 		)
 		(uuid "1ba4629d-fef4-44b1-8f39-79542d0f26f7")
 	)
+	(hierarchical_label "VIN1"
+		(shape bidirectional)
+		(at 262.89 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "26993bea-d01a-4896-a174-0879cb058a97")
+	)
 	(hierarchical_label "TWI"
 		(shape bidirectional)
 		(at 101.6 194.31 0)
@@ -649,6 +662,19 @@
 			(justify left)
 		)
 		(uuid "3f5f3787-3c1d-422a-bd92-ff4e75e5ec41")
+	)
+	(hierarchical_label "VIN1"
+		(shape bidirectional)
+		(at 143.51 143.51 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "4bb7bd23-9c41-472d-a43a-5a2f35175306")
 	)
 	(hierarchical_label "GND"
 		(shape input)
