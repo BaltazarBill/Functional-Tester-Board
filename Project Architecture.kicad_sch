@@ -659,58 +659,6 @@
 		)
 		(uuid "f33b0ee9-bc05-4579-bd0a-581ead7175c1")
 	)
-	(hierarchical_label "{VIN1}"
-		(shape bidirectional)
-		(at 262.89 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "26993bea-d01a-4896-a174-0879cb058a97")
-	)
-	(hierarchical_label "{VOUT2}"
-		(shape bidirectional)
-		(at 306.07 115.57 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3f5f3787-3c1d-422a-bd92-ff4e75e5ec41")
-	)
-	(hierarchical_label "GND-UUT"
-		(shape passive)
-		(at 262.89 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "51dd9846-7a74-4671-9649-3d1d91be441f")
-	)
-	(hierarchical_label "V-UUT-SW"
-		(shape input)
-		(at 262.89 72.39 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "c457a27f-a6f3-41a1-a468-383f5f751034")
-	)
 	(hierarchical_label "GND"
 		(shape passive)
 		(at 238.76 156.21 180)
