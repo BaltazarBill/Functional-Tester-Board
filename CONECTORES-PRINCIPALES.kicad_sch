@@ -2479,32 +2479,6 @@
 		)
 		(uuid "7aa1c911-93ef-4f3d-81c9-55391492470d")
 	)
-	(hierarchical_label "VCC-LOG"
-		(shape input)
-		(at 77.47 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "9216d7e3-9e9a-4a4c-8fa3-41f6772eb834")
-	)
-	(hierarchical_label "GND-LOG"
-		(shape input)
-		(at 77.47 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "b968088b-1bc4-4f32-962d-48e5ce849063")
-	)
 	(hierarchical_label "{TWI}"
 		(shape bidirectional)
 		(at 71.12 116.84 180)
