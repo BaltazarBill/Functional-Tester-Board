@@ -691,7 +691,7 @@
 		)
 		(uuid "26993bea-d01a-4896-a174-0879cb058a97")
 	)
-	(hierarchical_label "TWI"
+	(hierarchical_label "{TWI}"
 		(shape bidirectional)
 		(at 101.6 194.31 0)
 		(effects
