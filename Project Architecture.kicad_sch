@@ -506,6 +506,19 @@
 		)
 		(uuid "090b0012-aac7-401f-8f36-cd6b31702e7a")
 	)
+	(hierarchical_label "VOUT2"
+		(shape output)
+		(at 388.62 143.51 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "1b511d6c-67b4-4939-b53f-60d3fe393a06")
+	)
 	(hierarchical_label "TWI"
 		(shape input)
 		(at 101.6 194.31 0)
@@ -544,6 +557,19 @@
 			(justify right)
 		)
 		(uuid "368f479c-efcd-4b0d-ab5e-a413e0df4a02")
+	)
+	(hierarchical_label "VOUT2"
+		(shape output)
+		(at 306.07 115.57 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3f5f3787-3c1d-422a-bd92-ff4e75e5ec41")
 	)
 	(hierarchical_label "GND"
 		(shape input)
@@ -644,6 +670,19 @@
 			(justify left)
 		)
 		(uuid "becc4bd8-1fea-4213-a995-ea138d169cbf")
+	)
+	(hierarchical_label "VOUT2"
+		(shape output)
+		(at 306.07 143.51 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "d13f7f81-3809-4cbd-b5f3-40d9a85548f9")
 	)
 	(hierarchical_label "VCC"
 		(shape input)
