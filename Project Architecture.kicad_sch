@@ -11,20 +11,6 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols)
-	(text "Page 9"
-		(exclude_from_sim no)
-		(at 196.85 198.882 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-				(bold yes)
-				(color 20 60 40 1)
-			)
-			(justify right bottom)
-			(href "#9")
-		)
-		(uuid "8ab51430-361a-447e-ba39-42f08f357688")
-	)
 	(text "Page 5"
 		(exclude_from_sim no)
 		(at 278.13 115.062 0)
@@ -38,20 +24,6 @@
 			(href "#5")
 		)
 		(uuid "b60ecde0-2a85-4071-a728-47148cd80779")
-	)
-	(text "Page 10"
-		(exclude_from_sim no)
-		(at 360.68 198.882 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-				(bold yes)
-				(color 20 60 40 1)
-			)
-			(justify right bottom)
-			(href "#10")
-		)
-		(uuid "d3ee1cc3-2d98-4337-9ce7-cbcc3b87b6a4")
 	)
 	(text "Page 4"
 		(exclude_from_sim no)
