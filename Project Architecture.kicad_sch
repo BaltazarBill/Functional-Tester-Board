@@ -323,6 +323,16 @@
 		)
 		(uuid "063b2350-be66-407a-ac5a-c0359fc43a3a")
 	)
+	(wire
+		(pts
+			(xy 170.18 156.21) (xy 182.88 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "085c88ef-cb36-4569-affe-6a792d331d41")
+	)
 	(bus
 		(pts
 			(xy 332.74 207.01) (xy 332.74 194.31)
@@ -382,6 +392,16 @@
 			(type default)
 		)
 		(uuid "5c942acb-b3a9-478e-a3dd-eb3dd030147d")
+	)
+	(wire
+		(pts
+			(xy 170.18 152.4) (xy 182.88 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a980a9d-2b5a-4291-89cf-6b22eb1fbdf5")
 	)
 	(bus
 		(pts
