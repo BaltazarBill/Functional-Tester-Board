@@ -659,32 +659,6 @@
 		)
 		(uuid "f33b0ee9-bc05-4579-bd0a-581ead7175c1")
 	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 182.88 186.69 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "090b0012-aac7-401f-8f36-cd6b31702e7a")
-	)
-	(hierarchical_label "ANALOG"
-		(shape input)
-		(at 238.76 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "1ba4629d-fef4-44b1-8f39-79542d0f26f7")
-	)
 	(hierarchical_label "{VIN1}"
 		(shape bidirectional)
 		(at 262.89 101.6 0)
@@ -723,19 +697,6 @@
 			(justify left)
 		)
 		(uuid "51dd9846-7a74-4671-9649-3d1d91be441f")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 182.88 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "705a70d8-26d4-4661-8457-9f94f9eb88d5")
 	)
 	(hierarchical_label "GND"
 		(shape passive)
@@ -814,19 +775,6 @@
 			(justify right)
 		)
 		(uuid "d1d62ebb-080c-4d09-a4c0-900fb26ef4cd")
-	)
-	(hierarchical_label "{TWI}"
-		(shape bidirectional)
-		(at 182.88 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "f3334ed7-62c6-4f61-a69a-6783486eb3e2")
 	)
 	(symbol
 		(lib_id "power:GND")
