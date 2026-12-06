@@ -2421,30 +2421,6 @@
 		)
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
 	)
-	(global_label "VCC"
-		(shape input)
-		(at 120.65 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "29c81718-0641-4547-8e02-fdf0015cc9cc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 127.2638 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
 		(at 77.47 66.04 180)
@@ -2509,6 +2485,19 @@
 			(justify right)
 		)
 		(uuid "f8d86ae4-a82d-453c-858f-4c28be38a548")
+	)
+	(hierarchical_label "VCC"
+		(shape output)
+		(at 120.65 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ff4f5b8d-00e8-46af-a387-7615494255d8")
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:A1002WV-S-4P")
