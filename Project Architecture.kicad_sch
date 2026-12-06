@@ -1894,11 +1894,13 @@
 			)
 		)
 		(pin "{TWI}" bidirectional
-			(at 345.44 157.48 180)
+			(at 345.44 194.31 180)
 			(uuid "c264c79f-ecd9-41a8-9be3-8dca90fb4211")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 				(justify left)
 			)
