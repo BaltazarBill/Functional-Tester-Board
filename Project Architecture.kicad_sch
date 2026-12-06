@@ -1965,16 +1965,6 @@
 				(justify right)
 			)
 		)
-		(pin "GND-LOG" input
-			(at 17.78 171.45 180)
-			(uuid "534992be-654b-477b-98ee-8fcaaf1b8273")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "{TWI}" bidirectional
 			(at 74.93 194.31 0)
 			(uuid "b3652012-e184-4f18-9943-6611c56cb32c")
@@ -1983,16 +1973,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "VCC-LOG" input
-			(at 17.78 175.26 180)
-			(uuid "9de37461-bae1-44c0-9384-af2e2880c25f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "VCC" output
