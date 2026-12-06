@@ -435,6 +435,16 @@
 	)
 	(bus
 		(pts
+			(xy 306.07 115.57) (xy 306.07 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91526357-79e0-45af-927a-d4729e0edf3a")
+	)
+	(bus
+		(pts
 			(xy 87.63 207.01) (xy 170.18 207.01)
 		)
 		(stroke
