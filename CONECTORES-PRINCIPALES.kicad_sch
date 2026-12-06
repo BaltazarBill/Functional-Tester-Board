@@ -1643,6 +1643,12 @@
 		)
 		(uuid "5ca680d9-32ad-4fd7-a275-0d599b983e27")
 	)
+	(junction
+		(at 90.17 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e47155a9-c736-4d4a-8d30-0d2e49380e35")
+	)
 	(no_connect
 		(at 219.71 66.04)
 		(uuid "0818f98c-6f19-408a-abea-db8280126e74")
@@ -1880,6 +1886,16 @@
 			(type default)
 		)
 		(uuid "643c74dd-f1cd-4b58-8f2e-aea2ba5a0822")
+	)
+	(wire
+		(pts
+			(xy 90.17 95.25) (xy 120.65 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65de2a1c-0f1c-40c4-9b68-48cc5cc6ebad")
 	)
 	(wire
 		(pts
@@ -2420,6 +2436,19 @@
 			(justify right bottom)
 		)
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
+	)
+	(hierarchical_label "GND"
+		(shape output)
+		(at 120.65 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4a1bce0b-ce30-4006-9cbb-3abe2e1dbbb3")
 	)
 	(hierarchical_label "GND-UUT"
 		(shape input)
