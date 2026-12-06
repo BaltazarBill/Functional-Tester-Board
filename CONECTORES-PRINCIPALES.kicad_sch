@@ -1811,6 +1811,16 @@
 		)
 		(uuid "33dfe93d-7d69-478d-b542-ca2026ee11af")
 	)
+	(wire
+		(pts
+			(xy 173.99 128.27) (xy 165.1 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b2eff63-a159-4b7e-9cc3-1928af901e16")
+	)
 	(bus
 		(pts
 			(xy 102.87 111.76) (xy 102.87 123.19)
@@ -1910,6 +1920,16 @@
 			(type default)
 		)
 		(uuid "87723235-0f97-4362-85f1-7af066f638e8")
+	)
+	(wire
+		(pts
+			(xy 165.1 128.27) (xy 165.1 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9385dcc9-b504-4b90-978b-8f578dbab7f4")
 	)
 	(wire
 		(pts
@@ -2033,6 +2053,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 123.19) (xy 165.1 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bab74456-6796-4620-815f-102ca1dce69a")
+	)
+	(wire
+		(pts
 			(xy 162.56 58.42) (xy 173.99 58.42)
 		)
 		(stroke
@@ -2120,6 +2150,16 @@
 			(type default)
 		)
 		(uuid "e701daf0-dc85-486a-926d-7c64fed0cc60")
+	)
+	(wire
+		(pts
+			(xy 165.1 123.19) (xy 165.1 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f732a5fc-4c0f-43e1-befb-666769b21777")
 	)
 	(label "V-UUT-SW"
 		(at 162.56 55.88 0)
