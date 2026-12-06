@@ -2613,7 +2613,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 162.56 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2850,7 +2850,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 113.03 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2928,7 +2928,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 124.46 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3314,7 +3314,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 146.05 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3548,7 +3548,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 101.6 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
