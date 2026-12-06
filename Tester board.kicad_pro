@@ -979,6 +979,14 @@
       "TWI": [
         "SDA",
         "SCL"
+      ],
+      "VIN1": [
+        "VIN1-",
+        "VIN1+"
+      ],
+      "VOUT2": [
+        "VOUT2-",
+        "VOUT2+"
       ]
     },
     "connection_grid_size": 50.0,
@@ -1028,7 +1036,7 @@
         "uuid": "f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
       }
     ],
-    "used_designators": "J1-2",
+    "used_designators": "#PWR1-44,C1-4,D1,F1,J1-3,R1-20,SJ1-8,U1-4",
     "variants": []
   },
   "sheets": [
@@ -1046,23 +1054,11 @@
     ],
     [
       "f06537ee-772d-44d3-8c50-e0ba41038c9c",
-      "Conectores principales (página 4)"
+      "Conectores principales"
     ],
     [
       "e744f3ce-03a6-44a6-8792-1447ef232b9a",
-      "Cama de Pogo"
-    ],
-    [
-      "9aa57141-d0af-4964-a76a-e04aeedc65ae",
-      "Potencia"
-    ],
-    [
-      "6e125bd6-2f99-4e5d-b3ea-4899f4540739",
-      "Revision History"
-    ],
-    [
-      "5fb05893-0da3-4f58-a52b-cb6d6f4cb80b",
-      "Power - Sequencing"
+      "Cama de Pogos"
     ],
     [
       "0a9d7c2f-4973-4a52-bb63-2c0801859ff2",
@@ -1077,49 +1073,57 @@
       "Carga electrónica"
     ],
     [
-      "8978f9d0-c1e9-4e62-8035-0ae5df1ae284",
-      "Control Cooler"
+      "6e125bd6-2f99-4e5d-b3ea-4899f4540739",
+      "Revision History"
     ],
     [
-      "c3627875-536c-45c7-a32d-b4e39c33927d",
-      "TEMP_SENSE"
+      "5fb05893-0da3-4f58-a52b-cb6d6f4cb80b",
+      "Power - Sequencing"
+    ],
+    [
+      "57d2e9e3-64e1-4aaa-933f-cb3c100912e6",
+      "DCDC BOOST 5V a 9V"
+    ],
+    [
+      "15fb5858-7f0d-4e7b-8f20-dd6cbe044261",
+      "DAC"
     ]
   ],
   "text_variables": {
-    "ASSEMBLY_NOTES": "ASSEMBLY NOTES",
-    "BOARD_NAME": "Board Name",
-    "COMPANY": "Company",
-    "DESIGNER": "Author",
-    "FABRICATION_NOTES": "FABRICATION NOTES",
+    "ASSEMBLY_NOTES": "Notas de montaje",
+    "BOARD_NAME": "Tester de fuentes",
+    "COMPANY": "RMS Electrónica de Gustavo M.",
+    "DESIGNER": "Baltazar Bill",
+    "FABRICATION_NOTES": "Notas de fabricación",
     "GIT_HASH_PCB": "",
     "GIT_HASH_SCH": "",
     "GIT_URL": "",
-    "PROJECT_NAME": "Project Name",
+    "PROJECT_NAME": "Tester de fuentes de alimentación",
     "RELEASE_BODY_1.0.0": "",
     "RELEASE_BODY_1.0.1": "",
     "RELEASE_BODY_1.0.2": "",
     "RELEASE_BODY_1.1.0": "",
     "RELEASE_BODY_UNRELEASED": "",
-    "RELEASE_DATE": "DD-MMM-YYYY",
-    "RELEASE_DATE_NUM": "YYYY-MM-DD",
+    "RELEASE_DATE": "22-09-2026",
+    "RELEASE_DATE_NUM": "2026-12-04",
     "RELEASE_TITLE_1.0.0": "",
     "RELEASE_TITLE_1.0.1": "",
     "RELEASE_TITLE_1.0.2": "",
     "RELEASE_TITLE_1.1.0": "",
     "RELEASE_TITLE_UNRELEASED": "",
-    "REVISION": "",
-    "SHEET_NAME_1": "Cover Page",
-    "SHEET_NAME_10": "......................................",
-    "SHEET_NAME_11": "......................................",
-    "SHEET_NAME_12": "......................................",
-    "SHEET_NAME_13": "......................................",
+    "REVISION": "1.0.0",
+    "SHEET_NAME_1": "Portada",
+    "SHEET_NAME_10": "Monitor de salida",
+    "SHEET_NAME_11": "Carga electrónica",
+    "SHEET_NAME_12": "Control Cooler",
+    "SHEET_NAME_13": "Sensor de temperatura",
     "SHEET_NAME_14": "......................................",
     "SHEET_NAME_15": "......................................",
     "SHEET_NAME_16": "......................................",
     "SHEET_NAME_17": "......................................",
     "SHEET_NAME_18": "......................................",
     "SHEET_NAME_19": "......................................",
-    "SHEET_NAME_2": "Block Diagram",
+    "SHEET_NAME_2": "Diagrama en bloques",
     "SHEET_NAME_20": "......................................",
     "SHEET_NAME_21": "......................................",
     "SHEET_NAME_22": "......................................",
@@ -1130,7 +1134,7 @@
     "SHEET_NAME_27": "......................................",
     "SHEET_NAME_28": "......................................",
     "SHEET_NAME_29": "......................................",
-    "SHEET_NAME_3": "Project Architecture",
+    "SHEET_NAME_3": "Diagrama general de interconexión",
     "SHEET_NAME_30": "......................................",
     "SHEET_NAME_31": "......................................",
     "SHEET_NAME_32": "......................................",
@@ -1141,14 +1145,14 @@
     "SHEET_NAME_37": "......................................",
     "SHEET_NAME_38": "......................................",
     "SHEET_NAME_39": "......................................",
-    "SHEET_NAME_4": "Section A - Title A",
+    "SHEET_NAME_4": "Conectores principales",
     "SHEET_NAME_40": "......................................",
-    "SHEET_NAME_5": "Section B -Title B",
-    "SHEET_NAME_6": "Power - Sequencing",
-    "SHEET_NAME_7": "Revision History",
-    "SHEET_NAME_8": "......................................",
-    "SHEET_NAME_9": "......................................",
-    "VARIANT": ""
+    "SHEET_NAME_5": "Cama de Pogos",
+    "SHEET_NAME_6": "Potencia",
+    "SHEET_NAME_7": "Historial de revisiones",
+    "SHEET_NAME_8": "Secuencia de encendido",
+    "SHEET_NAME_9": "Monitor de entrada",
+    "VARIANT": "A"
   },
   "tuning_profiles": {
     "meta": {

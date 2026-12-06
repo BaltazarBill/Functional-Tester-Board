@@ -10,21 +10,6 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols)
-	(text "Variant: ${VARIANT}"
-		(exclude_from_sim no)
-		(at 25.4 58.42 0)
-		(effects
-			(font
-				(face "Times New Roman")
-				(size 8 8)
-				(thickness 1)
-				(bold yes)
-				(color 162 22 34 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "000ea912-7563-47e5-be4a-8607b961f825")
-	)
 	(text "RELEASED - A board with this schematic has been sent to production."
 		(exclude_from_sim no)
 		(at 222.25 217.17 0)
@@ -901,7 +886,7 @@
 	)
 	(text "${BOARD_NAME}"
 		(exclude_from_sim no)
-		(at 25.4 40.64 0)
+		(at 25.146 50.038 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -1772,7 +1757,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "8")
+					(page "10")
 				)
 			)
 		)
@@ -1821,7 +1806,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "7")
+					(page "9")
 				)
 			)
 		)

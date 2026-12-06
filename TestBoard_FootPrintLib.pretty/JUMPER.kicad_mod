@@ -1,0 +1,89 @@
+(footprint "JUMPER"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fe18b961-d6dc-47fa-a782-66cd45f2bd6b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SJ"
+		(at 2.2 1.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "159a3f2f-3dd0-4c7e-90eb-01755bf51f00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd2a7e64-fd24-4683-baf2-b5fc2d29db0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ecbe8fe0-1c2d-4f5b-b545-96447502bcbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 2.2 3.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "652870b4-496a-4f24-83c2-0a7ea68c39fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 -1.3)
+		(size 2 2)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(chamfer_ratio 0.2)
+		(chamfer)
+		(uuid "cb75335b-6c8b-46e9-aa0a-e52a1a0b8bd0")
+	)
+	(pad "2" smd roundrect
+		(at 0 1.3)
+		(size 2 2)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.125)
+		(chamfer_ratio 0.2)
+		(chamfer)
+		(uuid "efdbb0f8-055c-442b-abf0-91b0f1eeefa4")
+	)
+	(embedded_fonts no)
+)
