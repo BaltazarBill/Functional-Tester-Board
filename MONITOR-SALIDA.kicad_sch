@@ -2366,7 +2366,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 43.18 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
