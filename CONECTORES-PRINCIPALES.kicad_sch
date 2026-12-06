@@ -1644,6 +1644,12 @@
 		(uuid "5ca680d9-32ad-4fd7-a275-0d599b983e27")
 	)
 	(junction
+		(at 127 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ed90658-c411-44bb-9c18-559fbfc380c4")
+	)
+	(junction
 		(at 127 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1816,6 +1822,16 @@
 			(type default)
 		)
 		(uuid "33dfe93d-7d69-478d-b542-ca2026ee11af")
+	)
+	(wire
+		(pts
+			(xy 127 88.9) (xy 127 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe3dc60-7dfc-4b4c-8d83-40d086aae37a")
 	)
 	(wire
 		(pts
@@ -2039,6 +2055,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 91.44) (xy 119.38 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b07503b9-1a21-48bc-b26e-e0d95eb5a985")
+	)
+	(wire
+		(pts
 			(xy 201.93 97.79) (xy 203.2 97.79)
 		)
 		(stroke
@@ -2169,7 +2195,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 91.44) (xy 119.38 91.44)
+			(xy 130.81 91.44) (xy 127 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2517,6 +2543,84 @@
 			(justify left)
 		)
 		(uuid "ff4f5b8d-00e8-46af-a387-7615494255d8")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 127 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02fd7eda-2b2b-4ce8-a928-8451bf9122a4")
+		(property "Reference" "#PWR045"
+			(at 127 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 127 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc427c7a-92b0-4b9a-8cb6-f2b02890bcfa")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:A1002WV-S-4P")
