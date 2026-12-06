@@ -211,7 +211,7 @@
 		)
 		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
 	)
-	(hierarchical_label "GND-LOG"
+	(hierarchical_label "GND"
 		(shape input)
 		(at 345.44 156.21 0)
 		(effects
