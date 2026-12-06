@@ -3974,7 +3974,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 43.18 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
