@@ -539,6 +539,16 @@
 		)
 		(uuid "ddbefe51-365f-460c-81f8-3706095121bc")
 	)
+	(wire
+		(pts
+			(xy 238.76 187.96) (xy 262.89 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df983c1c-3801-4f7d-b405-cc73d991c3ca")
+	)
 	(bus
 		(pts
 			(xy 388.62 129.54) (xy 388.62 143.51)
