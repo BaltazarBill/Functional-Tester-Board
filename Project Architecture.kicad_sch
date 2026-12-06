@@ -973,19 +973,6 @@
 	)
 	(hierarchical_label "{TWI}"
 		(shape bidirectional)
-		(at 345.44 194.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "e3c7017a-6c9e-4bff-9cb5-c2e7418bd007")
-	)
-	(hierarchical_label "{TWI}"
-		(shape bidirectional)
 		(at 182.88 194.31 0)
 		(effects
 			(font
@@ -1883,11 +1870,13 @@
 			)
 		)
 		(pin "VCC" input
-			(at 345.44 152.4 180)
+			(at 345.44 182.88 180)
 			(uuid "695412f7-0e5d-444f-b3ac-d61d80ffe6d4")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 				(justify left)
 			)
