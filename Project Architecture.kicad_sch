@@ -775,7 +775,7 @@
 			(color 128 255 128 1)
 		)
 		(uuid "57d2e9e3-64e1-4aaa-933f-cb3c100912e6")
-		(property "Sheetname" "Potencia"
+		(property "Sheetname" "DCDC BOOST 5V a 9V"
 			(at 182.88 142.4096 0)
 			(show_name no)
 			(do_not_autoplace no)
