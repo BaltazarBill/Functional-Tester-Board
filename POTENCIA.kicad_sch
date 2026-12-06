@@ -20,6 +20,19 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
+		(at 118.11 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4030746c-bf7e-40f0-96ef-279a88aa4ab1")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
 		(at 97.79 68.58 180)
 		(effects
 			(font
@@ -30,5 +43,18 @@
 			(justify right)
 		)
 		(uuid "6a2990f9-106e-4317-9a97-61812bdb7a31")
+	)
+	(hierarchical_label "9V"
+		(shape output)
+		(at 120.65 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "ffdbf602-cf5c-4cec-b2ec-52ff628e6f08")
 	)
 )
