@@ -133,7 +133,7 @@
 		)
 		(uuid "35ce50f8-b596-4555-b016-8ced479740e1")
 	)
-	(hierarchical_label "VCC-LOG"
+	(hierarchical_label "VCC"
 		(shape input)
 		(at 74.93 152.4 180)
 		(effects
