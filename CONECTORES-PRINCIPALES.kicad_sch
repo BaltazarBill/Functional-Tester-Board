@@ -1471,6 +1471,16 @@
 		)
 		(uuid "dba08403-e704-495d-8144-130e40ff23c8")
 	)
+	(text "Comunicaciones"
+		(exclude_from_sim no)
+		(at 181.356 143.002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ef226106-362c-4e74-a30b-523240fc6b64")
+	)
 	(text_box "[${#}] ${SHEETNAME}"
 		(exclude_from_sim no)
 		(at 83.82 7.8376 0)
