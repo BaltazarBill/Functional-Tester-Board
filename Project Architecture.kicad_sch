@@ -1552,6 +1552,46 @@
 				(justify left top)
 			)
 		)
+		(pin "ANALOG" output
+			(at 238.76 187.96 0)
+			(uuid "111ce102-a374-4834-aa84-4ba279443c30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 182.88 194.31 180)
+			(uuid "3133ddf4-de0e-40b4-afb4-58509789d25c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 182.88 186.69 180)
+			(uuid "6d5d71be-6295-4e0c-ad35-72059955bd1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" input
+			(at 182.88 182.88 180)
+			(uuid "71044a20-fd8b-4384-be12-133e5baa0359")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
