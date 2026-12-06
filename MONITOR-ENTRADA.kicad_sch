@@ -3236,7 +3236,7 @@
 				)
 			)
 		)
-		(property "Value" "GND-LOG"
+		(property "Value" "GND"
 			(at 44.45 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3470,7 +3470,7 @@
 				)
 			)
 		)
-		(property "Value" "VCC-LOG"
+		(property "Value" "VCC"
 			(at 44.45 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
