@@ -351,6 +351,17 @@
 		)
 		(uuid "ce03a0a4-5a6a-4cc7-a6dc-1320b662a29e")
 	)
+	(hierarchical_label "GND"
+		(shape input)
+		(at 182.88 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "090b0012-aac7-401f-8f36-cd6b31702e7a")
+	)
 	(hierarchical_label "TWI"
 		(shape input)
 		(at 101.6 194.31 0)
@@ -402,6 +413,17 @@
 			(justify left)
 		)
 		(uuid "55968689-3809-422b-9b92-37db51b17e4c")
+	)
+	(hierarchical_label "VCC"
+		(shape input)
+		(at 182.88 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "705a70d8-26d4-4661-8457-9f94f9eb88d5")
 	)
 	(hierarchical_label "TWI"
 		(shape input)
