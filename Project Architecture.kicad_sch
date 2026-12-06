@@ -575,6 +575,19 @@
 		)
 		(uuid "1b511d6c-67b4-4939-b53f-60d3fe393a06")
 	)
+	(hierarchical_label "ANALOG"
+		(shape input)
+		(at 238.76 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "1ba4629d-fef4-44b1-8f39-79542d0f26f7")
+	)
 	(hierarchical_label "TWI"
 		(shape bidirectional)
 		(at 101.6 194.31 0)
@@ -730,6 +743,19 @@
 			(justify right)
 		)
 		(uuid "a3d27003-f6f2-424d-b5ad-1f6843589a9f")
+	)
+	(hierarchical_label "ANALOG"
+		(shape input)
+		(at 262.89 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a98c0837-adc7-460c-87b3-45db9b0ad5a2")
 	)
 	(hierarchical_label "9V"
 		(shape input)
