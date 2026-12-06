@@ -2454,7 +2454,7 @@
 		(uuid "fdf05180-0666-4061-af89-75a0c8c1136e")
 	)
 	(hierarchical_label "GND"
-		(shape output)
+		(shape passive)
 		(at 130.81 95.25 0)
 		(effects
 			(font

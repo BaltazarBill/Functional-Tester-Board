@@ -1935,7 +1935,7 @@
 				(justify left top)
 			)
 		)
-		(pin "GND" output
+		(pin "GND" passive
 			(at 74.93 186.69 0)
 			(uuid "74f9a93c-0edc-40de-93b3-cd04fff680b2")
 			(effects
