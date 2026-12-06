@@ -1547,6 +1547,46 @@
 				(justify left top)
 			)
 		)
+		(pin "VCC" input
+			(at 101.6 182.88 180)
+			(uuid "dde2be23-5b2e-4648-99bb-1d430e1a0f56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VIN1}" bidirectional
+			(at 143.51 143.51 90)
+			(uuid "039007a5-2d53-4378-9ace-68ff6956a4a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" passive
+			(at 101.6 186.69 180)
+			(uuid "8f9cf13d-b196-4564-beb5-04dccae37c7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{TWI}" bidirectional
+			(at 101.6 194.31 180)
+			(uuid "007b2583-1f52-44c4-9028-5f4c7db63f88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
