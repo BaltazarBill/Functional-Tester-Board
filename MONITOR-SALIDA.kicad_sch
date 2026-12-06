@@ -2189,6 +2189,30 @@
 			)
 		)
 	)
+	(global_label "GND-LOG"
+		(shape input)
+		(at 30.48 48.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5dd18fb9-1ad4-4c10-99bc-f829b1f47273")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 18.4233 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "VOUT2+"
 		(shape bidirectional)
 		(at 260.35 97.79 0)
@@ -2237,6 +2261,30 @@
 			)
 		)
 	)
+	(global_label "VCC-LOG"
+		(shape input)
+		(at 30.48 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d7378f71-6245-4644-85e3-e54be20d3dac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 18.6652 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "VOUT2-"
 		(shape bidirectional)
 		(at 260.35 120.65 0)
@@ -2273,28 +2321,6 @@
 			(justify left)
 		)
 		(uuid "489c231c-503b-4a4d-853b-175c240f9309")
-	)
-	(hierarchical_label "GND-LOG"
-		(shape input)
-		(at 30.48 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "494f750d-5cb9-4658-975f-62e74682d271")
-	)
-	(hierarchical_label "VCC-LOG"
-		(shape input)
-		(at 30.48 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7117cc53-2f92-4bd0-a329-df07474bc5d1")
 	)
 	(hierarchical_label "V-UUT-SW"
 		(shape input)
