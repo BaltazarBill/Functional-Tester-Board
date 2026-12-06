@@ -1868,7 +1868,7 @@
 				(justify left)
 			)
 		)
-		(pin "GND" input
+		(pin "GND" passive
 			(at 345.44 186.69 180)
 			(uuid "723bb5c9-41c5-4be6-bbfc-588fd804aef5")
 			(effects

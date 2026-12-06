@@ -2240,7 +2240,7 @@
 		(uuid "c23253b7-42af-4f31-bfae-fc469600d25b")
 	)
 	(hierarchical_label "GND"
-		(shape input)
+		(shape passive)
 		(at 30.48 48.26 180)
 		(effects
 			(font
