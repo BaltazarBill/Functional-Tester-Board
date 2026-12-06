@@ -1680,6 +1680,46 @@
 				(justify left top)
 			)
 		)
+		(pin "9V" input
+			(at 262.89 152.4 180)
+			(uuid "2db2b892-5615-4b45-969d-3a7e53b91e52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 262.89 156.21 180)
+			(uuid "25a69185-d28c-4144-ac50-13d4e0e66437")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ANALOG" input
+			(at 262.89 187.96 180)
+			(uuid "0676e07d-5add-4058-a917-2af2e9404bf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VOUT2}" bidirectional
+			(at 306.07 143.51 90)
+			(uuid "10b83d32-0091-4542-a977-0263743d68d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
