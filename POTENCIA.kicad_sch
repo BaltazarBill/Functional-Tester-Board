@@ -5,4 +5,30 @@
 	(uuid "e355d501-9b0b-4984-98fb-84498ae9828a")
 	(paper "A4")
 	(lib_symbols)
+	(hierarchical_label "VCC"
+		(shape input)
+		(at 97.79 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "1e4dfdcd-0ccc-403f-9607-43fe3f2b75ba")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 97.79 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "6a2990f9-106e-4317-9a97-61812bdb7a31")
+	)
 )
