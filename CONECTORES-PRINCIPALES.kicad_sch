@@ -1112,7 +1112,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 72.39) (xy 110.49 72.39)
+			(xy 99.06 90.17) (xy 110.49 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1182,7 +1182,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 68.58) (xy 110.49 68.58)
+			(xy 99.06 86.36) (xy 110.49 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1461,7 +1461,7 @@
 		(uuid "20213c61-67d8-4c77-9b3b-dbccd65ab557")
 	)
 	(label "GND-LOG"
-		(at 110.49 72.39 180)
+		(at 110.49 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1621,7 +1621,7 @@
 		(uuid "d90f056e-d5ff-4ee7-a474-ff2658ecf2cf")
 	)
 	(label "VCC-LOG"
-		(at 110.49 68.58 180)
+		(at 110.49 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1672,7 +1672,7 @@
 	)
 	(global_label "VCC-LOG"
 		(shape input)
-		(at 99.06 68.58 180)
+		(at 99.06 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1682,7 +1682,7 @@
 		)
 		(uuid "310118e8-ef68-4267-8a3c-b99205885e8c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.2452 68.58 0)
+			(at 87.2452 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1696,7 +1696,7 @@
 	)
 	(global_label "GND-LOG"
 		(shape input)
-		(at 99.06 72.39 180)
+		(at 99.06 90.17 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1706,7 +1706,7 @@
 		)
 		(uuid "79c25ccd-f254-4352-9f0e-44d5e218bc24")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.0033 72.39 0)
+			(at 87.0033 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +1792,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:nSMD075-16V")
-		(at 120.65 68.58 0)
+		(at 120.65 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1803,7 +1803,7 @@
 		(fields_autoplaced yes)
 		(uuid "59a31f93-5f7b-45ed-bacb-3309aaea3cee")
 		(property "Reference" "F1"
-			(at 120.65 63.5 0)
+			(at 120.65 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1813,7 +1813,7 @@
 			)
 		)
 		(property "Value" "JK-nSMD075/16V"
-			(at 120.65 66.04 0)
+			(at 120.65 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1823,7 +1823,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:nSMD075-16V"
-			(at 120.65 71.882 0)
+			(at 120.65 89.662 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1834,7 +1834,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2830243.pdf"
-			(at 120.65 78.74 0)
+			(at 120.65 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1845,7 +1845,7 @@
 			)
 		)
 		(property "Description" "-40℃~+85℃ 0.85mm 1.5A 1.8mm 100A 16V 200ms 3.5mm 500mΩ 750mA 90mΩ 1206 Resettable Fuses ROHS"
-			(at 120.65 74.676 0)
+			(at 120.65 92.456 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1856,7 +1856,7 @@
 			)
 		)
 		(property "LCSC #" "C2830243"
-			(at 120.65 77.47 0)
+			(at 120.65 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1867,7 +1867,7 @@
 			)
 		)
 		(property "MPN" "JK-nSMD075/16V"
-			(at 120.65 73.406 0)
+			(at 120.65 91.186 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1878,7 +1878,7 @@
 			)
 		)
 		(property "Fabricante" "Jinrui"
-			(at 120.65 75.946 0)
+			(at 120.65 93.726 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
