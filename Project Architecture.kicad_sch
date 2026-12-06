@@ -106,7 +106,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 160.02) (xy 304.8 160.02)
+			(xy 278.13 156.21) (xy 304.8 156.21)
 		)
 		(stroke
 			(width 0)
@@ -231,7 +231,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 278.13 160.02 180)
+		(at 278.13 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -283,7 +283,7 @@
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
-		(at 304.8 160.02 0)
+		(at 304.8 156.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
