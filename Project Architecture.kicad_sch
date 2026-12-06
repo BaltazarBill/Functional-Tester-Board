@@ -164,19 +164,6 @@
 		)
 		(uuid "ce03a0a4-5a6a-4cc7-a6dc-1320b662a29e")
 	)
-	(hierarchical_label "GND-UUT"
-		(shape input)
-		(at 278.13 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "0debe75a-ee18-4fce-8910-cdf11e11a3cd")
-	)
 	(hierarchical_label "TWI"
 		(shape input)
 		(at 140.97 167.64 0)
@@ -241,19 +228,6 @@
 			(justify left)
 		)
 		(uuid "55968689-3809-422b-9b92-37db51b17e4c")
-	)
-	(hierarchical_label "V-UUT-SW"
-		(shape input)
-		(at 278.13 156.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "65f05982-8cc7-4b24-89ec-6f3f5033ae80")
 	)
 	(hierarchical_label "GND-LOG"
 		(shape input)
