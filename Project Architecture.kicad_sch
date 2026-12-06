@@ -737,32 +737,6 @@
 		)
 		(uuid "705a70d8-26d4-4661-8457-9f94f9eb88d5")
 	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 182.88 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "71b2c599-9cd9-4bbb-8c80-02edcf25ae95")
-	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 182.88 156.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "72f82207-c1a3-4f72-ae50-cdc819e9a44d")
-	)
 	(hierarchical_label "GND"
 		(shape passive)
 		(at 262.89 156.21 0)
@@ -775,19 +749,6 @@
 			(justify left)
 		)
 		(uuid "77c0ff47-9072-441c-99c1-65ac403cb7f9")
-	)
-	(hierarchical_label "9V"
-		(shape input)
-		(at 238.76 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "8f560823-7969-4a1c-bfd8-3427f3c0d7c6")
 	)
 	(hierarchical_label "ANALOG"
 		(shape input)
