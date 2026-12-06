@@ -2165,16 +2165,6 @@
 		)
 		(uuid "cbbd34cb-7d97-4b4a-a04a-94784c98b31e")
 	)
-	(label "VIN1+"
-		(at 257.81 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f2e09d3a-c5e5-45ac-b7cc-40d5c6b8cc41")
-	)
 	(label "SCL"
 		(at 162.56 101.6 0)
 		(effects
@@ -2206,6 +2196,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "VIN1+"
+		(shape bidirectional)
+		(at 257.81 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50eb6756-84b8-433b-8bdb-954b8a6918a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 267.7123 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
