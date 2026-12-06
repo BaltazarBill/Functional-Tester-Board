@@ -2161,6 +2161,16 @@
 		)
 		(uuid "f732a5fc-4c0f-43e1-befb-666769b21777")
 	)
+	(wire
+		(pts
+			(xy 129.54 91.44) (xy 119.38 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8e1e617-b02c-4cf7-a990-56ada90d94f5")
+	)
 	(label "V-UUT-SW"
 		(at 191.77 53.34 0)
 		(effects
@@ -2413,7 +2423,7 @@
 	)
 	(global_label "VCC"
 		(shape input)
-		(at 119.38 91.44 0)
+		(at 129.54 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2423,7 +2433,7 @@
 		)
 		(uuid "29c81718-0641-4547-8e02-fdf0015cc9cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.9938 91.44 0)
+			(at 136.1538 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
