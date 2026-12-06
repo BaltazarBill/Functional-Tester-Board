@@ -1893,11 +1893,13 @@
 			)
 		)
 		(pin "{VOUT2}" bidirectional
-			(at 384.0197 143.51 90)
+			(at 388.62 143.51 90)
 			(uuid "9b610b82-fff0-4e34-abbc-5af2ff024c19")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
 				)
 				(justify right)
 			)
