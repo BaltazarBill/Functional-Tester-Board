@@ -1820,6 +1820,46 @@
 				(justify left top)
 			)
 		)
+		(pin "V-UUT-SW" input
+			(at 262.89 72.39 180)
+			(uuid "44c75a53-a71a-4b49-b943-c6cc86ebc494")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND-UUT" passive
+			(at 262.89 76.2 180)
+			(uuid "036ae5a6-0013-4e10-8081-e242bfa6be8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VIN1}" bidirectional
+			(at 262.89 101.6 180)
+			(uuid "9d96dd44-a832-490f-93f2-e016f966a96e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{VOUT2}" bidirectional
+			(at 306.07 115.57 270)
+			(uuid "68e82f62-840a-4752-9ca5-dbea0c127fbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
