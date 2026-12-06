@@ -765,6 +765,224 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TesterBoard_SchemSymLib:A1002WV-S-4P"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -4.318 11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "A1002WV-S-4P"
+				(at 0 -11.938 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TestBoard_FootPrintLib:A1002WV-S-4P"
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C239513.pdf"
+				(at 0 -13.716 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CONN HEADER SMD 4POS 1mm"
+				(at 0 -15.748 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC #" "C239513"
+				(at 0 -20.066 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "A1002WV-S-4P"
+				(at 0 -22.098 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Fabricante" "CJTCONN(Changjiang Connectors)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "A1002WV-S-4P_0_1"
+				(rectangle
+					(start -4.953 10.1917)
+					(end 4.953 -10.1917)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type color)
+						(color 255 255 194 1)
+					)
+				)
+			)
+			(symbol "A1002WV-S-4P_1_1"
+				(pin input line
+					(at -7.62 7.62 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -7.62 0)
+					(length 2.54)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TesterBoard_SchemSymLib:SMD34PL-TP"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1245,7 +1463,7 @@
 	)
 	(text "Comunicaciones"
 		(exclude_from_sim no)
-		(at 181.61 132.842 0)
+		(at 181.61 112.522 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1281,43 +1499,43 @@
 		(uuid "0818f98c-6f19-408a-abea-db8280126e74")
 	)
 	(no_connect
-		(at 172.72 118.11)
+		(at 172.72 97.79)
 		(uuid "10f607a6-9d54-45d3-8fba-b150af5c6e3a")
 	)
 	(no_connect
-		(at 190.5 123.19)
+		(at 190.5 102.87)
 		(uuid "1712df72-e135-4e35-9ae7-c5b4e05689c9")
 	)
 	(no_connect
-		(at 172.72 123.19)
+		(at 172.72 102.87)
 		(uuid "2020feae-66cf-44be-bd12-b2fe28dfde6f")
 	)
 	(no_connect
-		(at 190.5 115.57)
+		(at 190.5 95.25)
 		(uuid "27f6a8b3-d7a7-490f-9f9e-c0680b85bb33")
 	)
 	(no_connect
-		(at 190.5 118.11)
+		(at 190.5 97.79)
 		(uuid "2b744fce-b14e-473e-858d-c93bb960cbf6")
 	)
 	(no_connect
-		(at 172.72 120.65)
+		(at 172.72 100.33)
 		(uuid "40fe3dba-ada2-4ccf-b6b7-4c674ca4660a")
 	)
 	(no_connect
-		(at 172.72 128.27)
+		(at 172.72 107.95)
 		(uuid "6eef4c45-e959-4e34-9b22-9e19bd45be8a")
 	)
 	(no_connect
-		(at 190.5 120.65)
+		(at 190.5 100.33)
 		(uuid "764d905d-f01e-4bea-8e09-80cd5ecefdb6")
 	)
 	(no_connect
-		(at 172.72 115.57)
+		(at 172.72 95.25)
 		(uuid "b8d08b4f-4d45-475f-9053-c1bdf00acab2")
 	)
 	(no_connect
-		(at 190.5 128.27)
+		(at 190.5 107.95)
 		(uuid "c4a01dac-268f-41c9-8133-e39d29895cd0")
 	)
 	(bus_entry
@@ -1390,7 +1608,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 118.11) (xy 173.99 118.11)
+			(xy 172.72 97.79) (xy 173.99 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1440,7 +1658,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 115.57) (xy 173.99 115.57)
+			(xy 172.72 95.25) (xy 173.99 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1490,7 +1708,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 123.19) (xy 190.5 123.19)
+			(xy 189.23 102.87) (xy 190.5 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1510,7 +1728,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 118.11) (xy 190.5 118.11)
+			(xy 189.23 97.79) (xy 190.5 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1520,7 +1738,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 113.03) (xy 173.99 113.03)
+			(xy 162.56 92.71) (xy 173.99 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1550,7 +1768,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 115.57) (xy 190.5 115.57)
+			(xy 189.23 95.25) (xy 190.5 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1560,7 +1778,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 128.27) (xy 173.99 128.27)
+			(xy 172.72 107.95) (xy 173.99 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1590,7 +1808,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 110.49) (xy 200.66 110.49)
+			(xy 189.23 90.17) (xy 200.66 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1600,7 +1818,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 125.73) (xy 173.99 125.73)
+			(xy 162.56 105.41) (xy 173.99 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1610,7 +1828,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 113.03) (xy 200.66 113.03)
+			(xy 189.23 92.71) (xy 200.66 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1630,7 +1848,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 120.65) (xy 173.99 120.65)
+			(xy 172.72 100.33) (xy 173.99 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1670,7 +1888,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 123.19) (xy 173.99 123.19)
+			(xy 172.72 102.87) (xy 173.99 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1680,7 +1898,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 128.27) (xy 190.5 128.27)
+			(xy 189.23 107.95) (xy 190.5 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1690,7 +1908,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 110.49) (xy 173.99 110.49)
+			(xy 162.56 90.17) (xy 173.99 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1700,7 +1918,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 120.65) (xy 190.5 120.65)
+			(xy 189.23 100.33) (xy 190.5 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1710,7 +1928,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 125.73) (xy 200.66 125.73)
+			(xy 189.23 105.41) (xy 200.66 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1799,7 +2017,7 @@
 		(uuid "2b365f43-d366-4230-815a-079eb856060f")
 	)
 	(label "GND-LOG"
-		(at 162.56 125.73 0)
+		(at 162.56 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1869,7 +2087,7 @@
 		(uuid "8ff9e0e7-4394-4a2b-bccd-ab6f16d411b0")
 	)
 	(label "SCL"
-		(at 200.66 110.49 180)
+		(at 200.66 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1889,7 +2107,7 @@
 		(uuid "b98aedb5-54a5-4a05-b8dc-800a913f575c")
 	)
 	(label "GND-LOG"
-		(at 200.66 113.03 180)
+		(at 200.66 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1929,7 +2147,7 @@
 		(uuid "d1483aeb-c4fa-467f-b48d-0a3eddd2d1bd")
 	)
 	(label "GND-LOG"
-		(at 200.66 125.73 180)
+		(at 200.66 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1949,7 +2167,7 @@
 		(uuid "d9b6e1b9-828c-4548-b387-ef3512f8669b")
 	)
 	(label "GND-LOG"
-		(at 162.56 113.03 0)
+		(at 162.56 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1969,7 +2187,7 @@
 		(uuid "efaf1f21-9a06-42d7-8e4b-9be875459658")
 	)
 	(label "SDA"
-		(at 162.56 110.49 0)
+		(at 162.56 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2129,6 +2347,133 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TesterBoard_SchemSymLib:A1002WV-S-4P")
+		(at 181.61 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a8f38bb-ceb4-44d4-8101-83743822f7e9")
+		(property "Reference" "J3"
+			(at 187.96 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "A1002WV-S-4P"
+			(at 187.96 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:A1002WV-S-4P"
+			(at 181.61 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C239513.pdf"
+			(at 181.61 144.526 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CONN HEADER SMD 4POS 1mm"
+			(at 181.61 146.558 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C239513"
+			(at 181.61 150.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "A1002WV-S-4P"
+			(at 181.61 152.908 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "CJTCONN(Changjiang Connectors)"
+			(at 181.61 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0f44a97-ca65-4160-af20-82057f0ba0d6")
+		)
+		(pin "5"
+			(uuid "08a9928a-1202-4274-ba92-9cb9a7b6ed13")
+		)
+		(pin "2"
+			(uuid "0329997a-ff6c-4a39-bc30-4cf0e559eea2")
+		)
+		(pin "4"
+			(uuid "43847bc7-6b1a-471d-a1fc-b2199216c647")
+		)
+		(pin "3"
+			(uuid "277cd728-22e8-48b3-9ea5-6ea979013651")
+		)
+		(pin "6"
+			(uuid "90d13995-cc3c-4e3c-b705-4af554eed5ca")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "J3")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -2360,7 +2705,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10129381-916001BLF")
-		(at 181.61 119.38 0)
+		(at 181.61 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2371,7 +2716,7 @@
 		(fields_autoplaced yes)
 		(uuid "90c9aafd-037f-4df5-aa61-f494decf7be9")
 		(property "Reference" "J2"
-			(at 181.61 102.87 0)
+			(at 181.61 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2381,7 +2726,7 @@
 			)
 		)
 		(property "Value" "10129381-916001BLF"
-			(at 181.61 105.41 0)
+			(at 181.61 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2391,7 +2736,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:10129381-916001BLF"
-			(at 181.61 143.764 0)
+			(at 181.61 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2402,7 +2747,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C3331785.pdf"
-			(at 181.61 136.144 0)
+			(at 181.61 115.824 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2413,7 +2758,7 @@
 			)
 		)
 		(property "Description" "Pin Header 16 Position 2.54mm Pitch Dual Row Through Hole -55℃~+105℃"
-			(at 181.61 134.112 0)
+			(at 181.61 113.792 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2424,7 +2769,7 @@
 			)
 		)
 		(property "LCSC #" "C3331785"
-			(at 181.61 139.954 0)
+			(at 181.61 119.634 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,7 +2780,7 @@
 			)
 		)
 		(property "MPN" "10129381-916001BLF"
-			(at 181.61 138.176 0)
+			(at 181.61 117.856 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2446,7 +2791,7 @@
 			)
 		)
 		(property "Fabricante" "Amphenol"
-			(at 181.61 141.732 0)
+			(at 181.61 121.412 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
