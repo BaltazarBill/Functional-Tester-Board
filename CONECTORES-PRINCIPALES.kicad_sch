@@ -2163,7 +2163,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 91.44) (xy 119.38 91.44)
+			(xy 120.65 91.44) (xy 119.38 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2423,7 +2423,7 @@
 	)
 	(global_label "VCC"
 		(shape input)
-		(at 129.54 91.44 0)
+		(at 120.65 91.44 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2433,7 +2433,7 @@
 		)
 		(uuid "29c81718-0641-4547-8e02-fdf0015cc9cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.1538 91.44 0)
+			(at 127.2638 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
