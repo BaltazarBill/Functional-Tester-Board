@@ -1460,10 +1460,10 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1.5 1.5)
 				(color 0 0 0 1)
 			)
-			(justify left top)
+			(justify left)
 		)
 		(uuid "14407e09-ee6c-4b22-86d1-36d73a33e664")
 	)
@@ -1483,10 +1483,10 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1.5 1.5)
 				(color 0 0 0 1)
 			)
-			(justify left top)
+			(justify left)
 		)
 		(uuid "1499d9a9-9f29-4929-8df7-74d84823ddfb")
 	)
@@ -1506,12 +1506,11 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1.5 1.5)
 				(thickness 0.4)
-				(bold yes)
-				(color 255 0 0 1)
+				(color 0 0 0 1)
 			)
-			(justify left top)
+			(justify left)
 		)
 		(uuid "1c311692-d683-4cdf-ac31-77bcdd4c4b39")
 	)
@@ -1531,12 +1530,11 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1.5 1.5)
 				(thickness 0.4)
-				(bold yes)
-				(color 0 0 255 1)
+				(color 0 0 0 1)
 			)
-			(justify left top)
+			(justify left)
 		)
 		(uuid "2efa106d-749e-4c2c-a05c-8429f99997c2")
 	)
@@ -1576,10 +1574,10 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 2 2)
+				(size 1.5 1.5)
 				(color 0 0 0 1)
 			)
-			(justify left top)
+			(justify left)
 		)
 		(uuid "5018a9e1-9f76-429f-8094-85eee2236cda")
 	)

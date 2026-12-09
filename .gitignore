@@ -16,3 +16,5 @@ kibot_*.kicad_prl
 kibot_*.kicad_pro
 
 /.history/
+
+*.kicad_prl

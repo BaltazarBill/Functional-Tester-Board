@@ -765,6 +765,133 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "TesterBoard_SchemSymLib:5006"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TestBoard_FootPrintLib:5006"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/es/product-detail/C2906764.html?s_z=n_q_test%2520points"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "(THM) THRU HOLE MOUNT TEST POINTS - COLOR KEYED"
+				(at 0 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC #" "C2906764"
+				(at 0 -7.366 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "5006"
+				(at 0 -9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Fabricante" "Keystone"
+				(at 0 -5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "5006_0_1"
+				(circle
+					(center 1.016 0)
+					(radius 0.9158)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "5006_1_1"
+				(pin input line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TesterBoard_SchemSymLib:A1002WV-S-4P"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -978,6 +1105,149 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TesterBoard_SchemSymLib:SC1148"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at -26.162 25.146 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SC1148"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TestBoard_FootPrintLib:SC1148"
+				(at 0 -23.622 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://pip-assets.raspberrypi.com/categories/993-raspberry-pi-active-cooler/documents/RP-008188-DS-2-raspberry-pi-active-cooler-product-brief.pdf"
+				(at 0 -19.812 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "HEATSINK ALUMINUM"
+				(at 0 -27.686 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC #" "-"
+				(at 0 -28.956 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SC1148"
+				(at 0 -25.654 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Fabricante" "Raspberry Pi"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SC1148_0_1"
+				(rectangle
+					(start -26.67 23.622)
+					(end -8.67 -16.378)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type cross_hatch)
+						(color 0 0 0 0)
+					)
+				)
+				(rectangle
+					(start -26.67 23.622)
+					(end 30.33 -16.378)
+					(radius 3)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -8.636 23.622)
+					(end 21.364 -6.378)
+					(radius 3)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 6.35 8.382)
+					(radius 10)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -1620,6 +1890,29 @@
 		)
 		(uuid "ef226106-362c-4e74-a30b-523240fc6b64")
 	)
+	(text_box "DESIGN NOTE:\nExample text for cautionary design notes."
+		(exclude_from_sim no)
+		(at 95.25 215.9 0)
+		(size 30.48 20.32)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 250 236 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "4f474244-5b6b-49f1-a2ec-1757ee5592b7")
+	)
 	(text_box "[${#}] ${SHEETNAME}"
 		(exclude_from_sim no)
 		(at 83.82 7.8376 0)
@@ -1643,14 +1936,120 @@
 		)
 		(uuid "5ca680d9-32ad-4fd7-a275-0d599b983e27")
 	)
+	(text_box "DESIGN NOTE:\nExample text for critical design notes."
+		(exclude_from_sim no)
+		(at 130.175 215.9 0)
+		(size 30.48 20.32)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.4)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "913d8947-f922-4a7e-bf34-2b8e2f82a3a3")
+	)
+	(text_box "LAYOUT NOTE:\nExample text for critical layout guidelines."
+		(exclude_from_sim no)
+		(at 165.1 215.9 0)
+		(size 30.48 20.32)
+		(margins 2.25 2.25 2.25 2.25)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(thickness 0.4)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9727b45f-9519-4d3b-be5a-63c55a4e7007")
+	)
+	(text_box "DESIGN NOTE:\nExample text for debug notes."
+		(exclude_from_sim no)
+		(at 60.325 215.9 0)
+		(size 30.48 20.32)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "ece85e3f-c38d-46a6-913e-f4fbabc07c0b")
+	)
+	(text_box "DESIGN NOTE:\nExample text for informational design notes."
+		(exclude_from_sim no)
+		(at 25.4 215.9 0)
+		(size 30.48 20.32)
+		(margins 2 2 2 2)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5 1.5)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "f9f7513b-6ebe-4a0d-a2ff-c81792ec5c5a")
+	)
 	(junction
-		(at 127 91.44)
+		(at 198.12 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "177c25b5-0e81-4a67-bcc2-dba8c4df02fe")
+	)
+	(junction
+		(at 115.57 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ed90658-c411-44bb-9c18-559fbfc380c4")
 	)
 	(junction
-		(at 127 95.25)
+		(at 198.12 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0083a25-e371-448c-a22f-840751976a85")
+	)
+	(junction
+		(at 115.57 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e47155a9-c736-4d4a-8d30-0d2e49380e35")
@@ -1805,7 +2204,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 95.25) (xy 130.81 95.25)
+			(xy 66.04 93.98) (xy 119.38 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1825,7 +2224,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 88.9) (xy 127 91.44)
+			(xy 115.57 87.63) (xy 115.57 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1835,7 +2234,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 125.73) (xy 194.31 125.73)
+			(xy 203.2 125.73) (xy 198.12 125.73)
 		)
 		(stroke
 			(width 0)
@@ -1895,7 +2294,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 91.44) (xy 92.71 91.44)
+			(xy 66.04 90.17) (xy 81.28 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1932,6 +2331,16 @@
 			(type default)
 		)
 		(uuid "6e921d79-d6f5-46fa-8aef-20554413e3fb")
+	)
+	(wire
+		(pts
+			(xy 198.12 125.73) (xy 194.31 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81f3199b-9e08-4b1b-be70-d19a6fa10fb8")
 	)
 	(wire
 		(pts
@@ -2005,7 +2414,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 97.79) (xy 127 95.25)
+			(xy 115.57 96.52) (xy 115.57 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2055,7 +2464,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 91.44) (xy 119.38 91.44)
+			(xy 115.57 90.17) (xy 107.95 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2085,7 +2494,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 120.65) (xy 194.31 120.65)
+			(xy 203.2 120.65) (xy 198.12 120.65)
 		)
 		(stroke
 			(width 0)
@@ -2105,7 +2514,17 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 91.44) (xy 109.22 91.44)
+			(xy 198.12 120.65) (xy 194.31 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1d9c1d9-aa7c-4b3f-945d-a176bf6f6632")
+	)
+	(wire
+		(pts
+			(xy 93.98 90.17) (xy 97.79 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2195,7 +2614,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 91.44) (xy 127 91.44)
+			(xy 119.38 90.17) (xy 115.57 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2244,7 +2663,7 @@
 		(uuid "20213c61-67d8-4c77-9b3b-dbccd65ab557")
 	)
 	(label "GND-LOG"
-		(at 88.9 95.25 180)
+		(at 77.47 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2404,7 +2823,7 @@
 		(uuid "d90f056e-d5ff-4ee7-a474-ff2658ecf2cf")
 	)
 	(label "VCC-LOG"
-		(at 88.9 91.44 180)
+		(at 77.47 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2455,7 +2874,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape passive)
-		(at 130.81 95.25 0)
+		(at 119.38 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2507,7 +2926,7 @@
 	)
 	(hierarchical_label "VCC"
 		(shape output)
-		(at 130.81 91.44 0)
+		(at 119.38 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2520,7 +2939,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 127 88.9 0)
+		(at 115.57 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2531,7 +2950,7 @@
 		(fields_autoplaced yes)
 		(uuid "02fd7eda-2b2b-4ce8-a928-8451bf9122a4")
 		(property "Reference" "#PWR045"
-			(at 127 92.71 0)
+			(at 115.57 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,7 +2961,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 127 83.82 0)
+			(at 115.57 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2552,7 +2971,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 88.9 0)
+			(at 115.57 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 88.9 0)
+			(at 115.57 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2574,7 +2993,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 127 88.9 0)
+			(at 115.57 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,6 +3143,116 @@
 		)
 	)
 	(symbol
+		(lib_id "TesterBoard_SchemSymLib:5006")
+		(at 198.12 128.27 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b4de786-fcda-462e-ad2a-57fb43679098")
+		(property "Reference" "TP14"
+			(at 195.58 131.572 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 198.12 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:5006"
+			(at 198.12 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/es/product-detail/C2906764.html?s_z=n_q_test%2520points"
+			(at 194.31 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "(THM) THRU HOLE MOUNT TEST POINTS - COLOR KEYED"
+			(at 196.088 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C2906764"
+			(at 190.754 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5006"
+			(at 188.976 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Keystone"
+			(at 192.532 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22c08898-4a32-4156-b886-d5885a921d05")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 194.31 118.11 0)
 		(unit 1)
@@ -2802,8 +3331,230 @@
 		)
 	)
 	(symbol
+		(lib_id "TesterBoard_SchemSymLib:5006")
+		(at 91.44 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "261bed48-f5bf-4e38-b824-9d814f0160bc")
+		(property "Reference" "TP12"
+			(at 95.25 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 91.44 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:5006"
+			(at 91.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/es/product-detail/C2906764.html?s_z=n_q_test%2520points"
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "(THM) THRU HOLE MOUNT TEST POINTS - COLOR KEYED"
+			(at 91.44 68.072 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C2906764"
+			(at 91.44 73.406 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5006"
+			(at 91.44 75.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Keystone"
+			(at 91.44 71.628 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85cfaa66-0387-426a-8e89-5c27c8c93422")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TesterBoard_SchemSymLib:5006")
+		(at 91.44 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a6d8dae-570e-4665-a129-78ecde69bd92")
+		(property "Reference" "TP11"
+			(at 95.25 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 91.44 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:5006"
+			(at 91.44 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/es/product-detail/C2906764.html?s_z=n_q_test%2520points"
+			(at 91.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "(THM) THRU HOLE MOUNT TEST POINTS - COLOR KEYED"
+			(at 91.44 64.262 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C2906764"
+			(at 91.44 69.596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5006"
+			(at 91.44 71.374 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Keystone"
+			(at 91.44 67.818 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e91b0c8-511d-44ab-a5de-9bef4e65c61c")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "TesterBoard_SchemSymLib:SMD34PL-TP")
-		(at 115.57 91.44 180)
+		(at 104.14 90.17 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2814,7 +3565,7 @@
 		(fields_autoplaced yes)
 		(uuid "43cfee3c-dac2-4cf5-beb2-1e2783c2b2cd")
 		(property "Reference" "D1"
-			(at 114.3 83.82 0)
+			(at 102.87 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2824,7 +3575,7 @@
 			)
 		)
 		(property "Value" "SMD32PL-TP"
-			(at 114.3 86.36 0)
+			(at 102.87 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2834,7 +3585,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:SMD34PL-TP"
-			(at 115.57 79.248 0)
+			(at 104.14 77.978 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,7 +3596,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C725481.pdf"
-			(at 115.57 82.296 0)
+			(at 104.14 81.026 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2856,7 +3607,7 @@
 			)
 		)
 		(property "Description" "DIODE SCHOTTKY 40V SOD-123FL"
-			(at 115.57 80.772 0)
+			(at 104.14 79.502 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,7 +3618,7 @@
 			)
 		)
 		(property "LCSC #" "C725481"
-			(at 115.57 83.566 0)
+			(at 104.14 82.296 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2878,7 +3629,7 @@
 			)
 		)
 		(property "MPN" "SMD34PL-TP"
-			(at 115.57 85.09 0)
+			(at 104.14 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2889,7 +3640,7 @@
 			)
 		)
 		(property "Fabricante" "MCC"
-			(at 115.57 86.614 0)
+			(at 104.14 85.344 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2916,7 +3667,7 @@
 	)
 	(symbol
 		(lib_id "TesterBoard_SchemSymLib:nSMD075-16V")
-		(at 99.06 91.44 0)
+		(at 87.63 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2927,7 +3678,7 @@
 		(fields_autoplaced yes)
 		(uuid "59a31f93-5f7b-45ed-bacb-3309aaea3cee")
 		(property "Reference" "F1"
-			(at 99.06 86.36 0)
+			(at 87.63 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2937,7 +3688,7 @@
 			)
 		)
 		(property "Value" "JK-nSMD075/16V"
-			(at 99.06 88.9 0)
+			(at 87.63 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2947,7 +3698,7 @@
 			)
 		)
 		(property "Footprint" "TestBoard_FootPrintLib:nSMD075-16V"
-			(at 99.06 94.742 0)
+			(at 87.63 93.472 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2958,7 +3709,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C2830243.pdf"
-			(at 99.06 101.6 0)
+			(at 87.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,7 +3720,7 @@
 			)
 		)
 		(property "Description" "-40℃~+85℃ 0.85mm 1.5A 1.8mm 100A 16V 200ms 3.5mm 500mΩ 750mA 90mΩ 1206 Resettable Fuses ROHS"
-			(at 99.06 97.536 0)
+			(at 87.63 96.266 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,7 +3731,7 @@
 			)
 		)
 		(property "LCSC #" "C2830243"
-			(at 99.06 100.33 0)
+			(at 87.63 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2991,7 +3742,7 @@
 			)
 		)
 		(property "MPN" "JK-nSMD075/16V"
-			(at 99.06 96.266 0)
+			(at 87.63 94.996 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3002,7 +3753,7 @@
 			)
 		)
 		(property "Fabricante" "Jinrui"
-			(at 99.06 98.806 0)
+			(at 87.63 97.536 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3261,8 +4012,227 @@
 		)
 	)
 	(symbol
+		(lib_id "TesterBoard_SchemSymLib:SC1148")
+		(at 49.53 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1774079-d9d4-42bb-8d1a-bc8da7c7a4d7")
+		(property "Reference" "H1"
+			(at 81.28 166.5579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SC1148"
+			(at 81.28 169.0979 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:SC1148"
+			(at 49.53 195.072 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pip-assets.raspberrypi.com/categories/993-raspberry-pi-active-cooler/documents/RP-008188-DS-2-raspberry-pi-active-cooler-product-brief.pdf"
+			(at 49.53 191.262 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "HEATSINK ALUMINUM"
+			(at 49.53 199.136 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "-"
+			(at 49.53 200.406 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SC1148"
+			(at 49.53 197.104 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Raspberry Pi"
+			(at 49.53 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TesterBoard_SchemSymLib:5006")
+		(at 198.12 118.11 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf177fc9-8604-4603-adb4-bf99adf58356")
+		(property "Reference" "TP13"
+			(at 195.834 115.062 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 198.12 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:5006"
+			(at 198.12 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/es/product-detail/C2906764.html?s_z=n_q_test%2520points"
+			(at 201.93 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "(THM) THRU HOLE MOUNT TEST POINTS - COLOR KEYED"
+			(at 200.152 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C2906764"
+			(at 205.486 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5006"
+			(at 207.264 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "Keystone"
+			(at 203.708 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54867edf-c44d-4087-bc94-c92e0677edff")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 127 97.79 0)
+		(at 115.57 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3273,7 +4243,7 @@
 		(fields_autoplaced yes)
 		(uuid "d383953f-9adc-4438-af88-3834ae4ca0e0")
 		(property "Reference" "#PWR023"
-			(at 127 104.14 0)
+			(at 115.57 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3284,7 +4254,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 102.87 0)
+			(at 115.57 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3294,7 +4264,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 97.79 0)
+			(at 115.57 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3305,7 +4275,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 97.79 0)
+			(at 115.57 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3316,7 +4286,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 127 97.79 0)
+			(at 115.57 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
