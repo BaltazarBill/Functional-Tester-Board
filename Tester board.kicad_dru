@@ -1,126 +1,119 @@
 (version 1)
-#PCBWay Custom DRC for Kicad 8
 
-# 6 layers, 2 oz outer and 1 oz inner. Optimized for lowest cost.
-
-# ----------------------------------- Minimum trace width and spacing --------------------
-
-# 2oz copper
-(rule "Minimum Trace Width and Spacing (outer layer)"
-(constraint track_width (min 0.2mm))
-(constraint clearance (min 0.2mm))
-(layer outer)
-(condition "A.Type == 'track'"))
-
-(rule "Minimum Trace Width and Spacing (innner layer)"
-(constraint track_width (min 0.2mm))
-(constraint clearance (min 0.2mm))
-(layer inner)
-(condition "A.Type == 'track'"))
-
-# ------------------------------------------------------------------------------------------------------
-
-# Drill/hole size - listed here to maintain order of rule application. Must not override rule set in Via hole/diameter size below.
-(rule "drill hole size (mechanical)"
-(constraint hole_size (min 0.15mm) (max 6.3mm)))
-
-# ----------------------------------- Via hole/diameter size -------------------------------------------
-
-(rule "Minimum Via Diameter and Hole Size"
-(constraint hole_size (min 0.25mm))
-(constraint via_diameter (min 0.55mm))
-(condition "A.Type == 'via'"))
+# ============================================================================
+# JLCPCB Custom DRC - KiCad 10
+# Project: Functional Tester Board
+#
+# 4-layer rigid PCB
+# FR4 - 1.6 mm
+# Outer copper: 1 oz
+# Inner copper: 0.5 oz (assumed)
+# Standard plated through-hole vias
+# Conventional routed board outline
+#
+# Conservative manufacturing rules
+# Reference:
+# https://jlcpcb.com/capabilities/pcb-capabilities/
+# ============================================================================
 
 
-# ----------------------------------- Drill/hole size --------------------------------------------------
+# ==================== MINIMUM TRACE WIDTH ====================
 
-(rule "PTH Hole Size"
-(constraint hole_size (min 0.25mm) (max 6.35mm))
-(condition "A.Type != 'Via' && A.isPlated()"))
+(rule "JLCPCB - Minimum outer trace width"
+    (layer outer)
+    (condition "A.Type == 'Track'")
+    (constraint track_width (min 0.15mm)))
 
-(rule "Minimum Non-plated Hole Size"
-(constraint hole_size (min 0.5mm))
-(condition "A.Type == 'pad' && !A.isPlated()"))
-
-(rule "Pad Size"
-(constraint hole_size (min 0.25mm))
-(constraint annular_width (min 0.15mm))
-(condition "A.Type == 'Pad' && A.isPlated()"))
-
-(rule "Minimum Castellated Hole Size"
-(constraint hole_size (min 0.6mm))
-(condition "A.Type == 'pad' && A.Fabrication_Property == 'Castellated pad'"))
-
-(rule "Min. Plated Slot Width"
-(constraint hole_size (min 0.5mm))
-(condition "(A.Hole_Size_X != A.Hole_Size_Y) && A.isPlated()"))
-
-(rule "Min. Non-Plated Slot Width"
-(constraint hole_size (min 0.8mm))
-(condition "(A.Hole_Size_X != A.Hole_Size_Y) && !A.isPlated()"))
+(rule "JLCPCB - Minimum inner trace width"
+    (layer inner)
+    (condition "A.Type == 'Track'")
+    (constraint track_width (min 0.15mm)))
 
 
-# ----------------------------------- Minimum clearance ------------------------------------------------
+# ==================== VIA DIMENSIONS =========================
 
-(rule "hole to hole clearance (different nets)"
-(constraint hole_to_hole (min 0.5mm))
-(condition "A.Net != B.Net"))
+(rule "JLCPCB - Minimum via diameter"
+    (condition "A.Type == 'Via'")
+    (constraint via_diameter (min 0.60mm)))
 
-(rule "via to track clearance"
-(constraint hole_clearance (min 0.254mm))
-(condition "A.Type == 'via' && B.Type == 'track'"))
+(rule "JLCPCB - Minimum via drill"
+    (condition "A.Type == 'Via'")
+    (constraint hole_size (min 0.30mm)))
 
-(rule "via to via clearance (same nets)"
-(constraint hole_to_hole (min 0.254mm))
-(condition "A.Type == 'via' && B.Type == A.Type && A.Net == B.Net"))
+(rule "JLCPCB - Minimum via annular ring"
+    (condition "A.Type == 'Via'")
+    (constraint annular_width (min 0.15mm)))
 
-(rule "pad to pad clearance (with hole, different nets)"
-(constraint hole_to_hole (min 0.5mm))
-(condition "A.Type == 'pad' && B.Type == A.Type && A.Net != B.Net"))
 
-(rule "pad to pad clearance (without hole, different nets)"
-(constraint clearance (min 0.2mm))
-(condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+# ==================== PLATED THROUGH HOLES ==================
 
-(rule "NPTH to Track clearance"
-(constraint hole_clearance (min 0.254mm))
-(condition "A.Pad_Type == 'NPTH, mechanical' && B.Type == 'track'"))
+(rule "JLCPCB - Minimum PTH hole size"
+    (condition "A.Type == 'Pad' && A.isPlated()")
+    (constraint hole_size (min 0.30mm)))
 
-(rule "NPTH with copper around"
-(constraint hole_clearance (min 0.20mm))
-(condition "A.Pad_Type == 'NPTH, mechanical' && B.Type != 'track'"))
+(rule "JLCPCB - Minimum PTH annular ring"
+    (condition "A.Type == 'Pad' && A.isPlated()")
+    (constraint annular_width (min 0.20mm)))
 
-(rule "PTH to Track clearance"
-(constraint hole_clearance (min 0.33mm))
-(condition "A.isPlated() && A.Type != 'Via' && B.Type == 'track'"))
 
-(rule "Pad to Track clearance"
-(constraint clearance (min 0.2mm))
-(condition "A.isPlated() && A.Type != 'Via' && B.Type == 'track'"))
+# ==================== NON-PLATED HOLES =======================
 
-# ----------------------------------- Board Outlines (PICK ONE) -------------------------------------
-#Default Routed Edge Clearance
-(rule "Trace to Outline"
-(constraint edge_clearance (min 0.3mm))
-(condition "A.Type == 'track'"))
+(rule "JLCPCB - Minimum NPTH hole size"
+    (condition "A.Type == 'Pad' && !A.isPlated()")
+    (constraint hole_size (min 0.50mm)))
 
-# ----------------------------------- Silkscreen ----------------------------------------------------
-(rule "Minimum Text"
-(constraint text_thickness (min 0.15mm))
-(constraint text_height (min 0.8mm))
-(layer "?.Silkscreen"))
 
-(rule "Pad to Silkscreen"
-(constraint silk_clearance (min 0.15mm))
-(layer outer)
-(condition "A.Type == 'pad' && (B.Type == 'text' || B.Type == 'graphic')"))
+# ==================== SLOTS =================================
 
-# ----------------------------------- Test Points Courtyard -----------------------------------------
-(rule "Test Point Courtyard Exclusion"
-(constraint courtyard_clearance (min -1mm))
-(condition "A.Reference =='TP*'"))
+(rule "JLCPCB - Minimum plated slot width"
+    (condition "A.Type == 'Pad' && A.isPlated() && A.Hole_Size_X != A.Hole_Size_Y")
+    (constraint hole_size (min 0.50mm)))
 
-# ----------------------------------- Fiducials Courtyard -------------------------------------------
-(rule "Test Point Courtyard Exclusion"
-(constraint courtyard_clearance (min -1mm))
-(condition "A.Reference =='FM*'"))
+(rule "JLCPCB - Minimum non-plated slot width"
+    (condition "A.Type == 'Pad' && !A.isPlated() && A.Hole_Size_X != A.Hole_Size_Y")
+    (constraint hole_size (min 1.00mm)))
+
+
+# ==================== HOLE TO HOLE CLEARANCE ================
+
+(rule "JLCPCB - General hole to hole clearance"
+    (constraint hole_to_hole (min 0.45mm)))
+
+(rule "JLCPCB - Via to via hole clearance"
+    (condition "A.Type == 'Via' && B.Type == 'Via'")
+    (constraint hole_to_hole (min 0.30mm)))
+
+
+# ==================== HOLE TO COPPER CLEARANCE ==============
+
+(rule "JLCPCB - Via hole to copper clearance"
+    (condition "A.Type == 'Via'")
+    (constraint hole_clearance (min 0.25mm)))
+
+(rule "JLCPCB - PTH hole to copper clearance"
+    (condition "A.Type == 'Pad' && A.isPlated()")
+    (constraint hole_clearance (min 0.35mm)))
+
+(rule "JLCPCB - NPTH hole to copper clearance"
+    (condition "A.Pad_Type == 'NPTH, mechanical'")
+    (constraint hole_clearance (min 0.30mm)))
+
+
+# ==================== BOARD OUTLINE ==========================
+
+(rule "JLCPCB - Copper to routed board edge"
+    (constraint edge_clearance (min 0.30mm)))
+
+
+# ==================== SILKSCREEN ============================
+
+(rule "JLCPCB - Minimum silkscreen text"
+    (layer "?.Silkscreen")
+    (constraint text_thickness (min 0.15mm))
+    (constraint text_height (min 1.00mm)))
+
+(rule "JLCPCB - Silkscreen clearance"
+    (constraint silk_clearance (min 0.15mm)))
+
+
+# ==================== END OF RULES ===========================

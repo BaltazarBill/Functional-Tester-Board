@@ -684,7 +684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34c8e4e4-91eb-4984-a20a-1c4c7d7c0d41")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR25"
 			(at 125.73 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -746,7 +746,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR025")
+					(reference "#PWR25")
 					(unit 1)
 				)
 			)
@@ -764,7 +764,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4155e322-057c-4c3a-814d-94cd97a9a4b8")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR28"
 			(at 208.28 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -826,7 +826,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR028")
+					(reference "#PWR28")
 					(unit 1)
 				)
 			)
@@ -844,7 +844,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f491e11-2aac-4e1d-943f-04220aaf3ede")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR24"
 			(at 125.73 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -906,7 +906,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR024")
+					(reference "#PWR24")
 					(unit 1)
 				)
 			)
@@ -924,7 +924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a16b80b9-6e97-42ca-8b19-63d83328e513")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR29"
 			(at 208.28 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -986,7 +986,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR029")
+					(reference "#PWR29")
 					(unit 1)
 				)
 			)
@@ -1004,7 +1004,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b176a02f-2b0b-45b5-a67b-d3bb069ad984")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR31"
 			(at 208.28 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -1066,7 +1066,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR031")
+					(reference "#PWR31")
 					(unit 1)
 				)
 			)
@@ -1084,7 +1084,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d748c0eb-3141-4efa-a7a9-efa8b4b3ea45")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR30"
 			(at 208.28 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -1146,7 +1146,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
-					(reference "#PWR030")
+					(reference "#PWR30")
 					(unit 1)
 				)
 			)

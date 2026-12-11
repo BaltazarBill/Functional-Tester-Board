@@ -4101,7 +4101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestBoard_FootPrintLib:R100"
+		(property "Footprint" "TestBoard_FootPrintLib:R10K"
 			(at 0 -13.716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4112,7 +4112,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C2903476.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906981.pdf"
 			(at 0 -4.064 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,7 +4123,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 100mΩ ±1% 3W 2512"
+		(property "Description" "RES 100Ω ±1% 100mW 0603"
 			(at 0 -8.128 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4134,7 +4134,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C2903476"
+		(property "LCSC #" "C2906981"
 			(at 0 -11.938 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4145,7 +4145,7 @@
 				)
 			)
 		)
-		(property "MPN" "HoJLR2512-3W-100mR-1%"
+		(property "MPN" "FRC0603F1000TS"
 			(at 0 -6.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4156,7 +4156,7 @@
 				)
 			)
 		)
-		(property "Fabricante" "Milliohm"
+		(property "Fabricante" "FOJAN"
 			(at 0 -9.906 0)
 			(show_name no)
 			(do_not_autoplace no)
