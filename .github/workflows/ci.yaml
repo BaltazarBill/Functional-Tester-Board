@@ -170,10 +170,10 @@ jobs:
             --generate-notes \
             --draft
 
-  publish_outputs:
+   publish_outputs:
     name: Publish generated documentation
     needs: generate_outputs
-    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+    if: ${{ github.event_name == 'push' && (github.ref == 'refs/heads/dev' || github.ref == 'refs/heads/main') }}
     runs-on: ubuntu-latest
 
     permissions:
