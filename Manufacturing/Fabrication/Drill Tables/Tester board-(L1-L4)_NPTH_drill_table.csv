@@ -1,0 +1,4 @@
+Count,Hole Size,Plated,Hole Shape,Drill Layer Pair,Hole Type
+30,1.00mm (39.37mils),NPTH,Round,"L1 (Sig, PWR) - L4 (Sig, PWR)",Mechanical
+2,3.00mm (118.11mils),NPTH,Round,"L1 (Sig, PWR) - L4 (Sig, PWR)",Mechanical
+Total 32,,,,,

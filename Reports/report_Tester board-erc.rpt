@@ -1,0 +1,29 @@
+ERC report (2026-12-17T18:54:02, Encoding UTF8)
+
+***** Sheet /
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(1.397 mm, 0.889 mm): Horizontal Wire, length 0.1524 mm
+
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(1.397 mm, 0.9271 mm): Horizontal Wire, length 0.5334 mm
+
+***** Sheet /Diagrama general de interconexión/
+***** Sheet /Diagrama general de interconexión/Conectores principales/
+[multiple_net_names]: Both GND and GND-LOG are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(1.0287 mm, 1.3589 mm): Symbol #PWR26 Pin 1 [Power input, Line]
+    @(2.1082 mm, 0.6858 mm): Label 'GND-LOG'
+
+***** Sheet /Diagrama general de interconexión/Cama de Pogos/
+[multiple_net_names]: Both V-UUT-SW and VIN+ are attached to the same items; V-UUT-SW will be used in the netlist
+    ; warning
+    @(0.6985 mm, 0.8636 mm): Symbol #PWR69 Pin 1 [Power input, Line]
+    @(0.6096 mm, 1.1176 mm): Label 'VIN+'
+
+***** Sheet /Diagrama general de interconexión/Monitor de entrada y salida/
+***** Sheet /Diagrama general de interconexión/Carga electrónica/
+***** Sheet /Diagrama general de interconexión/Quad DAC/
+***** Sheet /Revision History/
+ ** ERC messages: 4  Errors 0  Warnings 4

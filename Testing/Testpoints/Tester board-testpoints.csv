@@ -1,0 +1,11 @@
+Testpoint Ref.,Net,Net Class,X,Y,Side,Pad Type,Value,Footprint
+TP1,GND,GND,26.3500,79.8497,top,SMT,,5006
+TP2,GND,GND,-7.6500,91.8497,top,SMT,,5006
+TP3,Net-(C15-Pad2),Default,26.3500,71.3497,top,SMT,,5006
+TP4,Net-(C16-Pad2),Default,-7.6500,83.3497,top,SMT,,5006
+TP5,/Diagrama general de interconexión/Cama de Pogos/VOUT1-,Default,75.3500,45.3497,top,SMT,,5006
+TP6,GND,GND,75.3500,37.8497,top,SMT,,5006
+TP7,/Diagrama general de interconexión/Cama de Pogos/VOUT2-,Default,75.3500,64.8497,top,SMT,,5006
+TP8,GND,GND,75.3500,57.1497,top,SMT,,5006
+TP9,V-UUT-SW,Default,75.3500,26.3497,top,SMT,,5006
+TP10,GND-UUT,Default,75.3500,18.8497,top,SMT,,5006

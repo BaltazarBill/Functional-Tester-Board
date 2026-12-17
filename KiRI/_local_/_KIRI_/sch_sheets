@@ -1,0 +1,8 @@
+Tester board|Tester board.kicad_sch||Tester board|Tester board
+Project Architecture|Project Architecture.kicad_sch||Diagrama general de interconexión|Tester board-Diagrama general de interconexión
+CAMA-POGOS|CAMA-POGOS.kicad_sch||Cama de Pogos|Tester board-Diagrama general de interconexión-Cama de Pogos
+CARGA-ELECTRÓNICA|CARGA-ELECTRÓNICA.kicad_sch||Carga electrónica|Tester board-Diagrama general de interconexión-Carga electrónica
+CONECTORES-PRINCIPALES|CONECTORES-PRINCIPALES.kicad_sch||Conectores principales|Tester board-Diagrama general de interconexión-Conectores principales
+MONITOR|MONITOR.kicad_sch||Monitor de entrada y salida|Tester board-Diagrama general de interconexión-Monitor de entrada y salida
+DAC|DAC.kicad_sch||Quad DAC|Tester board-Diagrama general de interconexión-Quad DAC
+Revision History|Revision History.kicad_sch||Revision History|Tester board-Revision History

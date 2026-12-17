@@ -1,0 +1,971 @@
+** Drc report for Tester board.kicad_pcb **
+** Created on 2026-12-17T18:54:06 **
+
+** Found 165 DRC violations **
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(172.421873 mm, 183.350879 mm): Rectangle of C11 on F.Silkscreen
+    @(172.771873 mm, 183.950879 mm): Pad 1 [Net-(U1-VOUTD)] of C11 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(181.765084 mm, 189.550879 mm): Rectangle of R34 on F.Silkscreen
+    @(182.115084 mm, 190.150879 mm): Pad 1 [Net-(U1-LDAC#)] of R34 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(181.765084 mm, 189.550879 mm): Rectangle of R34 on F.Silkscreen
+    @(182.115084 mm, 190.150879 mm): Pad 1 [Net-(U1-LDAC#)] of R19 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(176.905084 mm, 189.550879 mm): Rectangle of R32 on F.Silkscreen
+    @(178.955084 mm, 190.150879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/RDY/BSY#] of R32 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(182.465084 mm, 190.750879 mm): Rectangle of R19 on F.Silkscreen
+    @(182.115084 mm, 190.150879 mm): Pad 1 [Net-(U1-LDAC#)] of R34 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(182.465084 mm, 190.750879 mm): Rectangle of R19 on F.Silkscreen
+    @(182.115084 mm, 190.150879 mm): Pad 1 [Net-(U1-LDAC#)] of R19 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(182.465084 mm, 190.750879 mm): Rectangle of R19 on F.Silkscreen
+    @(180.415084 mm, 190.150879 mm): Pad 2 [GND] of R19 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(181.765084 mm, 189.550879 mm): Rectangle of R34 on F.Silkscreen
+    @(183.815084 mm, 190.150879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/LDAC#] of R34 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(184.205084 mm, 189.000879 mm): Rectangle of R35 on F.Silkscreen
+    @(183.405084 mm, 188.250879 mm): Pad 1 [/Diagrama general de interconexión/Conectores principales/LDAC#] of R35 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(184.205084 mm, 189.000879 mm): Rectangle of R35 on F.Silkscreen
+    @(181.805084 mm, 188.250879 mm): Pad 2 [VCC] of R35 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(171.905084 mm, 188.150879 mm): Rectangle of R1 on F.Silkscreen
+    @(171.155084 mm, 188.950879 mm): Pad 1 [VCC] of R1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(171.905084 mm, 188.150879 mm): Rectangle of R1 on F.Silkscreen
+    @(171.155084 mm, 190.550879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/SDA] of R1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(166.955084 mm, 188.600879 mm): Rectangle of C9 on F.Silkscreen
+    @(166.355084 mm, 188.950879 mm): Pad 1 [VCC] of C9 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(166.955084 mm, 188.600879 mm): Rectangle of C9 on F.Silkscreen
+    @(166.355084 mm, 190.650879 mm): Pad 2 [GND] of C9 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(165.455084 mm, 188.600879 mm): Rectangle of C8 on F.Silkscreen
+    @(164.855084 mm, 188.950879 mm): Pad 1 [VCC] of C8 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(165.455084 mm, 188.600879 mm): Rectangle of C8 on F.Silkscreen
+    @(164.855084 mm, 190.650879 mm): Pad 2 [GND] of C8 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(168.905084 mm, 188.150879 mm): Rectangle of R2 on F.Silkscreen
+    @(168.155084 mm, 188.950879 mm): Pad 1 [VCC] of R2 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(168.905084 mm, 188.150879 mm): Rectangle of R2 on F.Silkscreen
+    @(168.155084 mm, 190.550879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/SCL] of R2 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(172.421873 mm, 183.350879 mm): Rectangle of C11 on F.Silkscreen
+    @(174.471873 mm, 183.950879 mm): Pad 2 [GND] of C11 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(172.421873 mm, 184.850879 mm): Rectangle of C10 on F.Silkscreen
+    @(174.471873 mm, 185.450879 mm): Pad 2 [GND] of C10 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(172.421873 mm, 184.850879 mm): Rectangle of C10 on F.Silkscreen
+    @(172.771873 mm, 185.450879 mm): Pad 1 [Net-(U1-VOUTC)] of C10 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(179.805084 mm, 189.000879 mm): Rectangle of R33 on F.Silkscreen
+    @(179.005084 mm, 188.250879 mm): Pad 1 [/Diagrama general de interconexión/Conectores principales/RDY/BSY#] of R33 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(179.805084 mm, 189.000879 mm): Rectangle of R33 on F.Silkscreen
+    @(177.405084 mm, 188.250879 mm): Pad 2 [VCC] of R33 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(176.905084 mm, 189.550879 mm): Rectangle of R32 on F.Silkscreen
+    @(177.255084 mm, 190.150879 mm): Pad 1 [Net-(U1-RDY/BSY#)] of R32 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(212.755084 mm, 167.100879 mm): Rectangle of R37 on F.Silkscreen
+    @(212.155084 mm, 167.450879 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/WARNING1] of R37 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(212.755084 mm, 167.100879 mm): Rectangle of R37 on F.Silkscreen
+    @(212.155084 mm, 169.150879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/WARNING] of R37 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(210.465084 mm, 167.100879 mm): Rectangle of R36 on F.Silkscreen
+    @(209.865084 mm, 167.450879 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/TC1] of R36 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(210.465084 mm, 167.100879 mm): Rectangle of R36 on F.Silkscreen
+    @(209.865084 mm, 169.150879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/TC] of R36 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(206.935084 mm, 169.500879 mm): Rectangle of R13 on F.Silkscreen
+    @(207.535084 mm, 169.150879 mm): Pad 1 [VCC] of R13 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(206.935084 mm, 169.500879 mm): Rectangle of R13 on F.Silkscreen
+    @(207.535084 mm, 167.450879 mm): Pad 2 [Net-(U2-A0)] of R13 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(210.505084 mm, 163.450879 mm): Rectangle of R3 on F.Silkscreen
+    @(211.255084 mm, 162.650879 mm): Pad 1 [VCC] of R3 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(210.505084 mm, 163.450879 mm): Rectangle of R3 on F.Silkscreen
+    @(211.255084 mm, 161.050879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/SCL] of R3 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(185.955084 mm, 151.938379 mm): Rectangle of R20 on F.Silkscreen
+    @(187.155084 mm, 154.050879 mm): Pad 1 [Net-(C15-Pad2)] of R20 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(185.955084 mm, 151.938379 mm): Rectangle of R20 on F.Silkscreen
+    @(192.355084 mm, 154.050879 mm): Pad 2 [GND] of R20 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(185.955084 mm, 144.938379 mm): Rectangle of R21 on F.Silkscreen
+    @(187.155084 mm, 147.050879 mm): Pad 1 [Net-(C15-Pad2)] of R21 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(185.955084 mm, 144.938379 mm): Rectangle of R21 on F.Silkscreen
+    @(192.355084 mm, 147.050879 mm): Pad 2 [GND] of R21 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(185.955084 mm, 130.938379 mm): Rectangle of R23 on F.Silkscreen
+    @(187.155084 mm, 133.050879 mm): Pad 1 [Net-(C15-Pad2)] of R23 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(185.955084 mm, 130.938379 mm): Rectangle of R23 on F.Silkscreen
+    @(192.355084 mm, 133.050879 mm): Pad 2 [GND] of R23 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(185.955084 mm, 137.938379 mm): Rectangle of R22 on F.Silkscreen
+    @(187.155084 mm, 140.050879 mm): Pad 1 [Net-(C15-Pad2)] of R22 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(185.955084 mm, 137.938379 mm): Rectangle of R22 on F.Silkscreen
+    @(192.355084 mm, 140.050879 mm): Pad 2 [GND] of R22 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(176.642584 mm, 110.810879 mm): Rectangle of R28 on F.Silkscreen
+    @(178.755084 mm, 104.410879 mm): Pad 2 [GND] of R28 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(176.642584 mm, 110.810879 mm): Rectangle of R28 on F.Silkscreen
+    @(178.755084 mm, 109.610879 mm): Pad 1 [Net-(C16-Pad2)] of R28 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(208.355084 mm, 144.65909 mm): Rectangle of R10 on F.Silkscreen
+    @(209.555084 mm, 146.77159 mm): Pad 1 [/Diagrama general de interconexión/Cama de Pogos/VOUT1+] of R10 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(208.355084 mm, 144.65909 mm): Rectangle of R10 on F.Silkscreen
+    @(214.755084 mm, 146.77159 mm): Pad 2 [/Diagrama general de interconexión/Cama de Pogos/VOUT1-] of R10 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(155.642584 mm, 110.810879 mm): Rectangle of R31 on F.Silkscreen
+    @(157.755084 mm, 104.410879 mm): Pad 2 [GND] of R31 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(155.642584 mm, 110.810879 mm): Rectangle of R31 on F.Silkscreen
+    @(157.755084 mm, 109.610879 mm): Pad 1 [Net-(C16-Pad2)] of R31 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(162.642584 mm, 110.810879 mm): Rectangle of R30 on F.Silkscreen
+    @(164.755084 mm, 104.410879 mm): Pad 2 [GND] of R30 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(162.642584 mm, 110.810879 mm): Rectangle of R30 on F.Silkscreen
+    @(164.755084 mm, 109.610879 mm): Pad 1 [Net-(C16-Pad2)] of R30 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(169.642584 mm, 110.810879 mm): Rectangle of R29 on F.Silkscreen
+    @(171.755084 mm, 104.410879 mm): Pad 2 [GND] of R29 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(169.642584 mm, 110.810879 mm): Rectangle of R29 on F.Silkscreen
+    @(171.755084 mm, 109.610879 mm): Pad 1 [Net-(C16-Pad2)] of R29 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(162.055084 mm, 183.400879 mm): Rectangle of R17 on F.Silkscreen
+    @(162.855084 mm, 184.150879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INA+] of R17 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(162.055084 mm, 183.400879 mm): Rectangle of R17 on F.Silkscreen
+    @(164.455084 mm, 184.150879 mm): Pad 2 [GND] of R17 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(160.185084 mm, 181.850879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/OUTA] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(161.455084 mm, 181.850879 mm): Pad 2 [/Diagrama general de interconexión/Carga electrónica/INA-] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(162.725084 mm, 181.850879 mm): Pad 3 [/Diagrama general de interconexión/Carga electrónica/INA+] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(163.995084 mm, 181.850879 mm): Pad 4 [GND] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(163.995084 mm, 177.450879 mm): Pad 5 [/Diagrama general de interconexión/Carga electrónica/INB+] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(162.725084 mm, 177.450879 mm): Pad 6 [/Diagrama general de interconexión/Carga electrónica/INB-] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(161.455084 mm, 177.450879 mm): Pad 7 [/Diagrama general de interconexión/Carga electrónica/OUTB] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1225 mm)
+    ; warning
+    @(159.540084 mm, 180.775879 mm): Rectangle of U4 on F.Silkscreen
+    @(160.185084 mm, 177.450879 mm): Pad 8 [VCC] of U4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(165.255084 mm, 186.700879 mm): Rectangle of R15 on F.Silkscreen
+    @(162.855084 mm, 185.950879 mm): Pad 2 [/Diagrama general de interconexión/Carga electrónica/INA+] of R15 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(165.255084 mm, 186.700879 mm): Rectangle of R15 on F.Silkscreen
+    @(164.455084 mm, 185.950879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/ANALOG0] of R15 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(158.155084 mm, 191.000879 mm): Rectangle of R12 on F.Silkscreen
+    @(157.355084 mm, 190.250879 mm): Pad 1 [VCC] of R12 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(158.155084 mm, 191.000879 mm): Rectangle of R12 on F.Silkscreen
+    @(155.755084 mm, 190.250879 mm): Pad 2 [Net-(D2-Pad1)] of R12 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0400 mm)
+    ; warning
+    @(158.955084 mm, 187.550879 mm): Rectangle of D1 on F.Silkscreen
+    @(162.790084 mm, 188.250879 mm): Pad 2 [Net-(D1-Pad2)] of D1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0400 mm)
+    ; warning
+    @(158.955084 mm, 187.550879 mm): Rectangle of D1 on F.Silkscreen
+    @(159.520084 mm, 188.250879 mm): Pad 1 [VCC] of D1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1050 mm)
+    ; warning
+    @(160.130084 mm, 187.550879 mm): Rectangle of D1 on F.Silkscreen
+    @(159.520084 mm, 188.250879 mm): Pad 1 [VCC] of D1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(158.580084 mm, 189.250879 mm): Rectangle of F1 on F.Silkscreen
+    @(159.155084 mm, 190.350879 mm): Pad 1 [/Diagrama general de interconexión/Conectores principales/VCC-LOG] of F1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(158.580084 mm, 189.250879 mm): Rectangle of F1 on F.Silkscreen
+    @(162.755084 mm, 190.350879 mm): Pad 2 [Net-(D1-Pad2)] of F1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(157.255084 mm, 181.650879 mm): Rectangle of F2 on F.Silkscreen
+    @(149.855084 mm, 178.850879 mm): Pad 2 [Net-(F2-Pad2)] of F2 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(157.255084 mm, 181.650879 mm): Rectangle of F2 on F.Silkscreen
+    @(156.055084 mm, 178.850879 mm): Pad 1 [Net-(D3-Pad2)] of F2 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(158.190084 mm, 178.650879 mm): Rectangle of C14 on F.Silkscreen
+    @(158.790084 mm, 176.600879 mm): Pad 2 [GND] of C14 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(158.190084 mm, 178.650879 mm): Rectangle of C14 on F.Silkscreen
+    @(158.790084 mm, 178.300879 mm): Pad 1 [VCC] of C14 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(159.055084 mm, 163.250879 mm): Rectangle of C16 on F.Silkscreen
+    @(159.655084 mm, 162.900879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INB-] of C16 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(159.055084 mm, 163.250879 mm): Rectangle of C16 on F.Silkscreen
+    @(159.655084 mm, 161.200879 mm): Pad 2 [Net-(C16-Pad2)] of C16 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(168.555084 mm, 177.350879 mm): Rectangle of C19 on F.Silkscreen
+    @(168.905084 mm, 177.950879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INB+] of C19 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(168.555084 mm, 178.850879 mm): Rectangle of C18 on F.Silkscreen
+    @(168.905084 mm, 179.450879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INA+] of C18 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(168.155084 mm, 180.100879 mm): Rectangle of R16 on F.Silkscreen
+    @(165.755084 mm, 179.350879 mm): Pad 2 [/Diagrama general de interconexión/Carga electrónica/INB+] of R16 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(168.155084 mm, 180.100879 mm): Rectangle of R16 on F.Silkscreen
+    @(167.355084 mm, 179.350879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/ANALOG1] of R16 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(164.955084 mm, 176.900879 mm): Rectangle of R18 on F.Silkscreen
+    @(165.755084 mm, 177.650879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INB+] of R18 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(164.955084 mm, 176.900879 mm): Rectangle of R18 on F.Silkscreen
+    @(167.355084 mm, 177.650879 mm): Pad 2 [GND] of R18 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0340 mm)
+    ; warning
+    @(193.730084 mm, 168.350879 mm): Rectangle of D3 on F.Silkscreen
+    @(190.780084 mm, 165.450879 mm): Pad 1 [/Diagrama general de interconexión/Cama de Pogos/VOUT1+] of D3 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0000 mm)
+    ; warning
+    @(193.730084 mm, 168.350879 mm): Rectangle of D3 on F.Silkscreen
+    @(186.615084 mm, 162.630879 mm): Via [/Diagrama general de interconexión/Cama de Pogos/VOUT1+] on L1 (Sig, PWR) - L4 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0000 mm)
+    ; warning
+    @(193.730084 mm, 168.350879 mm): Rectangle of D3 on F.Silkscreen
+    @(186.615084 mm, 164.630879 mm): Via [/Diagrama general de interconexión/Cama de Pogos/VOUT1+] on L1 (Sig, PWR) - L4 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(177.955084 mm, 162.750879 mm): Rectangle of C15 on F.Silkscreen
+    @(178.555084 mm, 160.700879 mm): Pad 2 [Net-(C15-Pad2)] of C15 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(177.955084 mm, 162.750879 mm): Rectangle of C15 on F.Silkscreen
+    @(178.555084 mm, 162.400879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INA-] of C15 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(168.715084 mm, 157.960879 mm): Pad 2 [Net-(C15-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(167.715084 mm, 157.960879 mm): Pad 3 [Net-(C15-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(166.715084 mm, 157.960879 mm): Pad 4 [Net-(C15-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(165.715084 mm, 157.960879 mm): Pad 5 [Net-(C15-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(169.715084 mm, 157.960879 mm): Pad 1 [Net-(U5-G)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(165.715084 mm, 165.420879 mm): Pad 6 [Net-(F2-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0650 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(167.715084 mm, 165.420879 mm): Pad 8 [Net-(F2-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(168.715084 mm, 165.420879 mm): Pad 9 [Net-(F2-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(166.715084 mm, 165.420879 mm): Pad 7 [Net-(F2-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(170.290084 mm, 158.950879 mm): Rectangle of U5 on F.Silkscreen
+    @(169.715084 mm, 165.420879 mm): Pad 10 [Net-(F2-Pad2)] of U5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(172.005084 mm, 163.150879 mm): Rectangle of R25 on F.Silkscreen
+    @(172.755084 mm, 162.350879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/OUTA] of R25 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(172.005084 mm, 163.150879 mm): Rectangle of R25 on F.Silkscreen
+    @(172.755084 mm, 160.750879 mm): Pad 2 [Net-(U5-G)] of R25 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(175.005084 mm, 163.150879 mm): Rectangle of R24 on F.Silkscreen
+    @(175.755084 mm, 162.350879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INA-] of R24 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(175.005084 mm, 163.150879 mm): Rectangle of R24 on F.Silkscreen
+    @(175.755084 mm, 160.750879 mm): Pad 2 [Net-(C15-Pad2)] of R24 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(168.555084 mm, 177.350879 mm): Rectangle of C19 on F.Silkscreen
+    @(170.605084 mm, 177.950879 mm): Pad 2 [GND] of C19 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(168.555084 mm, 178.850879 mm): Rectangle of C18 on F.Silkscreen
+    @(170.605084 mm, 179.450879 mm): Pad 2 [GND] of C18 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(171.455084 mm, 177.350879 mm): Rectangle of C2 on F.Silkscreen
+    @(171.805084 mm, 177.950879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/ANALOG1] of C2 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(171.455084 mm, 178.850879 mm): Rectangle of C1 on F.Silkscreen
+    @(171.805084 mm, 179.450879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/ANALOG0] of C1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(171.455084 mm, 177.350879 mm): Rectangle of C2 on F.Silkscreen
+    @(173.505084 mm, 177.950879 mm): Pad 2 [GND] of C2 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(171.455084 mm, 178.850879 mm): Rectangle of C1 on F.Silkscreen
+    @(173.505084 mm, 179.450879 mm): Pad 2 [GND] of C1 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(157.155084 mm, 188.750879 mm): Rectangle of F3 on F.Silkscreen
+    @(155.955084 mm, 185.950879 mm): Pad 1 [Net-(D3-Pad2)] of F3 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(157.155084 mm, 188.750879 mm): Rectangle of F3 on F.Silkscreen
+    @(149.755084 mm, 185.950879 mm): Pad 2 [Net-(F2-Pad2)] of F3 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(147.455084 mm, 188.750879 mm): Rectangle of F5 on F.Silkscreen
+    @(146.255084 mm, 185.950879 mm): Pad 1 [Net-(D4-Pad2)] of F5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(147.455084 mm, 188.750879 mm): Rectangle of F5 on F.Silkscreen
+    @(140.055084 mm, 185.950879 mm): Pad 2 [Net-(F4-Pad2)] of F5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(147.455084 mm, 181.650879 mm): Rectangle of F4 on F.Silkscreen
+    @(146.255084 mm, 178.850879 mm): Pad 1 [Net-(D4-Pad2)] of F4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(147.455084 mm, 181.650879 mm): Rectangle of F4 on F.Silkscreen
+    @(140.055084 mm, 178.850879 mm): Pad 2 [Net-(F4-Pad2)] of F4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(148.785084 mm, 157.960879 mm): Pad 3 [Net-(C16-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(147.785084 mm, 157.960879 mm): Pad 4 [Net-(C16-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(146.785084 mm, 157.960879 mm): Pad 5 [Net-(C16-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(150.785084 mm, 157.960879 mm): Pad 1 [Net-(U6-G)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0650 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(149.785084 mm, 157.960879 mm): Pad 2 [Net-(C16-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0650 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(148.785084 mm, 165.420879 mm): Pad 8 [Net-(F4-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(146.785084 mm, 165.420879 mm): Pad 6 [Net-(F4-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0650 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(147.785084 mm, 165.420879 mm): Pad 7 [Net-(F4-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(149.785084 mm, 165.420879 mm): Pad 9 [Net-(F4-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1430 mm)
+    ; warning
+    @(151.360084 mm, 158.950879 mm): Rectangle of U6 on F.Silkscreen
+    @(150.785084 mm, 165.420879 mm): Pad 10 [Net-(F4-Pad2)] of U6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(156.005084 mm, 163.650879 mm): Rectangle of R27 on F.Silkscreen
+    @(156.755084 mm, 161.250879 mm): Pad 2 [Net-(C16-Pad2)] of R27 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(156.005084 mm, 163.650879 mm): Rectangle of R27 on F.Silkscreen
+    @(156.755084 mm, 162.850879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/INB-] of R27 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(153.005084 mm, 163.650879 mm): Rectangle of R26 on F.Silkscreen
+    @(153.755084 mm, 162.850879 mm): Pad 1 [/Diagrama general de interconexión/Carga electrónica/OUTB] of R26 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(153.005084 mm, 163.650879 mm): Rectangle of R26 on F.Silkscreen
+    @(153.755084 mm, 161.250879 mm): Pad 2 [Net-(U6-G)] of R26 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0340 mm)
+    ; warning
+    @(193.805084 mm, 174.950879 mm): Rectangle of D4 on F.Silkscreen
+    @(190.855084 mm, 172.050879 mm): Pad 1 [/Diagrama general de interconexión/Cama de Pogos/VOUT2+] of D4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0150 mm)
+    ; warning
+    @(193.805084 mm, 174.950879 mm): Rectangle of D4 on F.Silkscreen
+    @(186.615084 mm, 169.410879 mm): Via [/Diagrama general de interconexión/Cama de Pogos/VOUT2+] on L1 (Sig, PWR) - L4 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0150 mm)
+    ; warning
+    @(193.805084 mm, 174.950879 mm): Rectangle of D4 on F.Silkscreen
+    @(186.615084 mm, 171.410879 mm): Via [/Diagrama general de interconexión/Cama de Pogos/VOUT2+] on L1 (Sig, PWR) - L4 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.605084 mm, 160.220879 mm): Rectangle of R7 on F.Silkscreen
+    @(214.855084 mm, 161.020879 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/WARNING1] of R7 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.605084 mm, 160.220879 mm): Rectangle of R7 on F.Silkscreen
+    @(214.855084 mm, 162.620879 mm): Pad 2 [VCC] of R7 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 157.02159 mm): Rectangle of R5 on F.Silkscreen
+    @(216.755084 mm, 157.77159 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/PV1] of R5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 157.02159 mm): Rectangle of R5 on F.Silkscreen
+    @(218.355084 mm, 157.77159 mm): Pad 2 [Net-(U2-VPU)] of R5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 157.02159 mm): Rectangle of R5 on F.Silkscreen
+    @(216.755084 mm, 159.27159 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/CRITICAL1] of R6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 157.02159 mm): Rectangle of R5 on F.Silkscreen
+    @(218.355084 mm, 159.27159 mm): Pad 2 [VCC] of R6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 158.52159 mm): Rectangle of R6 on F.Silkscreen
+    @(216.755084 mm, 159.27159 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/CRITICAL1] of R6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 158.52159 mm): Rectangle of R6 on F.Silkscreen
+    @(216.755084 mm, 157.77159 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/PV1] of R5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 158.52159 mm): Rectangle of R6 on F.Silkscreen
+    @(218.355084 mm, 157.77159 mm): Pad 2 [Net-(U2-VPU)] of R5 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 158.52159 mm): Rectangle of R6 on F.Silkscreen
+    @(218.355084 mm, 159.27159 mm): Pad 2 [VCC] of R6 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 151.300879 mm): Rectangle of R8 on F.Silkscreen
+    @(218.355084 mm, 152.050879 mm): Pad 2 [VCC] of R8 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(215.955084 mm, 151.300879 mm): Rectangle of R8 on F.Silkscreen
+    @(216.755084 mm, 152.050879 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/TC1] of R8 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(223.567584 mm, 151.250879 mm): Rectangle of R9 on F.Silkscreen
+    @(221.455084 mm, 152.450879 mm): Pad 1 [V-UUT-SW] of R9 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(223.567584 mm, 151.250879 mm): Rectangle of R9 on F.Silkscreen
+    @(221.455084 mm, 157.650879 mm): Pad 2 [/Diagrama general de interconexión/Cama de Pogos/VIN-] of R9 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(215.055084 mm, 167.100879 mm): Rectangle of R38 on F.Silkscreen
+    @(214.455084 mm, 167.450879 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/CRITICAL1] of R38 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(215.055084 mm, 167.100879 mm): Rectangle of R38 on F.Silkscreen
+    @(214.455084 mm, 169.150879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/CRITICAL] of R38 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(217.355084 mm, 167.100879 mm): Rectangle of R39 on F.Silkscreen
+    @(216.755084 mm, 167.450879 mm): Pad 1 [/Diagrama general de interconexión/Monitor de entrada y salida/PV1] of R39 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0500 mm)
+    ; warning
+    @(217.355084 mm, 167.100879 mm): Rectangle of R39 on F.Silkscreen
+    @(216.755084 mm, 169.150879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/PV] of R39 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0932 mm)
+    ; warning
+    @(201.342584 mm, 158.850879 mm): Rectangle of R11 on F.Silkscreen
+    @(203.455084 mm, 152.450879 mm): Pad 2 [/Diagrama general de interconexión/Cama de Pogos/VOUT2-] of R11 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0625 mm)
+    ; warning
+    @(201.342584 mm, 158.850879 mm): Rectangle of R11 on F.Silkscreen
+    @(203.455084 mm, 157.650879 mm): Pad 1 [/Diagrama general de interconexión/Cama de Pogos/VOUT2+] of R11 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
+    ; warning
+    @(208.655084 mm, 156.450879 mm): Rectangle of C13 on F.Silkscreen
+    @(208.055084 mm, 156.800879 mm): Pad 1 [VCC] of C13 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(208.655084 mm, 156.450879 mm): Rectangle of C13 on F.Silkscreen
+    @(208.055084 mm, 158.500879 mm): Pad 2 [GND] of C13 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.0654 mm)
+    ; warning
+    @(208.335084 mm, 160.660879 mm): Rectangle of C12 on F.Silkscreen
+    @(207.735084 mm, 161.010879 mm): Pad 1 [VCC] of C12 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(208.335084 mm, 160.660879 mm): Rectangle of C12 on F.Silkscreen
+    @(207.735084 mm, 162.710879 mm): Pad 2 [GND] of C12 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(210.205084 mm, 160.250879 mm): Rectangle of R14 on F.Silkscreen
+    @(209.455084 mm, 161.050879 mm): Pad 1 [Net-(U2-A0)] of R14 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(210.205084 mm, 160.250879 mm): Rectangle of R14 on F.Silkscreen
+    @(209.455084 mm, 162.650879 mm): Pad 2 [GND] of R14 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(212.305084 mm, 163.450879 mm): Rectangle of R4 on F.Silkscreen
+    @(213.055084 mm, 162.650879 mm): Pad 1 [VCC] of R4 on L1 (Sig, PWR)
+[silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1250 mm)
+    ; warning
+    @(212.305084 mm, 163.450879 mm): Rectangle of R4 on F.Silkscreen
+    @(213.055084 mm, 161.050879 mm): Pad 2 [/Diagrama general de interconexión/Conectores principales/SDA] of R4 on L1 (Sig, PWR)
+[lib_footprint_mismatch]: Footprint 'Thermal_Relief_Hole_NPTH_1mm' does not match copy in library 'TestBoard_FootPrintLib'
+    ; warning
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[padstack]: Padstack is questionable ('press-fit' pads are normally PTH with round holes)
+    ; warning
+    @(178.705084 mm, 178.900879 mm): NPTH pad of H1
+[padstack]: Padstack is questionable ('press-fit' pads are normally PTH with round holes)
+    ; warning
+    @(141.705084 mm, 120.900879 mm): NPTH pad of H1
+[isolated_copper]: Isolated copper fill
+    ; warning
+    @(144.755084 mm, 189.250879 mm): Zone 'NET-D4-PAD2' [Net-(D4-Pad2)] on L1 (Sig, PWR), priority 12
+[isolated_copper]: Isolated copper fill
+    ; warning
+    @(186.935084 mm, 174.980879 mm): Zone 'BOTTOM-VOUT2+' [/Diagrama general de interconexión/Cama de Pogos/VOUT2+] on L1 (Sig, PWR) and L4 (Sig, PWR), priority 4
+[isolated_copper]: Isolated copper fill
+    ; warning
+    @(186.255084 mm, 168.450879 mm): Zone 'NET-D3-PAD2' [Net-(D3-Pad2)] on L1 (Sig, PWR) and L3 (Sig, PWR), priority 11
+[isolated_copper]: Isolated copper fill
+    ; warning
+    @(186.255084 mm, 168.450879 mm): Zone 'NET-D3-PAD2' [Net-(D3-Pad2)] on L1 (Sig, PWR) and L3 (Sig, PWR), priority 11
+[isolated_copper]: Isolated copper fill
+    ; warning
+    @(170.855084 mm, 163.85088 mm): Zone 'NET-F2-PAD2' [Net-(F2-Pad2)] on L1 (Sig, PWR) and L3 (Sig, PWR), priority 6
+
+** Found 0 unconnected pads **
+
+** Found 94 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(192.215084 mm, 150.550879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(192.255084 mm, 143.550879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(189.715084 mm, 143.550879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(189.715084 mm, 157.550879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(161.255084 mm, 107.050879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(175.255084 mm, 104.510879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(175.255084 mm, 107.050879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(187.175084 mm, 136.550879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(187.175084 mm, 143.550879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(182.255084 mm, 107.050879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(189.675084 mm, 150.550879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(168.255084 mm, 109.590879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(182.255084 mm, 104.510879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(154.255084 mm, 109.590879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(168.255084 mm, 107.050879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(154.255084 mm, 107.050879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(154.255084 mm, 104.510879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(161.255084 mm, 109.590879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(189.715084 mm, 129.550879 mm): Footprint REF**2
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(192.255084 mm, 136.550879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(192.255084 mm, 129.550879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(175.255084 mm, 109.590879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(187.175084 mm, 157.550879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(161.255084 mm, 104.510879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(187.135084 mm, 150.550879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(168.255084 mm, 104.510879 mm): Footprint REF**3
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[duplicate_footprints]: Duplicate footprints
+    ; warning
+    @(187.175084 mm, 129.550879 mm): Footprint REF**1
+    @(182.255084 mm, 109.590879 mm): Footprint REF**1
+[footprint_symbol_mismatch]: Value (J2) doesn't match symbol value (Through Hole,P=2.54mm)
+    ; warning
+    @(174.821084 mm, 196.050879 mm): Footprint J2
+[footprint_symbol_mismatch]: Value (J3) doesn't match symbol value (SMD,P=1mm)
+    ; warning
+    @(142.755084 mm, 114.050879 mm): Footprint J3
+[footprint_symbol_mismatch]: Value (J10) doesn't match symbol value (Through Hole,P=2.54mm)
+    ; warning
+    @(217.485084 mm, 196.050879 mm): Footprint J10
+[footprint_symbol_mismatch]: Value (J4) doesn't match symbol value (SPRING PROBE SLEEVE)
+    ; warning
+    @(208.255084 mm, 185.145879 mm): Footprint J4
+[footprint_symbol_mismatch]: Value (J5) doesn't match symbol value (SPRING PROBE SLEEVE)
+    ; warning
+    @(213.255084 mm, 185.145879 mm): Footprint J5
+[footprint_symbol_mismatch]: Value (J6) doesn't match symbol value (SPRING PROBE SLEEVE)
+    ; warning
+    @(196.255084 mm, 92.955879 mm): Footprint J6
+[footprint_symbol_mismatch]: Value (J7) doesn't match symbol value (SPRING PROBE SLEEVE)
+    ; warning
+    @(191.255084 mm, 92.955879 mm): Footprint J7
+[footprint_symbol_mismatch]: Value (J8) doesn't match symbol value (SPRING PROBE SLEEVE)
+    ; warning
+    @(230.255084 mm, 92.950879 mm): Footprint J8
+[footprint_symbol_mismatch]: Value (J9) doesn't match symbol value (SPRING PROBE SLEEVE)
+    ; warning
+    @(225.255084 mm, 92.950879 mm): Footprint J9
+[footprint_symbol_mismatch]: Value (C12) doesn't match symbol value (0603)
+    ; warning
+    @(207.735084 mm, 161.860879 mm): Footprint C12
+[footprint_symbol_mismatch]: Value (R3) doesn't match symbol value (0603)
+    ; warning
+    @(211.255084 mm, 161.850879 mm): Footprint R3
+[footprint_symbol_mismatch]: Value (R4) doesn't match symbol value (0603)
+    ; warning
+    @(213.055084 mm, 161.850879 mm): Footprint R4
+[footprint_symbol_mismatch]: Value (R5) doesn't match symbol value (0603)
+    ; warning
+    @(217.555084 mm, 157.77159 mm): Footprint R5
+[footprint_symbol_mismatch]: Value (R6) doesn't match symbol value (0603)
+    ; warning
+    @(217.555084 mm, 159.27159 mm): Footprint R6
+[footprint_symbol_mismatch]: Value (R7) doesn't match symbol value (0603)
+    ; warning
+    @(214.855084 mm, 161.820879 mm): Footprint R7
+[footprint_symbol_mismatch]: Value (R8) doesn't match symbol value (0603)
+    ; warning
+    @(217.555084 mm, 152.050879 mm): Footprint R8
+[footprint_symbol_mismatch]: Value (R14) doesn't match symbol value (0603)
+    ; warning
+    @(209.455084 mm, 161.850879 mm): Footprint R14
+[footprint_symbol_mismatch]: Value (U2) doesn't match symbol value (QFN-16-EP(4x4))
+    ; warning
+    @(212.155084 mm, 155.77159 mm): Footprint U2
+[footprint_symbol_mismatch]: Value (D2) doesn't match symbol value (0603)
+    ; warning
+    @(149.355084 mm, 190.250879 mm): Footprint D2
+[footprint_symbol_mismatch]: Value (D3) doesn't match symbol value (TO-252-3)
+    ; warning
+    @(188.280084 mm, 165.450879 mm): Footprint D3
+[footprint_symbol_mismatch]: Value (D4) doesn't match symbol value (TO-252-3)
+    ; warning
+    @(188.355084 mm, 172.050879 mm): Footprint D4
+[footprint_symbol_mismatch]: Value (R15) doesn't match symbol value (0603)
+    ; warning
+    @(163.655084 mm, 185.950879 mm): Footprint R15
+[footprint_symbol_mismatch]: Value (R16) doesn't match symbol value (0603)
+    ; warning
+    @(166.555084 mm, 179.350879 mm): Footprint R16
+[footprint_symbol_mismatch]: Value (R20) doesn't match symbol value (2512)
+    ; warning
+    @(189.755084 mm, 154.050879 mm): Footprint R20
+[footprint_symbol_mismatch]: Value (R21) doesn't match symbol value (2512)
+    ; warning
+    @(189.755084 mm, 147.050879 mm): Footprint R21
+[footprint_symbol_mismatch]: Value (R22) doesn't match symbol value (2512)
+    ; warning
+    @(189.755084 mm, 140.050879 mm): Footprint R22
+[footprint_symbol_mismatch]: Value (R23) doesn't match symbol value (2512)
+    ; warning
+    @(189.755084 mm, 133.050879 mm): Footprint R23
+[footprint_symbol_mismatch]: Value (R28) doesn't match symbol value (2512)
+    ; warning
+    @(178.755084 mm, 107.010879 mm): Footprint R28
+[footprint_symbol_mismatch]: Value (R29) doesn't match symbol value (2512)
+    ; warning
+    @(171.755084 mm, 107.010879 mm): Footprint R29
+[footprint_symbol_mismatch]: Value (R30) doesn't match symbol value (2512)
+    ; warning
+    @(164.755084 mm, 107.010879 mm): Footprint R30
+[footprint_symbol_mismatch]: Value (R31) doesn't match symbol value (2512)
+    ; warning
+    @(157.755084 mm, 107.010879 mm): Footprint R31
+[footprint_symbol_mismatch]: TestBoard_FootPrintLib:LM358 doesn't match footprint given by symbol (TestBoard_FootPrintLib:NCV3333)
+    ; warning
+    @(162.090084 mm, 179.650879 mm): Footprint U4
+[footprint_symbol_mismatch]: Value (C9) doesn't match symbol value (0603)
+    ; warning
+    @(166.355084 mm, 189.800879 mm): Footprint C9
+[footprint_symbol_mismatch]: Value (R1) doesn't match symbol value (0603)
+    ; warning
+    @(171.155084 mm, 189.750879 mm): Footprint R1
+[footprint_symbol_mismatch]: Value (R2) doesn't match symbol value (0603)
+    ; warning
+    @(168.155084 mm, 189.750879 mm): Footprint R2
+[footprint_symbol_mismatch]: Value (R33) doesn't match symbol value (0603)
+    ; warning
+    @(178.205084 mm, 188.250879 mm): Footprint R33
+[footprint_symbol_mismatch]: Value (R35) doesn't match symbol value (0603)
+    ; warning
+    @(182.605084 mm, 188.250879 mm): Footprint R35
+[footprint_symbol_mismatch]: Value (U1) doesn't match symbol value (MSOP-10)
+    ; warning
+    @(169.655084 mm, 184.550879 mm): Footprint U1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(189.715084 mm, 136.550879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(192.255084 mm, 157.550879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(192.215084 mm, 150.550879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(192.255084 mm, 143.550879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(189.715084 mm, 143.550879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(189.715084 mm, 157.550879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(161.255084 mm, 107.050879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(175.255084 mm, 104.510879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(175.255084 mm, 107.050879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(187.175084 mm, 136.550879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(187.175084 mm, 143.550879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(182.255084 mm, 107.050879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(189.675084 mm, 150.550879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(168.255084 mm, 109.590879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(182.255084 mm, 104.510879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(154.255084 mm, 109.590879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(168.255084 mm, 107.050879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(154.255084 mm, 107.050879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(154.255084 mm, 104.510879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(161.255084 mm, 109.590879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(189.715084 mm, 129.550879 mm): Footprint REF**2
+[extra_footprint]: Extra footprint
+    ; warning
+    @(192.255084 mm, 136.550879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(192.255084 mm, 129.550879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(175.255084 mm, 109.590879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(187.175084 mm, 157.550879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(161.255084 mm, 104.510879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(187.135084 mm, 150.550879 mm): Footprint REF**1
+[extra_footprint]: Extra footprint
+    ; warning
+    @(168.255084 mm, 104.510879 mm): Footprint REF**3
+[extra_footprint]: Extra footprint
+    ; warning
+    @(187.175084 mm, 129.550879 mm): Footprint REF**1
+
+** End of Report **

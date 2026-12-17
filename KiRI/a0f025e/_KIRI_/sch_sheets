@@ -1,0 +1,11 @@
+Tester board|Tester board.kicad_sch||Tester board|Tester board
+Block Diagram|Block Diagram.kicad_sch||Diagrama en bloques|Tester board-Diagrama en bloques
+Project Architecture|Project Architecture.kicad_sch||Diagrama general de interconexión|Tester board-Diagrama general de interconexión
+CAMA-POGOS|CAMA-POGOS.kicad_sch||Cama de Pogos|Tester board-Diagrama general de interconexión-Cama de Pogos
+CARGA-ELECTRÓNICA|CARGA-ELECTRÓNICA.kicad_sch||Carga electrónica|Tester board-Diagrama general de interconexión-Carga electrónica
+CONECTORES-PRINCIPALES|CONECTORES-PRINCIPALES.kicad_sch||Conectores principales|Tester board-Diagrama general de interconexión-Conectores principales
+POTENCIA|POTENCIA.kicad_sch||DCDC BOOST 5V a 9V|Tester board-Diagrama general de interconexión-DCDC BOOST 5V a 9V
+MONITOR|MONITOR.kicad_sch||Monitor de entrada y salida|Tester board-Diagrama general de interconexión-Monitor de entrada y salida
+DAC|DAC.kicad_sch||Quad DAC|Tester board-Diagrama general de interconexión-Quad DAC
+Power - Sequencing|Power - Sequencing.kicad_sch||Power - Sequencing|Tester board-Power - Sequencing
+Revision History|Revision History.kicad_sch||Revision History|Tester board-Revision History
