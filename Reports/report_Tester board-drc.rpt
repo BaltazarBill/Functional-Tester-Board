@@ -1,5 +1,5 @@
 ** Drc report for Tester board.kicad_pcb **
-** Created on 2026-12-17T19:32:10 **
+** Created on 2026-12-17T19:43:01 **
 
 ** Found 165 DRC violations **
 [silk_over_copper]: Silkscreen clipped by solder mask (rule 'JLCPCB - Silkscreen clearance' clearance 0.1500 mm; actual 0.1404 mm)
