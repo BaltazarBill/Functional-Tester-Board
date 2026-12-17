@@ -169,3 +169,85 @@ jobs:
             --title "Functional Tester Board ${GITHUB_REF_NAME}" \
             --generate-notes \
             --draft
+
+  publish_outputs:
+    name: Publish generated documentation
+    needs: generate_outputs
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout source revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+
+      - name: Download generated documentation
+        uses: actions/download-artifact@v4
+        with:
+          name: PPS-KiBot-Documentation
+          path: ${{ runner.temp }}/kibot-docs
+
+      - name: Publish documentation
+        shell: bash
+        env:
+          DOCS_DIR: ${{ runner.temp }}/kibot-docs
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Do not publish outdated documentation
+          REMOTE_SHA=$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)
+
+          if [[ "$REMOTE_SHA" != "$GITHUB_SHA" ]]; then
+            echo "Branch has changed. Skipping outdated documentation."
+            exit 0
+          fi
+
+          # Synchronize generated directories only
+          for dir in Schematic Manufacturing 3D Reports Testing HTML KiCanvas KiRI; do
+            if [[ -d "$DOCS_DIR/$dir" ]]; then
+              mkdir -p "$dir"
+              rsync -a --delete "$DOCS_DIR/$dir/" "$dir/"
+              git add -A -- "$dir/"
+            fi
+          done
+
+          # Publish official renders only
+          mkdir -p Images
+
+          for file in \
+            "Tester board-top.png" \
+            "Tester board-bottom.png" \
+            "Tester board-angled_top.png" \
+            "Tester board-angled_bottom.png"
+          do
+            if [[ -f "$DOCS_DIR/Images/$file" ]]; then
+              cp "$DOCS_DIR/Images/$file" "Images/$file"
+              git add -- "Images/$file"
+            fi
+          done
+
+          # Publish documentation index
+          if [[ -f "$DOCS_DIR/index.html" ]]; then
+            cp "$DOCS_DIR/index.html" index.html
+            git add -- index.html
+          fi
+
+          # Commit only if documentation has changed
+          if git diff --cached --quiet; then
+            echo "No documentation changes detected."
+            exit 0
+          fi
+
+          git diff --cached --stat
+
+          git commit -m "docs: update generated KiBot documentation"
+
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

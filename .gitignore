@@ -18,3 +18,18 @@ kibot_*.kicad_pro
 **/.history/
 
 *.kicad_prl
+
+# Local validation reports and logs
+/*.rpt
+/*.log
+
+# Temporary KiBot intermediate files
+/Tester board.xml
+/Tester board-netlist.net
+
+# Local render validation
+/Images/Render-validation*.png
+
+# Local plotting and recovery backups
+/plots/
+/_restore_backup_*/

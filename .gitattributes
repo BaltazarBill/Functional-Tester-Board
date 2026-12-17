@@ -1,0 +1,13 @@
+# Scripts executed on Linux
+*.sh text eol=lf
+
+# GitHub Actions workflows
+.github/workflows/*.yaml text eol=lf
+.github/workflows/*.yml text eol=lf
+
+# Automation scripts
+docker/Dockerfile text eol=lf
+docker/patches/*.py text eol=lf
+
+# Project revision history
+CHANGELOG.md text eol=lf
