@@ -9,7 +9,7 @@
 		(at -0.3 -2.1 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "6b258e21-833c-4b48-8598-06c583f969b1")
+		(uuid "3c842126-8252-4cab-8d85-7de9c7b98f6a")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(at 0 3.05 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a72a2131-b8fa-4883-bb11-74781f90f273")
+		(uuid "928504d0-68b9-4c3c-b8f1-323532a945dd")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b562d6ab-22c6-43c5-ad31-24ada209b159")
+		(uuid "a86b7170-11fa-4be4-907d-0166caa38ec6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cfa593d7-e85b-4922-9e60-bb9bb414241e")
+		(uuid "8e8710b9-b3f6-41e3-9cfb-d254d1985618")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,7 +55,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "52bc6c6e-2250-42f5-ac12-fbaa2b70381e")
+		(uuid "585702cd-7614-4b4a-a604-524d1df02efa")
 		(effects
 			(font
 				(size 1 1)
@@ -63,14 +63,14 @@
 			)
 		)
 	)
-	(attr exclude_from_pos_files exclude_from_bom)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 	(duplicate_pad_numbers_are_jumpers no)
 	(pad "" np_thru_hole circle
 		(at 0 0)
 		(size 1.5 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
-		(uuid "09f13c28-b950-4f4a-929f-8c79ab7aad71")
+		(uuid "1c749351-cccb-4b29-afcb-e60562294ce0")
 	)
 	(embedded_fonts no)
 )

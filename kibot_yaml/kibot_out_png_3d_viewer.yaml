@@ -24,7 +24,16 @@ outputs:
     ray_tracing: @RAYTRACING@
     background1: '#FFFFFF'
     background2: '#FFFFFF'
-    force_stackup_colors: true
+    force_stackup_colors: false
+    realistic: true
+    show_soldermask: true
+    show_silkscreen: true
+    show_solderpaste: true
+    show_board_body: true
+    solder_mask: '#171717'
+    silk: '#FFFFFF'
+    copper: '#D4AF37'
+    board: '#332B16'
     orthographic: true
     transparent_background: true
     transparent_background_color: '@KEY_COLOR@'

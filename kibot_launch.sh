@@ -8,7 +8,7 @@ NC='\033[0m' # No Color
 # Default options
 variant="CHECKED"
 output_dir="."
-kibot_base="kibot"
+kibot_base='kibot -b "Tester board.kicad_pcb" -e "Tester board.kicad_sch"'
 kibot_config="-c 'kibot_yaml/kibot_main.yaml'"
 revision=""
 costs_flag=false
@@ -132,7 +132,7 @@ fi
 
 # Check KiCad version and set group command accordingly
 kicad_version=$(kicad-cli --version)
-if [[ "$kicad_version" =~ ^9\.[0-9]+\.[0-9]+$ ]]; then
+if [[ "$kicad_version" =~ ^(9|10)\. ]]; then
     all_group="all_group_k9"
 else
     all_group="all_group"
@@ -173,15 +173,15 @@ else
             ;;
         CHECKED|RELEASED|*)
             kibot_command1="$kibot_base --skip-pre set_text_variables,draw_fancy_stackup,erc,drc $kibot_config -d '$output_dir' -g variant=$variant -E REVISION='$revision' notes"
-            kibot_command2="$kibot_base $kibot_config -d '$output_dir' -g variant=$variant -E REVISION='$revision' $all_group"
+            kibot_command2="$kibot_base $kibot_config -E CHECK_ZONE_FILLS=true -d '$output_dir' -g variant=$variant -E REVISION='$revision' $all_group"
             ;;
     esac
 fi
 
 # Execute the commands
 echo -e "${GREEN}Running: $kibot_command1${NC}"
-eval $kibot_command1
+eval "$kibot_command1" || exit $?
 if [[ "$costs_flag" == false ]]; then
     echo -e "${GREEN}Running: $kibot_command2${NC}"
-    eval $kibot_command2
+    eval "$kibot_command2" || exit $?
 fi
