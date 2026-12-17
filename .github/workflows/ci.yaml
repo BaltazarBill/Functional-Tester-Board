@@ -48,6 +48,22 @@ jobs:
       - name: Download PPS KiBot image
         run: docker pull "$KIBOT_IMAGE"
 
+      - name: Determine project revision
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          REVISION=$(sed -nE '/^## \[[0-9]+\.[0-9]+\.[0-9]+\]/{s/^## \[([0-9]+\.[0-9]+\.[0-9]+)\].*/\1/;p;q;}' CHANGELOG.md)
+
+          if [[ -z "$REVISION" ]]; then
+            echo "ERROR: No valid revision found in CHANGELOG.md"
+            exit 1
+          fi
+
+          echo "KIBOT_REVISION=$REVISION" >> "$GITHUB_ENV"
+
+          echo "Project revision: $REVISION"
+
       - name: Generate documentation
         shell: bash
         env:
@@ -65,7 +81,7 @@ jobs:
             "$KIBOT_IMAGE" \
             kibot_launch.sh \
             --variant "$KIBOT_VARIANT" \
-            --version 1.0.2 \
+            --version "$KIBOT_REVISION" \
             2>&1 | tee kibot_run.log
 
       - name: Upload execution log
