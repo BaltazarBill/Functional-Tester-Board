@@ -2,9 +2,21 @@ name: CI KiCad 10
 
 on:
   workflow_dispatch:
+    inputs:
+      variant:
+        description: "KiBot generation variant"
+        required: true
+        default: CHECKED
+        type: choice
+        options:
+          - DRAFT
+          - PRELIMINARY
+          - CHECKED
+
   push:
     branches:
       - dev
+      - main
 
 permissions:
   contents: read
@@ -38,6 +50,8 @@ jobs:
 
       - name: Generate documentation
         shell: bash
+        env:
+          KIBOT_VARIANT: ${{ inputs.variant || 'CHECKED' }}
         run: |
           set -euo pipefail
 
@@ -50,7 +64,7 @@ jobs:
             --entrypoint bash \
             "$KIBOT_IMAGE" \
             kibot_launch.sh \
-            --variant CHECKED \
+            --variant "$KIBOT_VARIANT" \
             --version 1.0.2 \
             2>&1 | tee kibot_run.log
 
