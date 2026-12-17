@@ -564,7 +564,7 @@ definitions:
   DESIGNER: Baltazar Bill
 
   LOGO: 'Logos/dummy_logo.png'
-  GIT_URL: 'https://github.com/BaltazarBill/Functional-Tester-Board.git'
+  GIT_URL: 'https://github.com/BaltazarBill/Functional-Tester-Board'
 
   # Preflight ==================================================================
 
