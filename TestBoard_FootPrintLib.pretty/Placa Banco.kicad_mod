@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "4413b740-ab44-4002-9b7f-65b1a368e3a5")
+		(uuid "eefb8fd7-9484-4bbd-a0c5-0fcebba32745")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7aae0d6f-782a-4bea-94c8-2b60919e61ec")
+		(uuid "cbf1015b-48ce-462c-85ae-8fd577549dc6")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2279e0d2-dbe6-4b8f-b803-964f87d09bee")
+		(uuid "9d7b8f43-758e-4b5e-a3a3-d2bc7e1d9010")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "66fa459a-5763-40bc-9f1a-d83cdf5a5b33")
+		(uuid "95a0ac77-86d1-4169-a084-79cf6a7c75e9")
 		(effects
 			(font
 				(size 1 1)
@@ -65,7 +65,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "3d9cb714-f913-473f-b5e2-39a4abd239e6")
+		(uuid "88fac3b5-12ef-431c-b847-8054ef7f2cea")
 	)
 	(fp_line
 		(start 0 1)
@@ -75,13 +75,13 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "1e668a47-add4-4dee-9f08-e6b90ee268b8")
+		(uuid "d881a07e-5e06-4197-a55d-ca8d043625f5")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 4.2 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "abf67736-9fba-4386-9083-699d0ef6d971")
+		(uuid "3474a48e-ce99-407f-91e9-72da50c79c89")
 		(effects
 			(font
 				(size 1 1)
@@ -90,15 +90,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3D_Models/Placa_Banco.step"
-		(offset
-			(xyz 0 0 -15)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 -0)
-		)
-	)
 )

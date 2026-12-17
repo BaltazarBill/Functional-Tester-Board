@@ -539,20 +539,20 @@
 	)
 	(tbtext "${BOARD_NAME} ${TITLE} Document"
 		(name "")
-		(pos 392.989 267.502)
+		(pos 8 8 ltcorner)
 		(font
 			(face "Times New Roman")
 			(size 4 4) bold)
 	)
 	(tbtext "${LAYER}"
 		(name "")
-		(pos 200.632 220.607)
+		(pos 8 18 ltcorner)
 		(font
 			(face "Times New Roman")
 			(size 3.226 3.226) bold
 			(color 0 0 0 1)
 		)
-		(justify center)
+		(justify left)
 	)
 	(tbtext "${GIT_HASH_PCB}"
 		(name "")

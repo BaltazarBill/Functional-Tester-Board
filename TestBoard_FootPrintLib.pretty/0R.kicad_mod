@@ -1,0 +1,122 @@
+(footprint "0R"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3b7553b0-199b-4a4c-b763-c0b84dcedef1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0R"
+		(at 0 1.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e7810caa-8b61-45ef-a850-cf1ff0a3d910")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C95177.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62f6a46a-670f-48dd-9a68-6cc5e71e0c60")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "RES 0Ω ±5% 100mW 0603"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a94195ec-c724-4863-a004-b8132123ab30")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.2 -0.6)
+		(end 1.2 0.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1a641002-3f8f-41db-821c-489e8ce51d27")
+	)
+	(fp_rect
+		(start -1.2 -0.6)
+		(end 1.2 0.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "eb6277ed-f858-4e25-a42f-e721f70ad629")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "979896a0-b735-478b-9206-6231d3d6abe6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.85 0)
+		(size 0.5 1)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.15)
+		(chamfer_ratio 0.2)
+		(chamfer)
+		(uuid "7499826c-2f87-4647-9a16-8888862a2c4f")
+	)
+	(pad "2" smd roundrect
+		(at 0.85 0)
+		(size 0.5 1)
+		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
+		(roundrect_rratio 0.125)
+		(chamfer_ratio 0.2)
+		(chamfer)
+		(uuid "85efe5a9-ff4b-4874-ad1f-6cae1ea88b7c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D_Models/CRCW060310K0FKECC.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

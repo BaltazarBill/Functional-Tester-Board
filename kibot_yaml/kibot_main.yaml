@@ -443,7 +443,7 @@ import:
       VIEW: bottom
       ROTATE_X: @3D_VIEWER_ROT_X@
       ROTATE_Y: @3D_VIEWER_ROT_Y@
-      ROTATE_Z: -@3D_VIEWER_ROT_Z@
+      ROTATE_Z: 1
       ZOOM: @3D_VIEWER_ZOOM@
       KEY_COLOR: '@KEY_COLOR@'
 
@@ -589,7 +589,7 @@ definitions:
   # Schematic parameters =======================================================
 
   COLOR_THEME: Altium_Theme
-  SHEET_WKS: ${KIPRJMOD}/Templates/KDT_Template_PCB_GIT_A4.kicad_wks
+  SHEET_WKS: ${KIPRJMOD}/Templates/KDT_Template_PCB_GIT_A3.kicad_wks
   FAB_SCALING: 1
   ASSEMBLY_SCALING: 1
 
@@ -599,9 +599,9 @@ definitions:
 
   # 3D Viewer rotations (in steps) =============================================
 
-  3D_VIEWER_ROT_X: 2
-  3D_VIEWER_ROT_Y: -1
-  3D_VIEWER_ROT_Z: 1
+  3D_VIEWER_ROT_X: -2
+  3D_VIEWER_ROT_Y: 1
+  3D_VIEWER_ROT_Z: -1
   3D_VIEWER_ZOOM: -1
   KEY_COLOR: '#00FF00' # Background color to remove. Use a color different from your PCB
 

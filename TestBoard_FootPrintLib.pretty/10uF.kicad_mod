@@ -7,7 +7,7 @@
 		(at 0 -3.3 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "1cccb6ed-267d-4b8f-be08-2583380d8e28")
+		(uuid "c61ddd63-cb2c-49ac-9e3c-f490c2e2871b")
 		(effects
 			(font
 				(size 1 1)
@@ -15,11 +15,11 @@
 			)
 		)
 	)
-	(property "Value" "1206"
+	(property "Value" "0603"
 		(at 0 -1.8 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "f212ca7e-68c3-45fe-afe3-ae9063385730")
+		(uuid "88151eb8-be58-436a-8299-36908ff9b76e")
 		(effects
 			(font
 				(size 1 1)
@@ -27,12 +27,12 @@
 			)
 		)
 	)
-	(property "Datasheet" "https://www.lcsc.com/datasheet/C89632.pdf"
+	(property "Datasheet" "https://www.lcsc.com/datasheet/C342847.pdf"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "45166b8a-2ad7-420c-8ea0-80e93e133d0d")
+		(uuid "aaabdc5c-ac2e-459f-a49c-61b3832513cc")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f5b18314-13fb-478b-8dbc-d58913d0c474")
+		(uuid "965d945b-ebb2-488a-8702-5cf1cbb1e157")
 		(effects
 			(font
 				(size 1 1)
@@ -56,8 +56,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
-		(start -2.7 -1.1)
-		(end 2.7 1.1)
+		(start -1.2 -0.6)
+		(end 1.2 0.6)
 		(radius 0.1)
 		(stroke
 			(width 0.1)
@@ -65,24 +65,24 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "0676d322-50b1-43d6-9057-e9a12e52d2bc")
+		(uuid "e2821fa7-b5e8-4315-9d5f-aec6682ca694")
 	)
 	(fp_rect
-		(start -2.7 -1.1)
-		(end 2.7 1.1)
+		(start -1.2 -0.6)
+		(end 1.2 0.6)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "726ccf0b-519a-4eaa-8242-75ddd3e9dd6c")
+		(uuid "37bbac5a-39c7-4ffe-9957-5b9b2f278d95")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 1.9 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "797466f0-447d-4dd1-8287-e0722229af25")
+		(uuid "168703c9-863b-48e8-abcc-c6c6c25901e1")
 		(effects
 			(font
 				(size 1 1)
@@ -91,29 +91,29 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -1.7 0)
-		(size 1.6 1.8)
+		(at -0.85 0)
+		(size 0.5 1)
 		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "d4c974b0-f332-4f78-9776-5e45417086a4")
+		(uuid "85367ac8-be9c-4ac3-9794-8256c7ba8710")
 	)
 	(pad "2" smd roundrect
-		(at 1.7 0)
-		(size 1.6 1.8)
+		(at 0.85 0)
+		(size 0.5 1)
 		(layers "F.Cu" "F.Mask" "F.Adhes" "F.Paste")
 		(roundrect_rratio 0.15)
-		(uuid "79cd97da-c98a-45b5-8589-cadf257acab4")
+		(uuid "072db486-117b-4ad2-a4a2-ac623c93640b")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3D_Models/CL31B106KBHNNNE.STEP"
+	(model "${KIPRJMOD}/3D_Models/CRCW060310K0FKECC.STEP"
 		(offset
-			(xyz 0 -0.87 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz -90 -0 -0)
 		)
 	)
 )

@@ -5,7 +5,7 @@
 	(uuid "f9e05184-c88b-4a88-ae9c-ab2bdb32be7c")
 	(paper "A3")
 	(title_block
-		(date "2025-01-12")
+		(date "2026-12-14")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -1712,56 +1712,7 @@
 		(uuid "dee96870-b977-4804-a805-318fe8afe5f2")
 	)
 	(sheet
-		(at 340.36 313.69)
-		(size 35.56 5.08)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5fb05893-0da3-4f58-a52b-cb6d6f4cb80b")
-		(property "Sheetname" "Power - Sequencing"
-			(at 340.36 312.6609 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Times New Roman")
-					(size 1.905 1.905)
-					(bold yes)
-					(color 0 0 0 1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Power - Sequencing.kicad_sch"
-			(at 341.63 314.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Arial")
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Tester board"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "12")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 340.36 302.26)
+		(at 342.646 302.768)
 		(size 35.56 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1776,7 +1727,7 @@
 		)
 		(uuid "6e125bd6-2f99-4e5d-b3ea-4899f4540739")
 		(property "Sheetname" "Revision History"
-			(at 340.36 300.99 0)
+			(at 342.646 301.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1790,7 +1741,7 @@
 			)
 		)
 		(property "Sheetfile" "Revision History.kicad_sch"
-			(at 340.995 303.53 0)
+			(at 343.281 304.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1804,62 +1755,13 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "11")
+					(page "8")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 299.72 302.26)
-		(size 35.56 5.08)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "82da9dbf-ba38-4d08-ba35-a220fa2963b1")
-		(property "Sheetname" "Diagrama en bloques"
-			(at 299.72 301.2309 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Times New Roman")
-					(size 1.905 1.905)
-					(bold yes)
-					(color 0 0 0 1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Block Diagram.kicad_sch"
-			(at 300.99 303.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Arial")
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Tester board"
-				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 299.72 313.69)
+		(at 298.958 302.514)
 		(size 35.56 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1874,7 +1776,7 @@
 		)
 		(uuid "c5103ceb-5325-4a84-a025-9638a412984e")
 		(property "Sheetname" "Diagrama general de interconexión"
-			(at 299.72 312.6609 0)
+			(at 298.958 301.4849 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1888,7 +1790,7 @@
 			)
 		)
 		(property "Sheetfile" "Project Architecture.kicad_sch"
-			(at 300.99 314.96 0)
+			(at 300.228 303.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1902,7 +1804,7 @@
 		(instances
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
-					(page "3")
+					(page "2")
 				)
 			)
 		)

@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "f8daf42d-2fdb-473f-92c6-9ace0149ccd4")
 	(paper "A4")
+	(title_block
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
 	(lib_symbols
 		(symbol "TesterBoard_SchemSymLib:0.1uF"
 			(exclude_from_sim no)
@@ -42,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C24497.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C56476.pdf"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -53,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 100nF 50V X7R 1206"
+			(property "Description" "CAP CER 100nF 50V X7R 0603"
 				(at 0 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -64,7 +68,7 @@
 					)
 				)
 			)
-			(property "LCSC #" "C24497"
+			(property "LCSC #" "C56476"
 				(at 0 -8.128 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -75,7 +79,7 @@
 					)
 				)
 			)
-			(property "MPN" "CL31B104KBCNNNC"
+			(property "MPN" "C1608X7R1H104KT000N"
 				(at 0 -9.906 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -86,7 +90,7 @@
 					)
 				)
 			)
-			(property "Farbicante" "Samsung Electro-Mechanics"
+			(property "Farbicante" "TDK"
 				(at 0 -7.874 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -124,7 +128,7 @@
 				)
 			)
 			(symbol "0.1uF_1_1"
-				(pin input line
+				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
 					(name ""
@@ -142,10 +146,182 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TesterBoard_SchemSymLib:0R"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0R"
+				(at 0 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TestBoard_FootPrintLib:0R"
+				(at 0 -11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C95177.pdf"
+				(at -0.254 -9.398 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RES 0Ω ±5% 100mW 0603"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC #" "C95177"
+				(at 0 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0603JR-070RL"
+				(at 0 -5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Fabricante" "YAGEO"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0R_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.016) (xy -2.54 1.016) (xy -1.524 -1.016) (xy -1.524 1.016) (xy -0.508 -1.016) (xy -0.508 1.016)
+						(xy 0.508 -1.016) (xy 0.508 1.016) (xy 1.524 -1.016) (xy 1.524 1.016) (xy 2.54 -1.016) (xy 2.54 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0R_1_1"
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -200,7 +376,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C89632.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C342847.pdf"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -211,7 +387,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 10uF 50V X7R 1206"
+			(property "Description" "CAP CER 10uF 6.3V X7S 0603"
 				(at 0 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -222,7 +398,7 @@
 					)
 				)
 			)
-			(property "LCSC #" "C89632"
+			(property "LCSC #" "C342847"
 				(at 0 -9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -233,7 +409,7 @@
 					)
 				)
 			)
-			(property "MPN" "CL31B106KBHNNNE"
+			(property "MPN" "C1608X7S0J106MT000E"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -244,7 +420,7 @@
 					)
 				)
 			)
-			(property "Farbicante" "Samsung Electro-Mechanics"
+			(property "Farbicante" "TDK"
 				(at 0 -7.874 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -282,7 +458,7 @@
 				)
 			)
 			(symbol "10uF_1_1"
-				(pin input line
+				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
 					(name ""
@@ -300,7 +476,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
 					(name ""
@@ -358,7 +534,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C16196254.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C342905.pdf"
 				(at 0 -4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -369,7 +545,7 @@
 					)
 				)
 			)
-			(property "Description" "1nF X7R ±10% 2kV 1206 Ceramic Capacitors RoHS"
+			(property "Description" "CAP CER 1nF 100V X7R 0603"
 				(at 0 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -380,7 +556,7 @@
 					)
 				)
 			)
-			(property "LCSC #" "C16196254"
+			(property "LCSC #" "C342905"
 				(at 0 -7.874 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -391,7 +567,7 @@
 					)
 				)
 			)
-			(property "MPN" "CL31B102KJHNNNE"
+			(property "MPN" "CGA3E2X7R2A102KT0Y0N"
 				(at 0 -9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -402,7 +578,7 @@
 					)
 				)
 			)
-			(property "Farbicante" "Samsung Electro-Mechanics"
+			(property "Farbicante" "TDK"
 				(at 0 -7.874 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -440,7 +616,7 @@
 				)
 			)
 			(symbol "1nF_1_1"
-				(pin input line
+				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
 					(name ""
@@ -458,7 +634,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
 					(name ""
@@ -943,7 +1119,7 @@
 				)
 			)
 			(symbol "R10K_1_1"
-				(pin input line
+				(pin passive line
 					(at -6.35 0 0)
 					(length 2.54)
 					(name "1"
@@ -961,7 +1137,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 6.35 0 180)
 					(length 2.54)
 					(name "2"
@@ -1286,8 +1462,8 @@
 	)
 	(text_box "LAYOUT NOTE:\nUbicar C8 próximo a los terminales VCC y VSS de U1, minimizando el área del lazo de desacoplamiento."
 		(exclude_from_sim no)
-		(at 73.66 124.46 0)
-		(size 30.48 20.32)
+		(at 64.008 124.968 0)
+		(size 30.48 19.4504)
 		(margins 2.25 2.25 2.25 2.25)
 		(stroke
 			(width 1.5)
@@ -1425,10 +1601,10 @@
 		)
 		(uuid "ac8524e1-094e-4738-8e90-b0769dcf76e4")
 	)
-	(text_box "DESIGN NOTE:\nLDAC conectado permanentemente a GND para actualizar las salidas mediante I²C, sin requerir señales adicionales del microcontrolador."
+	(text_box "DESIGN NOTE:\nLDAC# configurable mediante puentes de 0 Ω. Permite la actualización de las salidas mediante I²C (LDAC# conectado a GND) o la actualización sincronizada por hardware mediante una señal externa de control, con pull-up a VCC. Implementar únicamente uno de los dos puentes de configuración."
 		(exclude_from_sim no)
-		(at 73.66 96.52 0)
-		(size 30.48 21.4704)
+		(at 64.008 82.55 0)
+		(size 30.48 36.5904)
 		(margins 2 2 2 2)
 		(stroke
 			(width 1)
@@ -1478,16 +1654,16 @@
 		(uuid "12aae9b3-098a-4cea-9157-4c591ec94d7f")
 	)
 	(junction
-		(at 218.44 85.09)
+		(at 101.6 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42143b51-5bbb-450d-a8ea-8251b6e4259a")
+		(uuid "362ced83-4903-4d75-a5b4-597092f26bdd")
 	)
 	(junction
-		(at 208.28 91.44)
+		(at 121.92 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5aee0c84-4459-41be-8db3-31c7c74f67ec")
+		(uuid "59a3997a-9f2a-417a-b55c-36654b61366f")
 	)
 	(junction
 		(at 111.76 87.63)
@@ -1507,17 +1683,11 @@
 		(color 0 0 0 0)
 		(uuid "ec3fbeb8-b8cb-4b64-a60e-e7cd44132cd9")
 	)
-	(no_connect
-		(at 222.25 85.09)
-		(uuid "28a349c2-a4a7-42d1-b552-75d9973a81fd")
-	)
-	(no_connect
-		(at 222.25 91.44)
-		(uuid "3b91706a-10eb-4838-a072-abc4a0d2a985")
-	)
-	(no_connect
-		(at 143.51 105.41)
-		(uuid "c73f7a92-4edf-48c8-9425-b9606977a6b4")
+	(junction
+		(at 111.76 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef5608d5-4ee8-4f98-af81-74c1c814aff5")
 	)
 	(bus_entry
 		(at 44.45 99.06)
@@ -1539,7 +1709,17 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 110.49) (xy 132.08 127)
+			(xy 101.6 106.68) (xy 101.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03c6dfb7-4747-4268-ad5b-93f3bb1b0517")
+	)
+	(wire
+		(pts
+			(xy 140.97 110.49) (xy 140.97 127)
 		)
 		(stroke
 			(width 0)
@@ -1549,7 +1729,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 110.49) (xy 132.08 110.49)
+			(xy 143.51 110.49) (xy 140.97 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1566,6 +1746,16 @@
 			(type default)
 		)
 		(uuid "11202384-8ff1-4759-8521-643d8b9aa152")
+	)
+	(wire
+		(pts
+			(xy 184.15 91.44) (xy 208.28 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16af6490-6009-4665-aa44-5c09537b96ac")
 	)
 	(wire
 		(pts
@@ -1596,16 +1786,6 @@
 			(type default)
 		)
 		(uuid "1d4496b4-33a0-4199-979e-9c9f56b3bd56")
-	)
-	(wire
-		(pts
-			(xy 184.15 85.09) (xy 222.25 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "260fe09d-8931-4299-918e-4c505216579b")
 	)
 	(wire
 		(pts
@@ -1669,6 +1849,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 119.38) (xy 121.92 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49f63d7c-455d-4eb8-a80a-d9eb09efbf5c")
+	)
+	(wire
+		(pts
 			(xy 121.92 80.01) (xy 121.92 91.44)
 		)
 		(stroke
@@ -1699,6 +1889,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 121.92) (xy 101.6 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a860243-06bd-4c21-969b-d822c5001b24")
+	)
+	(wire
+		(pts
 			(xy 46.99 101.6) (xy 50.8 101.6)
 		)
 		(stroke
@@ -1706,6 +1906,16 @@
 			(type default)
 		)
 		(uuid "679d13c8-ed2b-4b50-a24b-b1d71ab3cb06")
+	)
+	(wire
+		(pts
+			(xy 101.6 119.38) (xy 101.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67aafbe8-979f-4ea3-9ac1-07040c45162b")
 	)
 	(wire
 		(pts
@@ -1719,23 +1929,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 101.6) (xy 121.92 101.6)
+			(xy 111.76 101.6) (xy 143.51 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6a27a6a9-e7d8-49db-bc15-9688a4687f74")
-	)
-	(wire
-		(pts
-			(xy 184.15 91.44) (xy 222.25 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d4075a0-3c56-4706-9924-3003cf77a20c")
 	)
 	(wire
 		(pts
@@ -1757,6 +1957,27 @@
 		)
 		(uuid "715b812e-fd28-4baa-a17d-299b790f44a9")
 	)
+	(polyline
+		(pts
+			(xy 102.87 109.728) (xy 100.33 116.078)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "76423ff7-d75b-4b0f-8e50-2c7e36b680c7")
+	)
+	(wire
+		(pts
+			(xy 101.6 137.16) (xy 101.6 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77cbe56e-d319-4a37-9c6c-7a61001f1d66")
+	)
 	(wire
 		(pts
 			(xy 208.28 121.92) (xy 208.28 127)
@@ -1769,6 +1990,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 101.6) (xy 111.76 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a27e36d-9e87-4384-8151-24a7229bad68")
+	)
+	(wire
+		(pts
 			(xy 101.6 87.63) (xy 111.76 87.63)
 		)
 		(stroke
@@ -1776,6 +2007,17 @@
 			(type default)
 		)
 		(uuid "8442379e-e868-4c8b-8625-d167c85c29f4")
+	)
+	(polyline
+		(pts
+			(xy 123.19 109.728) (xy 120.65 116.078)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "8a0e7859-8deb-4597-828f-66f4f9a393d5")
 	)
 	(wire
 		(pts
@@ -1789,6 +2031,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 121.92) (xy 121.92 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e43d1d-ba65-437c-914f-40f12f799586")
+	)
+	(wire
+		(pts
 			(xy 46.99 96.52) (xy 50.8 96.52)
 		)
 		(stroke
@@ -1799,6 +2051,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 119.38) (xy 111.76 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aee58072-bb74-4301-9516-345eaa7fce9d")
+	)
+	(wire
+		(pts
 			(xy 198.12 101.6) (xy 198.12 114.3)
 		)
 		(stroke
@@ -1806,6 +2068,16 @@
 			(type default)
 		)
 		(uuid "aee98fab-f787-4bbe-8b4b-3dec382468d0")
+	)
+	(wire
+		(pts
+			(xy 93.98 121.92) (xy 101.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af9b046d-eeef-4311-98d2-a13f2d9b1732")
 	)
 	(wire
 		(pts
@@ -1827,15 +2099,37 @@
 		)
 		(uuid "c42fcdb8-2a14-489d-834f-fac55f0da111")
 	)
+	(polyline
+		(pts
+			(xy 113.03 109.728) (xy 110.49 116.078)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "c4b85706-1628-47ba-8f42-fc8c1c4055d6")
+	)
 	(wire
 		(pts
-			(xy 121.92 101.6) (xy 121.92 127)
+			(xy 121.92 121.92) (xy 128.27 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c59ccd93-135c-4cc2-85e8-bbaa7299f42d")
+		(uuid "c610bb65-33c2-47b1-8126-3bd04e1c052b")
+	)
+	(polyline
+		(pts
+			(xy 100.33 109.728) (xy 102.87 116.078)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "c6d99791-93a8-455d-ac88-28440b9cd4a5")
 	)
 	(wire
 		(pts
@@ -1846,6 +2140,17 @@
 			(type default)
 		)
 		(uuid "cc6f6995-ac7e-4468-85fc-7239add620ae")
+	)
+	(polyline
+		(pts
+			(xy 110.49 109.728) (xy 113.03 116.078)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "ceef2642-32a2-47d6-a38e-954d128fa6d5")
 	)
 	(wire
 		(pts
@@ -1869,6 +2174,26 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 105.41) (xy 121.92 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc2f2256-e201-4bbf-ab9e-b4661425524a")
+	)
+	(wire
+		(pts
+			(xy 111.76 101.6) (xy 111.76 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df02f871-3600-4650-bbf5-5e015f20bae0")
+	)
+	(wire
+		(pts
 			(xy 121.92 91.44) (xy 143.51 91.44)
 		)
 		(stroke
@@ -1879,6 +2204,37 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 85.09) (xy 218.44 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e97af406-b1b3-4432-9650-c1177b7a1523")
+	)
+	(polyline
+		(pts
+			(xy 120.65 109.728) (xy 123.19 116.078)
+		)
+		(stroke
+			(width 1)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "ec515516-402e-4367-a1af-fdf0e294d9e5")
+	)
+	(wire
+		(pts
+			(xy 121.92 137.16) (xy 121.92 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e29193-7d61-43b1-84e1-df3a88f03935")
+	)
+	(wire
+		(pts
 			(xy 53.34 127) (xy 53.34 129.54)
 		)
 		(stroke
@@ -1886,6 +2242,16 @@
 			(type default)
 		)
 		(uuid "f3dfff9f-c383-4bf6-9807-69b05e3d4043")
+	)
+	(wire
+		(pts
+			(xy 143.51 105.41) (xy 121.92 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f83d2621-b72a-4749-9135-e8b8c3b0be2a")
 	)
 	(wire
 		(pts
@@ -2009,6 +2375,32 @@
 		)
 		(uuid "ad900b04-c3af-4428-bca7-7ee5c959219f")
 	)
+	(hierarchical_label "LDAC#"
+		(shape input)
+		(at 93.98 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "bcc59716-3309-41c3-81ed-faae6ac32a80")
+	)
+	(hierarchical_label "RDY{slash}BSY#"
+		(shape output)
+		(at 128.27 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "df173072-5b2a-418c-b42a-0450b6d8d4e6")
+	)
 	(hierarchical_label "ANALOG1"
 		(shape output)
 		(at 222.25 101.6 0)
@@ -2101,6 +2493,121 @@
 		)
 	)
 	(symbol
+		(lib_id "TesterBoard_SchemSymLib:0R")
+		(at 111.76 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "11554f6f-f470-47bd-aee8-1b0568a15082")
+		(property "Reference" "R19"
+			(at 114.046 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 114.3 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:0R"
+			(at 100.584 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95177.pdf"
+			(at 102.362 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 0Ω ±5% 100mW 0603"
+			(at 104.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C95177"
+			(at 109.728 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 106.172 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "YAGEO"
+			(at 107.95 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b8cdf462-4a41-4fd1-b208-c4e18b89b73b")
+		)
+		(pin "1"
+			(uuid "dbed10bf-dc0e-4518-a5f1-ea15bcee0df2")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "TesterBoard_SchemSymLib:10uF")
 		(at 41.91 133.35 270)
 		(unit 1)
@@ -2145,7 +2652,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C89632.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C342847.pdf"
 			(at 37.846 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2156,7 +2663,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10uF 50V X7R 1206"
+		(property "Description" "CAP CER 10uF 6.3V X7S 0603"
 			(at 35.814 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2167,7 +2674,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C89632"
+		(property "LCSC #" "C342847"
 			(at 32.258 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2178,7 +2685,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "C1608X7S0J106MT000E"
 			(at 30.48 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2189,7 +2696,7 @@
 				)
 			)
 		)
-		(property "Farbicante" "Samsung Electro-Mechanics"
+		(property "Farbicante" "TDK"
 			(at 34.036 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2217,7 +2724,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 132.08 127 0)
+		(at 140.97 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2228,7 +2735,7 @@
 		(fields_autoplaced yes)
 		(uuid "3c5ea69d-362f-4d92-8429-45f6aaa956e6")
 		(property "Reference" "#PWR3"
-			(at 132.08 133.35 0)
+			(at 140.97 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2239,7 +2746,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 132.08 0)
+			(at 140.97 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2249,7 +2756,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 127 0)
+			(at 140.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2260,7 +2767,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 127 0)
+			(at 140.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2271,7 +2778,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 132.08 127 0)
+			(at 140.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2416,7 +2923,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C16196254.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C342905.pdf"
 			(at 204.216 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2427,7 +2934,7 @@
 				)
 			)
 		)
-		(property "Description" "1nF X7R ±10% 2kV 1206 Ceramic Capacitors RoHS"
+		(property "Description" "CAP CER 1nF 100V X7R 0603"
 			(at 202.184 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2438,7 +2945,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C16196254"
+		(property "LCSC #" "C342905"
 			(at 200.406 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2449,7 +2956,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B102KJHNNNE"
+		(property "MPN" "CGA3E2X7R2A102KT0Y0N"
 			(at 198.628 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2460,7 +2967,7 @@
 				)
 			)
 		)
-		(property "Farbicante" "Samsung Electro-Mechanics"
+		(property "Farbicante" "TDK"
 			(at 200.406 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2531,7 +3038,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C16196254.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C342905.pdf"
 			(at 214.376 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2542,7 +3049,7 @@
 				)
 			)
 		)
-		(property "Description" "1nF X7R ±10% 2kV 1206 Ceramic Capacitors RoHS"
+		(property "Description" "CAP CER 1nF 100V X7R 0603"
 			(at 212.344 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2553,7 +3060,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C16196254"
+		(property "LCSC #" "C342905"
 			(at 210.566 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2564,7 +3071,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B102KJHNNNE"
+		(property "MPN" "CGA3E2X7R2A102KT0Y0N"
 			(at 208.788 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2575,7 +3082,7 @@
 				)
 			)
 		)
-		(property "Farbicante" "Samsung Electro-Mechanics"
+		(property "Farbicante" "TDK"
 			(at 210.566 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2646,7 +3153,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C24497.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C56476.pdf"
 			(at 49.276 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2657,7 +3164,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 1206"
+		(property "Description" "CAP CER 100nF 50V X7R 0603"
 			(at 47.244 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2668,7 +3175,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C24497"
+		(property "LCSC #" "C56476"
 			(at 45.212 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2679,7 +3186,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B104KBCNNNC"
+		(property "MPN" "C1608X7R1H104KT000N"
 			(at 43.434 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2690,7 +3197,7 @@
 				)
 			)
 		)
-		(property "Farbicante" "Samsung Electro-Mechanics"
+		(property "Farbicante" "TDK"
 			(at 45.466 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -3066,6 +3573,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 101.6 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55ecacbf-b45f-4b60-80bb-709e38a82378")
+		(property "Reference" "#PWR35"
+			(at 101.6 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 101.6 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e04a30ba-2284-4064-beb3-72ac6fe1f260")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "#PWR35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 198.12 127 0)
 		(unit 1)
@@ -3144,6 +3729,121 @@
 		)
 	)
 	(symbol
+		(lib_id "TesterBoard_SchemSymLib:0R")
+		(at 101.6 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "6f67b262-3fa6-4984-8037-a185be30c62b")
+		(property "Reference" "R34"
+			(at 103.886 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 104.14 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:0R"
+			(at 90.424 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95177.pdf"
+			(at 92.202 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 0Ω ±5% 100mW 0603"
+			(at 93.98 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C95177"
+			(at 99.568 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 96.012 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "YAGEO"
+			(at 97.79 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9c4f514c-0006-4cf3-9df1-a09aa8c101c4")
+		)
+		(pin "1"
+			(uuid "bf00aaa8-40c5-4d12-a4db-d3c4edae408a")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 49.53 52.07 0)
 		(unit 1)
@@ -3216,6 +3916,84 @@
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
 					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 121.92 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8123e2f2-470d-4123-90ec-70bb15c1b42b")
+		(property "Reference" "#PWR34"
+			(at 121.92 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 121.92 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 121.92 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a98d14ec-e361-4ad1-a2b9-177c06f33c3f")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "#PWR34")
 					(unit 1)
 				)
 			)
@@ -3415,6 +4193,121 @@
 		)
 	)
 	(symbol
+		(lib_id "TesterBoard_SchemSymLib:R10K")
+		(at 101.6 130.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f80b260-51d5-4a2e-8afb-aa4ff5d108a3")
+		(property "Reference" "R35"
+			(at 104.14 129.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R10K"
+			(at 104.14 132.0799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:R10K"
+			(at 89.154 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906982.pdf"
+			(at 97.536 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 10kΩ ±1% 100mW 0603"
+			(at 95.758 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS #" "C2906982"
+			(at 90.932 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 93.98 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "FOJAN"
+			(at 92.456 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e34372f5-d126-4299-b386-06fac90ddee7")
+		)
+		(pin "2"
+			(uuid "736a02f1-74f8-4748-9081-1f3ed46eb9e8")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "TesterBoard_SchemSymLib:MCP4728")
 		(at 163.83 96.52 0)
 		(unit 1)
@@ -3596,7 +4489,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C16196254.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C342905.pdf"
 			(at 194.056 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3607,7 +4500,7 @@
 				)
 			)
 		)
-		(property "Description" "1nF X7R ±10% 2kV 1206 Ceramic Capacitors RoHS"
+		(property "Description" "CAP CER 1nF 100V X7R 0603"
 			(at 192.024 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3618,7 +4511,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C16196254"
+		(property "LCSC #" "C342905"
 			(at 190.246 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3629,7 +4522,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B102KJHNNNE"
+		(property "MPN" "CGA3E2X7R2A102KT0Y0N"
 			(at 188.468 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3640,7 +4533,7 @@
 				)
 			)
 		)
-		(property "Farbicante" "Samsung Electro-Mechanics"
+		(property "Farbicante" "TDK"
 			(at 190.246 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3739,6 +4632,121 @@
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
 					(reference "#PWR6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TesterBoard_SchemSymLib:R10K")
+		(at 121.92 130.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7b73c73-d256-49f5-bfcd-af56058fa821")
+		(property "Reference" "R33"
+			(at 124.46 129.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R10K"
+			(at 124.46 132.0799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:R10K"
+			(at 109.474 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2906982.pdf"
+			(at 117.856 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 10kΩ ±1% 100mW 0603"
+			(at 116.078 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS #" "C2906982"
+			(at 111.252 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FRC0603F1002TS"
+			(at 114.3 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "FOJAN"
+			(at 112.776 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97588e9d-f7b3-46c8-b5ad-3d4324d80d80")
+		)
+		(pin "2"
+			(uuid "d4b85ac1-bd46-417a-8340-59862d86d90d")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -3902,7 +4910,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 127 0)
+		(at 111.76 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3913,7 +4921,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc0e6c2c-109a-4a3b-9a6e-a7c0520ee9a9")
 		(property "Reference" "#PWR4"
-			(at 121.92 133.35 0)
+			(at 111.76 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +4932,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 132.08 0)
+			(at 111.76 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3934,7 +4942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 127 0)
+			(at 111.76 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3945,7 +4953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 127 0)
+			(at 111.76 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3956,7 +4964,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 127 0)
+			(at 111.76 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3973,6 +4981,121 @@
 			(project "Tester board"
 				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
 					(reference "#PWR4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TesterBoard_SchemSymLib:0R")
+		(at 121.92 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "d5bbd051-aff7-4941-93cc-898f66d99930")
+		(property "Reference" "R32"
+			(at 124.206 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 124.46 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestBoard_FootPrintLib:0R"
+			(at 110.744 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C95177.pdf"
+			(at 112.522 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 0Ω ±5% 100mW 0603"
+			(at 114.3 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC #" "C95177"
+			(at 119.888 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 116.332 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricante" "YAGEO"
+			(at 118.11 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2be5bc1a-f24f-443a-9823-d2e08b5afb79")
+		)
+		(pin "1"
+			(uuid "c59c13ee-0c23-4486-a465-8a15fb804a0b")
+		)
+		(instances
+			(project "Tester board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/15fb5858-7f0d-4e7b-8f20-dd6cbe044261"
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -4023,7 +5146,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C16196254.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C342905.pdf"
 			(at 183.896 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4034,7 +5157,7 @@
 				)
 			)
 		)
-		(property "Description" "1nF X7R ±10% 2kV 1206 Ceramic Capacitors RoHS"
+		(property "Description" "CAP CER 1nF 100V X7R 0603"
 			(at 181.864 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4045,7 +5168,7 @@
 				)
 			)
 		)
-		(property "LCSC #" "C16196254"
+		(property "LCSC #" "C342905"
 			(at 180.086 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4056,7 +5179,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B102KJHNNNE"
+		(property "MPN" "CGA3E2X7R2A102KT0Y0N"
 			(at 178.308 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4067,7 +5190,7 @@
 				)
 			)
 		)
-		(property "Farbicante" "Samsung Electro-Mechanics"
+		(property "Farbicante" "TDK"
 			(at 180.086 118.11 0)
 			(hide yes)
 			(show_name no)

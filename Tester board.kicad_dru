@@ -34,15 +34,15 @@
 
 (rule "JLCPCB - Minimum via diameter"
     (condition "A.Type == 'Via'")
-    (constraint via_diameter (min 0.60mm)))
+    (constraint via_diameter (min 0.45mm)))
 
 (rule "JLCPCB - Minimum via drill"
     (condition "A.Type == 'Via'")
-    (constraint hole_size (min 0.30mm)))
+    (constraint hole_size (min 0.20mm)))
 
 (rule "JLCPCB - Minimum via annular ring"
     (condition "A.Type == 'Via'")
-    (constraint annular_width (min 0.15mm)))
+    (constraint annular_width (min 0.10mm)))
 
 
 # ==================== PLATED THROUGH HOLES ==================
@@ -114,6 +114,20 @@
 
 (rule "JLCPCB - Silkscreen clearance"
     (constraint silk_clearance (min 0.15mm)))
+
+
+# Thermal relief holes courtyard exception
+(rule "Thermal relief holes courtyard exclusion"
+    (constraint courtyard_clearance (min -1mm))
+    (condition "A.Library_Link == 'MountingHole:MountingHole_2.1mm' || B.Library_Link == 'MountingHole:MountingHole_2.1mm'")
+)
+
+
+# Intentional LDAC configuration selector overlap
+(rule "LDAC selector courtyard overlap"
+    (constraint courtyard_clearance (min -1mm))
+    (condition "((A.Reference == 'R19') && (B.Reference == 'R34')) || ((A.Reference == 'R34') && (B.Reference == 'R19'))")
+)
 
 
 # ==================== END OF RULES ===========================

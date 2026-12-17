@@ -33,6 +33,29 @@
 		)
 		(uuid "0c062e2b-2be1-4307-b752-045c211787f4")
 	)
+	(text_box "2026-12-04"
+		(exclude_from_sim no)
+		(at 21.058 36.576 0)
+		(size 62 7.62)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "15c837b8-bdaf-436f-8b7b-4b374be29365")
+	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
 		(at 80.01 16.51 0)
@@ -56,10 +79,32 @@
 		)
 		(uuid "20a0a094-ac98-46df-bdac-21d5721f7697")
 	)
+	(text_box "Versión inicial del diseño.\n\n• Implementación de la arquitectura general del tester.\n• Incorporación del monitor de corriente y tensión INA3221.\n• Implementación de dos canales de carga electrónica de corriente constante.\n• Control analógico mediante el DAC MCP4728.\n• Alimentación de los amplificadores operacionales LM358 mediante un convertidor DC/DC Boost de 5 V a 9 V.\n• Definición inicial de los puntos de contacto de la cama de pogos."
+		(exclude_from_sim no)
+		(at 21.082 40.64 0)
+		(size 62 41.9449)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "212b625e-4169-46f2-a2fc-afc6cbef07cd")
+	)
 	(text_box "${RELEASE_BODY_1.0.0}"
 		(exclude_from_sim no)
-		(at 22.86 35.56 0)
-		(size 58.42 146.05)
+		(at 23.876 31.496 0)
+		(size 58.42 7.62)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
 			(width -0.0001)
@@ -76,7 +121,29 @@
 			)
 			(justify left top)
 		)
-		(uuid "212b625e-4169-46f2-a2fc-afc6cbef07cd")
+		(uuid "22e00678-a301-4703-bb55-349ff404773b")
+	)
+	(text_box "${RELEASE_BODY_1.0.0}"
+		(exclude_from_sim no)
+		(at 23.876 81.534 0)
+		(size 58.42 7.62)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.905 1.905)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "2baae641-d683-4a2e-944b-89977df489a6")
 	)
 	(text_box "${RELEASE_TITLE_1.0.2}"
 		(exclude_from_sim no)
@@ -101,6 +168,29 @@
 		)
 		(uuid "61447e65-3862-4ca7-a61e-5d8506cb38bb")
 	)
+	(text_box "2026-12-14"
+		(exclude_from_sim no)
+		(at 21.058 86.614 0)
+		(size 62 7.62)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "6ec62bd8-28d8-496d-9435-fa0095f48c8c")
+	)
 	(text_box "${RELEASE_BODY_1.0.2}"
 		(exclude_from_sim no)
 		(at 154.94 35.56 0)
@@ -123,73 +213,75 @@
 		)
 		(uuid "8ad0acb7-8a2e-40a2-87c7-888a93359ccd")
 	)
-	(text_box "${RELEASE_BODY_1.0.1}"
+	(text_box "Rev. 1.0.0"
 		(exclude_from_sim no)
-		(at 88.9 35.56 0)
-		(size 57.15 105.41)
+		(at 21.058 31.496 0)
+		(size 62 7.62)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.905 1.905)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "9af8400a-3034-4071-a364-608020db49d5")
-	)
-	(text_box "${RELEASE_TITLE_1.0.0}"
-		(exclude_from_sim no)
-		(at 20.32 31.75 0)
-		(size 57.15 7.62)
-		(margins 1.4287 1.4287 1.4287 1.4287)
-		(stroke
-			(width -0.0001)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.905 1.905)
+				(face "Times New Roman")
+				(size 3 3)
 				(thickness 0.254)
 				(bold yes)
+				(color 165 18 32 1)
 			)
 			(justify left top)
 		)
 		(uuid "d183a6b7-e8a2-46ec-8c3c-ec3041423bc1")
 	)
-	(text_box "${RELEASE_TITLE_1.0.1}"
+	(text_box "Rev. 1.0.2"
 		(exclude_from_sim no)
-		(at 86.36 31.75 0)
-		(size 57.15 7.62)
+		(at 21.058 81.534 0)
+		(size 62 7.62)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
 		)
 		(effects
 			(font
-				(face "Arial")
-				(size 1.905 1.905)
+				(face "Times New Roman")
+				(size 3 3)
 				(thickness 0.254)
 				(bold yes)
+				(color 165 18 32 1)
 			)
 			(justify left top)
 		)
-		(uuid "ed7f1ff6-56f6-4427-ab7f-2ffe27717c3d")
+		(uuid "e058eedf-392e-414c-a363-42ba5a8402c2")
+	)
+	(text_box "CARGA ELECTRÓNICA\n\n• Sustitución del LM358 por el NCV2333 de precisión y deriva cero.\n• Alimentación directa mediante 5 V.\n• Eliminación del convertidor DC/DC Boost.\n• Redimensionamiento de la resistencia limitadora del LED D2.\n\nMONITOR DE ENTRADA Y SALIDA\n\n• Incorporación de puentes de 0 Ω para las señales PV, CRITICAL, WARNING y TC.\n• Configuración de la dirección I²C mediante resistencia de 0 Ω.\n\nQUAD DAC\n\n• Configuración seleccionable de LDAC# mediante puentes de 0 Ω.\n• Incorporación de la señal RDY/BSY#.\n• Incorporación de resistencias pull-up para ambas señales.\n\nCONECTORES PRINCIPALES\n\n• Incorporación del conector J10.\n• Actualización del pinout del conector J2.\n\nCAMA DE POGOS\n\n• Reubicación de los contactos de salida desde C11 y C12 hacia J2 y J3 de la UUT.\n• Actualización del plano de contactos."
+		(exclude_from_sim no)
+		(at 21.082 90.678 0)
+		(size 62 105.4489)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 1.8 1.8)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "e12d6014-36c5-4d83-8b0c-b0348b016693")
 	)
 	(text_box "${RELEASE_TITLE_1.1.0}"
 		(exclude_from_sim no)
@@ -216,7 +308,7 @@
 	)
 	(polyline
 		(pts
-			(xy 85.09 31.75) (xy 85.09 149.86)
+			(xy 85.09 31.75) (xy 85.09 196.088)
 		)
 		(stroke
 			(width 0.635)
@@ -238,7 +330,7 @@
 	)
 	(polyline
 		(pts
-			(xy 19.05 31.75) (xy 19.05 190.5)
+			(xy 19.05 31.75) (xy 19.05 195.834)
 		)
 		(stroke
 			(width 0.635)

@@ -1,7 +1,7 @@
 (kicad_wks
 	(version 20231118)
 	(generator "pl_editor")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(setup
 		(textsize 1.5 1.5)
 		(linewidth 0.15)
@@ -539,14 +539,14 @@
 	)
 	(tbtext "${BOARD_NAME} ${TITLE} Document"
 		(name "")
-		(pos 269.989 180.502)
+		(pos 252.489 266.5022)
 		(font
 			(face "Times New Roman")
 			(size 4 4) bold)
 	)
 	(tbtext "${LAYER}"
 		(name "")
-		(pos 138.6322 159.1072)
+		(pos 205.132 257.1072)
 		(font
 			(face "Times New Roman")
 			(size 3.226 3.226) bold

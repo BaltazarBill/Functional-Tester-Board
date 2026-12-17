@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "e50cade7-44ca-420c-aed9-66cbbe0761d9")
+		(uuid "b0997e9b-e803-41b7-9ed3-f3bd0c7142f8")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "09658f9c-31bd-4a3a-bbe9-279df8e2b4ce")
+		(uuid "660f5402-e320-4298-aedd-8e96ca759bc0")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5cf2c753-6c47-4828-8e0c-9eb7836292d7")
+		(uuid "71529218-6df6-4ee9-aa81-73938716b452")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c305cb96-2b3e-4a80-b312-363279ed74d7")
+		(uuid "03b98d75-5067-47a7-b845-637aaf955e5c")
 		(effects
 			(font
 				(size 1 1)
@@ -65,7 +65,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "9daa33be-67a4-414e-81d8-49a654074acf")
+		(uuid "1aac88f6-0e96-4643-86b0-eb3faa8fac86")
 	)
 	(fp_line
 		(start 0 0.5)
@@ -75,13 +75,13 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "ea41767e-652c-4b78-8ac3-394e03e54150")
+		(uuid "7d1c9a82-90c5-48a6-8f11-db9cb4015886")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 3.3 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "9781d9b8-e65d-40e5-9fe7-edc85bf692a2")
+		(uuid "2406bf6b-d797-41bf-8582-5a94d25e83e3")
 		(effects
 			(font
 				(size 1 1)
@@ -90,15 +90,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3D_Models/Pogo_guide.step"
-		(offset
-			(xyz 0 0 0)
-		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz 0 0 0)
-		)
-	)
 )

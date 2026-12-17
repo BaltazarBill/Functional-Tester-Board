@@ -17,9 +17,9 @@ preflight:
     - variable: 'RELEASE_DATE_NUM'
       command: 'git log -1 --format="%ad" --date=short'
     - variable: 'GIT_HASH_SCH'
-      command: 'git log -1 --format="%h" $KIBOT_SCH_NAME'
+      command: 'git log -1 --format="%h" -- "$KIBOT_SCH_NAME"'
     - variable: 'GIT_HASH_PCB'
-      command: 'git log -1 --format="%h" $KIBOT_PCB_NAME'
+      command: 'git log -1 --format="%h" -- "$KIBOT_PCB_NAME"'
     - variable: 'GIT_URL'
       text: '@GIT_URL@'
 
